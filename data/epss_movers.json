@@ -1,16 +1,9 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-11-28",
   "source": "FIRST EPSS",
-  "current_date": "2026-11-27",
-  "previous_date": "2026-11-20",
+  "current_date": "2026-11-28",
+  "previous_date": "2026-11-21",
   "risers": [
-    {
-      "id": "CVE-2026-98432",
-      "now": 0.8484,
-      "prev": 0.00777,
-      "delta": 0.84063,
-      "name": "ipv4: free inet_opt and ireq_opt after an RCU grace period"
-    },
     {
       "id": "CVE-2026-16232",
       "now": 0.78945,
@@ -19,25 +12,11 @@
       "name": "Authentication Bypass in the SmartConsole Login Process Using an Application Token"
     },
     {
-      "id": "CVE-2026-114938",
-      "now": 0.72539,
-      "prev": 0.00907,
-      "delta": 0.71632,
-      "name": "Oracle Corporation Oracle Java SE"
-    },
-    {
       "id": "CVE-2026-48939",
       "now": 0.91199,
       "prev": 0.20069,
       "delta": 0.7113,
       "name": "Joomla Extension - icagenda.com - Remote Code Execution in iCaganda extension for Joomla <"
-    },
-    {
-      "id": "CVE-2026-123158",
-      "now": 0.89631,
-      "prev": 0.189,
-      "delta": 0.70731,
-      "name": "OpenBSD OpenSSH"
     },
     {
       "id": "CVE-2026-56291",
@@ -68,11 +47,11 @@
       "name": "D-Link Devices tools_vct.xgi Authenticated RCE"
     },
     {
-      "id": "CVE-2026-110264",
-      "now": 0.54049,
-      "prev": 0.01349,
-      "delta": 0.527,
-      "name": "Integer Overflow or Wraparound in GitLab"
+      "id": "CVE-2026-133968",
+      "now": 0.6275,
+      "prev": 0.03131,
+      "delta": 0.59619,
+      "name": "Project-MONIA MONAI Label"
     },
     {
       "id": "CVE-2023-4873",
@@ -129,20 +108,6 @@
       "prev": 0.19727,
       "delta": 0.40902,
       "name": "Buffer Overflow in the FTP client in LabF nfsAxe 3.7 allows remote FTP servers to execute arbitrary code via a"
-    },
-    {
-      "id": "CVE-2016-3976",
-      "now": 0.87713,
-      "prev": 0.47532,
-      "delta": 0.40181,
-      "name": "Directory traversal vulnerability in SAP NetWeaver AS Java 7.1 through 7.5 allows remote attackers to read arb"
-    },
-    {
-      "id": "CVE-2026-123007",
-      "now": 0.46134,
-      "prev": 0.06033,
-      "delta": 0.40101,
-      "name": "NGINX ngx_http_v2_module vulnerability"
     },
     {
       "id": "CVE-2025-34102",
@@ -213,16 +178,44 @@
       "prev": 0.16046,
       "delta": 0.34373,
       "name": "The web server in Integard Pro and Home before 2.0.0.9037 and 2.2.x before 2.2.0.9037 has a buffer overflow vi"
+    },
+    {
+      "id": "CVE-2020-15906",
+      "now": 0.61306,
+      "prev": 0.2716,
+      "delta": 0.34146,
+      "name": "tiki-login.php in Tiki before 21.2 sets the admin password to a blank value after 50 invalid login attempts."
+    },
+    {
+      "id": "CVE-2021-20660",
+      "now": 0.81523,
+      "prev": 0.47449,
+      "delta": 0.34074,
+      "name": "Contec Co., Ltd. SolarView Compact"
+    },
+    {
+      "id": "CVE-2013-10059",
+      "now": 0.59804,
+      "prev": 0.25874,
+      "delta": 0.3393,
+      "name": "D-Link Routers tools_vct.htm OS Command Injection"
+    },
+    {
+      "id": "CVE-2024-12847",
+      "now": 0.6382,
+      "prev": 0.30364,
+      "delta": 0.33456,
+      "name": "NETGEAR DGN setup.cgi OS Command Injection"
+    },
+    {
+      "id": "CVE-2015-8279",
+      "now": 0.84787,
+      "prev": 0.51379,
+      "delta": 0.33408,
+      "name": "Web Viewer 1.0.0.193 on Samsung SRN-1670D devices allows remote attackers to read arbitrary files via a reques"
     }
   ],
   "newly_high": [
-    {
-      "id": "CVE-2026-98432",
-      "now": 0.8484,
-      "prev": 0.00777,
-      "delta": 0.84063,
-      "name": "ipv4: free inet_opt and ireq_opt after an RCU grace period"
-    },
     {
       "id": "CVE-2026-16232",
       "now": 0.78945,
@@ -231,25 +224,11 @@
       "name": "Authentication Bypass in the SmartConsole Login Process Using an Application Token"
     },
     {
-      "id": "CVE-2026-114938",
-      "now": 0.72539,
-      "prev": 0.00907,
-      "delta": 0.71632,
-      "name": "Oracle Corporation Oracle Java SE"
-    },
-    {
       "id": "CVE-2026-48939",
       "now": 0.91199,
       "prev": 0.20069,
       "delta": 0.7113,
       "name": "Joomla Extension - icagenda.com - Remote Code Execution in iCaganda extension for Joomla <"
-    },
-    {
-      "id": "CVE-2026-123158",
-      "now": 0.89631,
-      "prev": 0.189,
-      "delta": 0.70731,
-      "name": "OpenBSD OpenSSH"
     },
     {
       "id": "CVE-2026-56291",
@@ -280,11 +259,11 @@
       "name": "D-Link Devices tools_vct.xgi Authenticated RCE"
     },
     {
-      "id": "CVE-2026-110264",
-      "now": 0.54049,
-      "prev": 0.01349,
-      "delta": 0.527,
-      "name": "Integer Overflow or Wraparound in GitLab"
+      "id": "CVE-2026-133968",
+      "now": 0.6275,
+      "prev": 0.03131,
+      "delta": 0.59619,
+      "name": "Project-MONIA MONAI Label"
     },
     {
       "id": "CVE-2023-4873",
@@ -341,13 +320,6 @@
       "prev": 0.19727,
       "delta": 0.40902,
       "name": "Buffer Overflow in the FTP client in LabF nfsAxe 3.7 allows remote FTP servers to execute arbitrary code via a"
-    },
-    {
-      "id": "CVE-2016-3976",
-      "now": 0.87713,
-      "prev": 0.47532,
-      "delta": 0.40181,
-      "name": "Directory traversal vulnerability in SAP NetWeaver AS Java 7.1 through 7.5 allows remote attackers to read arb"
     },
     {
       "id": "CVE-2020-23575",
@@ -425,6 +397,34 @@
       "prev": 0.30364,
       "delta": 0.33456,
       "name": "NETGEAR DGN setup.cgi OS Command Injection"
+    },
+    {
+      "id": "CVE-2020-8195",
+      "now": 0.63861,
+      "prev": 0.33029,
+      "delta": 0.30832,
+      "name": "Citrix ADC, Citrix Gateway, Citrix SDWAN WAN-OP"
+    },
+    {
+      "id": "CVE-2024-10697",
+      "now": 0.56235,
+      "prev": 0.26166,
+      "delta": 0.30069,
+      "name": "Tenda AC6 API Endpoint WriteFacMac formWriteFacMac command injection"
+    },
+    {
+      "id": "CVE-2023-5684",
+      "now": 0.54031,
+      "prev": 0.26556,
+      "delta": 0.27475,
+      "name": "Byzoro Smart S85F Management Platform importexport.php os command injection"
+    },
+    {
+      "id": "CVE-2026-114938",
+      "now": 0.72539,
+      "prev": 0.45636,
+      "delta": 0.26903,
+      "name": "Oracle Corporation Oracle Java SE"
     }
   ]
 }
