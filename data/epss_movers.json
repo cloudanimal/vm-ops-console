@@ -1,14 +1,14 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "source": "FIRST EPSS",
-  "current_date": "2026-11-28",
-  "previous_date": "2026-11-21",
+  "current_date": "2026-11-29",
+  "previous_date": "2026-11-22",
   "risers": [
     {
       "id": "CVE-2026-16232",
-      "now": 0.78945,
+      "now": 0.79552,
       "prev": 0.03517,
-      "delta": 0.75428,
+      "delta": 0.76035,
       "name": "Authentication Bypass in the SmartConsole Login Process Using an Application Token"
     },
     {
@@ -49,8 +49,8 @@
     {
       "id": "CVE-2026-133968",
       "now": 0.6275,
-      "prev": 0.03131,
-      "delta": 0.59619,
+      "prev": 0.03759,
+      "delta": 0.58991,
       "name": "Project-MONIA MONAI Label"
     },
     {
@@ -63,8 +63,8 @@
     {
       "id": "CVE-2010-20121",
       "now": 0.53997,
-      "prev": 0.05058,
-      "delta": 0.48939,
+      "prev": 0.05237,
+      "delta": 0.4876,
       "name": "EasyFTP Server <= 1.7.0.11 CWD Command Stack Buffer Overflow"
     },
     {
@@ -159,6 +159,13 @@
       "name": "Microsoft ChakraCore"
     },
     {
+      "id": "CVE-2025-34086",
+      "now": 0.39811,
+      "prev": 0.04322,
+      "delta": 0.35489,
+      "name": "Bolt CMS Authenticated Remote Code Execution via Profile Injection and File Rename"
+    },
+    {
       "id": "CVE-2016-1000282",
       "now": 0.48506,
       "prev": 0.13484,
@@ -206,21 +213,14 @@
       "prev": 0.30364,
       "delta": 0.33456,
       "name": "NETGEAR DGN setup.cgi OS Command Injection"
-    },
-    {
-      "id": "CVE-2015-8279",
-      "now": 0.84787,
-      "prev": 0.51379,
-      "delta": 0.33408,
-      "name": "Web Viewer 1.0.0.193 on Samsung SRN-1670D devices allows remote attackers to read arbitrary files via a reques"
     }
   ],
   "newly_high": [
     {
       "id": "CVE-2026-16232",
-      "now": 0.78945,
+      "now": 0.79552,
       "prev": 0.03517,
-      "delta": 0.75428,
+      "delta": 0.76035,
       "name": "Authentication Bypass in the SmartConsole Login Process Using an Application Token"
     },
     {
@@ -261,8 +261,8 @@
     {
       "id": "CVE-2026-133968",
       "now": 0.6275,
-      "prev": 0.03131,
-      "delta": 0.59619,
+      "prev": 0.03759,
+      "delta": 0.58991,
       "name": "Project-MONIA MONAI Label"
     },
     {
@@ -275,8 +275,8 @@
     {
       "id": "CVE-2010-20121",
       "now": 0.53997,
-      "prev": 0.05058,
-      "delta": 0.48939,
+      "prev": 0.05237,
+      "delta": 0.4876,
       "name": "EasyFTP Server <= 1.7.0.11 CWD Command Stack Buffer Overflow"
     },
     {
