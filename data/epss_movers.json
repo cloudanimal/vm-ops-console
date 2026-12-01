@@ -1,8 +1,8 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-12-01",
   "source": "FIRST EPSS",
-  "current_date": "2026-11-29",
-  "previous_date": "2026-11-22",
+  "current_date": "2026-11-30",
+  "previous_date": "2026-11-24",
   "risers": [
     {
       "id": "CVE-2026-16232",
@@ -40,20 +40,6 @@
       "name": "D-Link DAP-1650 SUBSCRIBE Callback Command Injection Vulnerability"
     },
     {
-      "id": "CVE-2013-10050",
-      "now": 0.75193,
-      "prev": 0.13255,
-      "delta": 0.61938,
-      "name": "D-Link Devices tools_vct.xgi Authenticated RCE"
-    },
-    {
-      "id": "CVE-2026-133968",
-      "now": 0.6275,
-      "prev": 0.03759,
-      "delta": 0.58991,
-      "name": "Project-MONIA MONAI Label"
-    },
-    {
       "id": "CVE-2023-4873",
       "now": 0.71321,
       "prev": 0.22132,
@@ -61,158 +47,172 @@
       "name": "Byzoro Smart S45F Multi-Service Secure Gateway Intelligent Management Platform importexpor"
     },
     {
-      "id": "CVE-2010-20121",
-      "now": 0.53997,
-      "prev": 0.05237,
-      "delta": 0.4876,
-      "name": "EasyFTP Server <= 1.7.0.11 CWD Command Stack Buffer Overflow"
+      "id": "CVE-2026-133469",
+      "now": 0.33324,
+      "prev": 0.00779,
+      "delta": 0.32545,
+      "name": "Xen Orchestra: Empty-object login token"
     },
     {
-      "id": "CVE-2025-34117",
-      "now": 0.69354,
-      "prev": 0.2077,
-      "delta": 0.48584,
-      "name": "Netcore / Netis Routers RCE via UDP Port 53413 Backdoor"
+      "id": "CVE-2023-4414",
+      "now": 0.40847,
+      "prev": 0.09092,
+      "delta": 0.31755,
+      "name": "Byzoro Smart S85F Management Platform decodmail.php command injection"
     },
     {
-      "id": "CVE-2020-10181",
-      "now": 0.6224,
-      "prev": 0.14938,
-      "delta": 0.47302,
-      "name": "goform/formEMR30 in Sumavision Enhanced Multimedia Router (EMR) 3.0.4.27 allows creation of arbitrary users wi"
+      "id": "CVE-2023-5683",
+      "now": 0.40086,
+      "prev": 0.09326,
+      "delta": 0.3076,
+      "name": "Byzoro Smart S85F Management Platform importconf.php os command injection"
     },
     {
-      "id": "CVE-2018-8581",
-      "now": 0.72708,
-      "prev": 0.27558,
-      "delta": 0.4515,
-      "name": "Microsoft Microsoft Exchange Server"
+      "id": "CVE-2026-49049",
+      "now": 0.31715,
+      "prev": 0.00992,
+      "delta": 0.30723,
+      "name": "Joomla Extension - joomshaper.com - Unauthenticated access to Helix3 template ajax handler"
     },
     {
-      "id": "CVE-2020-25042",
-      "now": 0.61023,
-      "prev": 0.18581,
-      "delta": 0.42442,
-      "name": "An arbitrary file upload issue exists in Mara CMS 7.5. In order to exploit this, an attacker must have a valid"
+      "id": "CVE-2024-10697",
+      "now": 0.56235,
+      "prev": 0.26166,
+      "delta": 0.30069,
+      "name": "Tenda AC6 API Endpoint WriteFacMac formWriteFacMac command injection"
     },
     {
-      "id": "CVE-2021-22893",
-      "now": 0.88819,
-      "prev": 0.47508,
-      "delta": 0.41311,
-      "name": "Pulse Connect Secure"
+      "id": "CVE-2026-86060",
+      "now": 0.3552,
+      "prev": 0.06392,
+      "delta": 0.29128,
+      "name": "SSH session privilege manipulation via a crafted username in Mikrotik RouterOS"
     },
     {
-      "id": "CVE-2017-18047",
-      "now": 0.60629,
-      "prev": 0.19727,
-      "delta": 0.40902,
-      "name": "Buffer Overflow in the FTP client in LabF nfsAxe 3.7 allows remote FTP servers to execute arbitrary code via a"
+      "id": "CVE-2026-129289",
+      "now": 0.44302,
+      "prev": 0.16163,
+      "delta": 0.28139,
+      "name": "PHP-FPM request smuggling through an unread HTTP request body"
     },
     {
-      "id": "CVE-2025-34102",
-      "now": 0.48475,
-      "prev": 0.09492,
-      "delta": 0.38983,
-      "name": "CryptoLog Unauthenticated RCE via SQL Injection and Command Injection"
+      "id": "CVE-2023-5684",
+      "now": 0.54031,
+      "prev": 0.26556,
+      "delta": 0.27475,
+      "name": "Byzoro Smart S85F Management Platform importexport.php os command injection"
     },
     {
-      "id": "CVE-2020-23575",
-      "now": 0.73955,
-      "prev": 0.34999,
-      "delta": 0.38956,
-      "name": "A directory traversal vulnerability exists in Kyocera Printer d-COPIA253MF plus. Successful exploitation of th"
+      "id": "CVE-2023-5494",
+      "now": 0.3478,
+      "prev": 0.07722,
+      "delta": 0.27058,
+      "name": "Byzoro Smart S45F Multi-Service Secure Gateway Intelligent Management Platform download.ph"
     },
     {
-      "id": "CVE-2016-5018",
-      "now": 0.48975,
-      "prev": 0.10303,
-      "delta": 0.38672,
-      "name": "Apache Software Foundation Apache Tomcat"
+      "id": "CVE-2018-11133",
+      "now": 0.3449,
+      "prev": 0.08453,
+      "delta": 0.26037,
+      "name": "The 'fmt' parameter of the '/common/run_cross_report.php' script in the the Quest KACE System Management Appli"
     },
     {
-      "id": "CVE-2020-29134",
-      "now": 0.64635,
-      "prev": 0.27844,
-      "delta": 0.36791,
-      "name": "The TOTVS Fluig platform allows path traversal through the parameter \"file = .. /\" encoded in base64. This aff"
-    },
-    {
-      "id": "CVE-2020-15803",
-      "now": 0.68835,
-      "prev": 0.32304,
-      "delta": 0.36531,
-      "name": "Zabbix before 3.0.32rc1, 4.x before 4.0.22rc1, 4.1.x through 4.4.x before 4.4.10rc1, and 5.x before 5.0.2rc1 a"
-    },
-    {
-      "id": "CVE-2016-5649",
-      "now": 0.59673,
-      "prev": 0.23582,
-      "delta": 0.36091,
-      "name": "Netgear DGN2200 and DGND3700 disclose the administrator password"
-    },
-    {
-      "id": "CVE-2018-8372",
-      "now": 0.62512,
-      "prev": 0.26959,
-      "delta": 0.35553,
-      "name": "Microsoft ChakraCore"
+      "id": "CVE-2026-76904",
+      "now": 0.29775,
+      "prev": 0.03976,
+      "delta": 0.25799,
+      "name": "GeoTools has unauthenticated SQL injection in the jsonArrayContains filter function agains"
     },
     {
       "id": "CVE-2025-34086",
       "now": 0.39811,
-      "prev": 0.04322,
-      "delta": 0.35489,
+      "prev": 0.14797,
+      "delta": 0.25014,
       "name": "Bolt CMS Authenticated Remote Code Execution via Profile Injection and File Rename"
     },
     {
-      "id": "CVE-2016-1000282",
-      "now": 0.48506,
-      "prev": 0.13484,
-      "delta": 0.35022,
-      "name": "Haraka version 2.8.8 and earlier comes with a plugin for processing attachments for zip files. Versions 2.8.8 "
+      "id": "CVE-2014-4688",
+      "now": 0.3169,
+      "prev": 0.06972,
+      "delta": 0.24718,
+      "name": "pfSense before 2.1.4 allows remote authenticated users to execute arbitrary commands via (1) the hostname valu"
     },
     {
-      "id": "CVE-2013-10048",
-      "now": 0.51327,
-      "prev": 0.16581,
-      "delta": 0.34746,
-      "name": "D-Link Devices command.php Unauthenticated RCE"
+      "id": "CVE-2024-43917",
+      "now": 0.47603,
+      "prev": 0.22955,
+      "delta": 0.24648,
+      "name": "WordPress TI WooCommerce Wishlist plugin <= 2.8.2 - SQL Injection vulnerability"
     },
     {
-      "id": "CVE-2010-5333",
-      "now": 0.50419,
-      "prev": 0.16046,
-      "delta": 0.34373,
-      "name": "The web server in Integard Pro and Home before 2.0.0.9037 and 2.2.x before 2.2.0.9037 has a buffer overflow vi"
+      "id": "CVE-2024-8353",
+      "now": 0.56409,
+      "prev": 0.3263,
+      "delta": 0.23779,
+      "name": "GiveWP \u2013 Donation Plugin and Fundraising Platform <= 3.16.1 - Unauthenticated PHP Object I"
     },
     {
-      "id": "CVE-2020-15906",
-      "now": 0.61306,
-      "prev": 0.2716,
-      "delta": 0.34146,
-      "name": "tiki-login.php in Tiki before 21.2 sets the admin password to a blank value after 50 invalid login attempts."
+      "id": "CVE-2025-34077",
+      "now": 0.43305,
+      "prev": 0.2001,
+      "delta": 0.23295,
+      "name": "WordPress Pie Register Plugin \u2264 3.7.1.4 Authentication Bypass RCE"
     },
     {
-      "id": "CVE-2021-20660",
-      "now": 0.81523,
-      "prev": 0.47449,
-      "delta": 0.34074,
-      "name": "Contec Co., Ltd. SolarView Compact"
+      "id": "CVE-2018-11139",
+      "now": 0.62033,
+      "prev": 0.42409,
+      "delta": 0.19624,
+      "name": "The '/common/ajax_email_connection_test.php' script in the Quest KACE System Management Appliance 8.0.318 is a"
     },
     {
-      "id": "CVE-2013-10059",
-      "now": 0.59804,
-      "prev": 0.25874,
-      "delta": 0.3393,
-      "name": "D-Link Routers tools_vct.htm OS Command Injection"
+      "id": "CVE-2026-111214",
+      "now": 0.32401,
+      "prev": 0.12974,
+      "delta": 0.19427,
+      "name": "Netgate pfSense CE 2.7.0 through 2.9.0 and Plus through 26.07 OS Command Injection via int"
     },
     {
-      "id": "CVE-2024-12847",
-      "now": 0.6382,
-      "prev": 0.30364,
-      "delta": 0.33456,
-      "name": "NETGEAR DGN setup.cgi OS Command Injection"
+      "id": "CVE-2025-34102",
+      "now": 0.48475,
+      "prev": 0.29077,
+      "delta": 0.19398,
+      "name": "CryptoLog Unauthenticated RCE via SQL Injection and Command Injection"
+    },
+    {
+      "id": "CVE-2023-5824",
+      "now": 0.21987,
+      "prev": 0.03284,
+      "delta": 0.18703,
+      "name": "Squid: dos against http and https"
+    },
+    {
+      "id": "CVE-2023-46848",
+      "now": 0.30069,
+      "prev": 0.11376,
+      "delta": 0.18693,
+      "name": "Squid: denial of service in ftp"
+    },
+    {
+      "id": "CVE-2024-37894",
+      "now": 0.249,
+      "prev": 0.06255,
+      "delta": 0.18645,
+      "name": "Squid vulnerable to heap corruption in ESI assign"
+    },
+    {
+      "id": "CVE-2026-126714",
+      "now": 0.316,
+      "prev": 0.13297,
+      "delta": 0.18303,
+      "name": "Partially overwritten session files can lead to remote code execution"
+    },
+    {
+      "id": "CVE-2023-51385",
+      "now": 0.36988,
+      "prev": 0.19753,
+      "delta": 0.17235,
+      "name": "In ssh in OpenSSH before 9.6, OS command injection might occur if a user name or host name has shell metachara"
     }
   ],
   "newly_high": [
@@ -252,158 +252,11 @@
       "name": "D-Link DAP-1650 SUBSCRIBE Callback Command Injection Vulnerability"
     },
     {
-      "id": "CVE-2013-10050",
-      "now": 0.75193,
-      "prev": 0.13255,
-      "delta": 0.61938,
-      "name": "D-Link Devices tools_vct.xgi Authenticated RCE"
-    },
-    {
-      "id": "CVE-2026-133968",
-      "now": 0.6275,
-      "prev": 0.03759,
-      "delta": 0.58991,
-      "name": "Project-MONIA MONAI Label"
-    },
-    {
       "id": "CVE-2023-4873",
       "now": 0.71321,
       "prev": 0.22132,
       "delta": 0.49189,
       "name": "Byzoro Smart S45F Multi-Service Secure Gateway Intelligent Management Platform importexpor"
-    },
-    {
-      "id": "CVE-2010-20121",
-      "now": 0.53997,
-      "prev": 0.05237,
-      "delta": 0.4876,
-      "name": "EasyFTP Server <= 1.7.0.11 CWD Command Stack Buffer Overflow"
-    },
-    {
-      "id": "CVE-2025-34117",
-      "now": 0.69354,
-      "prev": 0.2077,
-      "delta": 0.48584,
-      "name": "Netcore / Netis Routers RCE via UDP Port 53413 Backdoor"
-    },
-    {
-      "id": "CVE-2020-10181",
-      "now": 0.6224,
-      "prev": 0.14938,
-      "delta": 0.47302,
-      "name": "goform/formEMR30 in Sumavision Enhanced Multimedia Router (EMR) 3.0.4.27 allows creation of arbitrary users wi"
-    },
-    {
-      "id": "CVE-2018-8581",
-      "now": 0.72708,
-      "prev": 0.27558,
-      "delta": 0.4515,
-      "name": "Microsoft Microsoft Exchange Server"
-    },
-    {
-      "id": "CVE-2020-25042",
-      "now": 0.61023,
-      "prev": 0.18581,
-      "delta": 0.42442,
-      "name": "An arbitrary file upload issue exists in Mara CMS 7.5. In order to exploit this, an attacker must have a valid"
-    },
-    {
-      "id": "CVE-2021-22893",
-      "now": 0.88819,
-      "prev": 0.47508,
-      "delta": 0.41311,
-      "name": "Pulse Connect Secure"
-    },
-    {
-      "id": "CVE-2017-18047",
-      "now": 0.60629,
-      "prev": 0.19727,
-      "delta": 0.40902,
-      "name": "Buffer Overflow in the FTP client in LabF nfsAxe 3.7 allows remote FTP servers to execute arbitrary code via a"
-    },
-    {
-      "id": "CVE-2020-23575",
-      "now": 0.73955,
-      "prev": 0.34999,
-      "delta": 0.38956,
-      "name": "A directory traversal vulnerability exists in Kyocera Printer d-COPIA253MF plus. Successful exploitation of th"
-    },
-    {
-      "id": "CVE-2020-29134",
-      "now": 0.64635,
-      "prev": 0.27844,
-      "delta": 0.36791,
-      "name": "The TOTVS Fluig platform allows path traversal through the parameter \"file = .. /\" encoded in base64. This aff"
-    },
-    {
-      "id": "CVE-2020-15803",
-      "now": 0.68835,
-      "prev": 0.32304,
-      "delta": 0.36531,
-      "name": "Zabbix before 3.0.32rc1, 4.x before 4.0.22rc1, 4.1.x through 4.4.x before 4.4.10rc1, and 5.x before 5.0.2rc1 a"
-    },
-    {
-      "id": "CVE-2016-5649",
-      "now": 0.59673,
-      "prev": 0.23582,
-      "delta": 0.36091,
-      "name": "Netgear DGN2200 and DGND3700 disclose the administrator password"
-    },
-    {
-      "id": "CVE-2018-8372",
-      "now": 0.62512,
-      "prev": 0.26959,
-      "delta": 0.35553,
-      "name": "Microsoft ChakraCore"
-    },
-    {
-      "id": "CVE-2013-10048",
-      "now": 0.51327,
-      "prev": 0.16581,
-      "delta": 0.34746,
-      "name": "D-Link Devices command.php Unauthenticated RCE"
-    },
-    {
-      "id": "CVE-2010-5333",
-      "now": 0.50419,
-      "prev": 0.16046,
-      "delta": 0.34373,
-      "name": "The web server in Integard Pro and Home before 2.0.0.9037 and 2.2.x before 2.2.0.9037 has a buffer overflow vi"
-    },
-    {
-      "id": "CVE-2020-15906",
-      "now": 0.61306,
-      "prev": 0.2716,
-      "delta": 0.34146,
-      "name": "tiki-login.php in Tiki before 21.2 sets the admin password to a blank value after 50 invalid login attempts."
-    },
-    {
-      "id": "CVE-2021-20660",
-      "now": 0.81523,
-      "prev": 0.47449,
-      "delta": 0.34074,
-      "name": "Contec Co., Ltd. SolarView Compact"
-    },
-    {
-      "id": "CVE-2013-10059",
-      "now": 0.59804,
-      "prev": 0.25874,
-      "delta": 0.3393,
-      "name": "D-Link Routers tools_vct.htm OS Command Injection"
-    },
-    {
-      "id": "CVE-2024-12847",
-      "now": 0.6382,
-      "prev": 0.30364,
-      "delta": 0.33456,
-      "name": "NETGEAR DGN setup.cgi OS Command Injection"
-    },
-    {
-      "id": "CVE-2020-8195",
-      "now": 0.63861,
-      "prev": 0.33029,
-      "delta": 0.30832,
-      "name": "Citrix ADC, Citrix Gateway, Citrix SDWAN WAN-OP"
     },
     {
       "id": "CVE-2024-10697",
@@ -420,11 +273,53 @@
       "name": "Byzoro Smart S85F Management Platform importexport.php os command injection"
     },
     {
-      "id": "CVE-2026-114938",
-      "now": 0.72539,
-      "prev": 0.45636,
-      "delta": 0.26903,
-      "name": "Oracle Corporation Oracle Java SE"
+      "id": "CVE-2024-8353",
+      "now": 0.56409,
+      "prev": 0.3263,
+      "delta": 0.23779,
+      "name": "GiveWP \u2013 Donation Plugin and Fundraising Platform <= 3.16.1 - Unauthenticated PHP Object I"
+    },
+    {
+      "id": "CVE-2018-11139",
+      "now": 0.62033,
+      "prev": 0.42409,
+      "delta": 0.19624,
+      "name": "The '/common/ajax_email_connection_test.php' script in the Quest KACE System Management Appliance 8.0.318 is a"
+    },
+    {
+      "id": "CVE-2023-50917",
+      "now": 0.54059,
+      "prev": 0.37126,
+      "delta": 0.16933,
+      "name": "MajorDoMo (aka Major Domestic Module) before 0662e5e allows command execution via thumb.php shell metacharacte"
+    },
+    {
+      "id": "CVE-2026-133968",
+      "now": 0.6275,
+      "prev": 0.49795,
+      "delta": 0.12955,
+      "name": "Project-MONIA MONAI Label"
+    },
+    {
+      "id": "CVE-2023-43654",
+      "now": 0.50561,
+      "prev": 0.42495,
+      "delta": 0.08066,
+      "name": "TorchServe Server-Side Request Forgery"
+    },
+    {
+      "id": "CVE-2020-11998",
+      "now": 0.52696,
+      "prev": 0.48885,
+      "delta": 0.03811,
+      "name": "Apache ActiveMQ"
+    },
+    {
+      "id": "CVE-2007-0015",
+      "now": 0.50856,
+      "prev": 0.48793,
+      "delta": 0.02063,
+      "name": "Buffer overflow in Apple QuickTime 7.1.3 allows remote attackers to execute arbitrary code via a long rtsp:// "
     }
   ]
 }
