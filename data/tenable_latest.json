@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "source": "Tenable newest-plugins RSS",
   "source_url": "https://www.tenable.com/plugins",
   "attribution": "Plugin metadata (c) Tenable, Inc. Syndicated from the public RSS feed; see each link for full details.",
@@ -7,600 +7,604 @@
   "items": [
     {
       "id": null,
-      "title": "SCA: security update for org.http4s:http4s-client_2.12, org.http4s:http4s-client_2.13, org.http4s:http4s-client_3 (GHSA-2rgg-r783-mrx4)",
-      "severity": "Medium",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/486128",
-      "cves": [
-        "CVE-2026-69212"
-      ]
-    },
-    {
-      "id": null,
-      "title": "SCA: security update for org.http4s:http4s-client_2.12, org.http4s:http4s-client_2.13, org.http4s:http4s-client_3 (GHSA-2rgg-r783-mrx4)",
-      "severity": "Medium",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/486128",
-      "cves": [
-        "CVE-2026-69212"
-      ]
-    },
-    {
-      "id": null,
-      "title": "SCA: security update for isomorphic-git (GHSA-6fxm-h49m-4fg3)",
+      "title": "Chainguard: corretto-8-dbg: security update to 8.462.08.1-r2",
       "severity": "High",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/486127",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/490544",
       "cves": [
-        "CVE-2026-77355"
+        "CVE-2018-2825"
       ]
     },
     {
       "id": null,
-      "title": "SCA: security update for isomorphic-git (GHSA-6fxm-h49m-4fg3)",
+      "title": "Chainguard: corretto-8-dbg: security update to 8.462.08.1-r2",
       "severity": "High",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/486127",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/490544",
       "cves": [
-        "CVE-2026-77355"
+        "CVE-2018-2825"
       ]
     },
     {
       "id": null,
-      "title": "SCA: security update for nukeviet/nukeviet (GHSA-hjxg-4v29-j33c)",
-      "severity": "High",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/486126",
-      "cves": [
-        "CVE-2026-94562"
-      ]
-    },
-    {
-      "id": null,
-      "title": "SCA: security update for nukeviet/nukeviet (GHSA-hjxg-4v29-j33c)",
-      "severity": "High",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/486126",
-      "cves": [
-        "CVE-2026-94562"
-      ]
-    },
-    {
-      "id": null,
-      "title": "SCA: security update for mcp-ssh-manager (GHSA-qwwm-vrm9-4mw8)",
-      "severity": "High",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/486125",
-      "cves": [
-        "CVE-2026-129995",
-        "CVE-2026-77383"
-      ]
-    },
-    {
-      "id": null,
-      "title": "SCA: security update for mcp-ssh-manager (GHSA-qwwm-vrm9-4mw8)",
-      "severity": "High",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/486125",
-      "cves": [
-        "CVE-2026-129995",
-        "CVE-2026-77383"
-      ]
-    },
-    {
-      "id": null,
-      "title": "SCA: security update for nukeviet/nukeviet (GHSA-7pv3-g7fw-7xhq)",
-      "severity": "High",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/486124",
-      "cves": [
-        "CVE-2026-94564"
-      ]
-    },
-    {
-      "id": null,
-      "title": "SCA: security update for nukeviet/nukeviet (GHSA-7pv3-g7fw-7xhq)",
-      "severity": "High",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/486124",
-      "cves": [
-        "CVE-2026-94564"
-      ]
-    },
-    {
-      "id": null,
-      "title": "SCA: security update for nukeviet/nukeviet (GHSA-662q-v5rm-78gm)",
+      "title": "Chainguard: multiple kibana-9.1 packages: security update to 9.1.10-r7librechat: security update to 0.8.3-r1opensearch-dashboards-2: security update to 2.19.5-r3opensearch-dashboards-2-fips: security update to 2.19.5-r1",
       "severity": "Critical",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/486123",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/490543",
       "cves": [
-        "CVE-2026-94565"
+        "CVE-2026-29045"
       ]
     },
     {
       "id": null,
-      "title": "SCA: security update for nukeviet/nukeviet (GHSA-662q-v5rm-78gm)",
+      "title": "Chainguard: multiple kibana-9.1 packages: security update to 9.1.10-r7librechat: security update to 0.8.3-r1opensearch-dashboards-2: security update to 2.19.5-r3opensearch-dashboards-2-fips: security update to 2.19.5-r1",
       "severity": "Critical",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/486123",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/490543",
       "cves": [
-        "CVE-2026-94565"
+        "CVE-2026-29045"
       ]
     },
     {
       "id": null,
-      "title": "SCA: security update for tastyigniter/ti-ext-payregister (GHSA-whc7-2g23-hfwj)",
+      "title": "Chainguard: multiple heimdal packages: security update to 7.8.0-r1",
       "severity": "High",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/486122",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/490542",
       "cves": [
-        "CVE-2026-134021"
+        "CVE-2022-3437",
+        "CVE-2022-45142"
       ]
     },
     {
       "id": null,
-      "title": "SCA: security update for tastyigniter/ti-ext-payregister (GHSA-whc7-2g23-hfwj)",
+      "title": "Chainguard: multiple heimdal packages: security update to 7.8.0-r1",
       "severity": "High",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/486122",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/490542",
       "cves": [
-        "CVE-2026-134021"
+        "CVE-2022-3437",
+        "CVE-2022-45142"
       ]
     },
     {
       "id": null,
-      "title": "SCA: security update for org.http4s:http4s-ember-core_2.12, org.http4s:http4s-ember-core_2.13, org.http4s:http4s-ember-core_3 (GHSA-p83c-4wj9-p6w9)",
+      "title": "Chainguard: grafana-12.4: security update to 12.4.3.02-r0grafana-fips-12.4: security update to 12.4.4-r0",
+      "severity": "Medium",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/490541",
+      "cves": [
+        "CVE-2026-33378"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: grafana-12.4: security update to 12.4.3.02-r0grafana-fips-12.4: security update to 12.4.4-r0",
+      "severity": "Medium",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/490541",
+      "cves": [
+        "CVE-2026-33378"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: multiple mysql-8.0 packages: security update to 8.0.38-r0",
+      "severity": "Medium",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/490540",
+      "cves": [
+        "CVE-2019-2819"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: multiple mysql-8.0 packages: security update to 8.0.38-r0",
+      "severity": "Medium",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/490540",
+      "cves": [
+        "CVE-2019-2819"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: multiple ruff packages: security update to 0.15.11-r0typst: security update to 0.14.2-r5",
+      "severity": "Medium",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/490539",
+      "cves": [
+        "CVE-2026-6654"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: multiple ruff packages: security update to 0.15.11-r0typst: security update to 0.14.2-r5",
+      "severity": "Medium",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/490539",
+      "cves": [
+        "CVE-2026-6654"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: gitlab-rails-ce-fips-18.9: security update to 18.9.8-r8wazuh-dashboard-plugins: security update to 4.14.4-r1",
+      "severity": "Medium",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/490538",
+      "cves": [
+        "CVE-2026-65914"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: gitlab-rails-ce-fips-18.9: security update to 18.9.8-r8wazuh-dashboard-plugins: security update to 4.14.4-r1",
+      "severity": "Medium",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/490538",
+      "cves": [
+        "CVE-2026-65914"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: multiple kibana-9.4 packages: security update to 9.4.2-r1",
       "severity": "High",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/486121",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/490537",
       "cves": [
-        "CVE-2026-69217"
+        "CVE-2026-45617"
       ]
     },
     {
       "id": null,
-      "title": "SCA: security update for org.http4s:http4s-ember-core_2.12, org.http4s:http4s-ember-core_2.13, org.http4s:http4s-ember-core_3 (GHSA-p83c-4wj9-p6w9)",
+      "title": "Chainguard: multiple kibana-9.4 packages: security update to 9.4.2-r1",
       "severity": "High",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/486121",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/490537",
       "cves": [
-        "CVE-2026-69217"
+        "CVE-2026-45617"
       ]
     },
     {
       "id": null,
-      "title": "SCA: security update for jupyter-mcp-server (GHSA-f8rf-rcrx-h6r9)",
+      "title": "Chainguard: cilium-cli: security update to 0.19.5-r3multiple kube-vip packages: security update to 1.2.1-r2",
+      "severity": "Medium",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/490536",
+      "cves": [
+        "CVE-2026-49838"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: cilium-cli: security update to 0.19.5-r3multiple kube-vip packages: security update to 1.2.1-r2",
+      "severity": "Medium",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/490536",
+      "cves": [
+        "CVE-2026-49838"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: multiple chromium packages: security update to 147.0.7727.101-r0",
+      "severity": "Medium",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/490535",
+      "cves": [
+        "CVE-2026-5892"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: multiple chromium packages: security update to 147.0.7727.101-r0",
+      "severity": "Medium",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/490535",
+      "cves": [
+        "CVE-2026-5892"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: multiple chromium packages: security update to 148.0.7778.178-r0",
+      "severity": "High",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/490534",
+      "cves": [
+        "CVE-2026-8575"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: multiple chromium packages: security update to 148.0.7778.178-r0",
+      "severity": "High",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/490534",
+      "cves": [
+        "CVE-2026-8575"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: multiple splunk-otel-collector packages: security update to 0.138.0-r0splunk-otel-collector-fips: security update to 0.138.0-r1multiple vault-1.17 packages: security update to 1.17.6-r23",
+      "severity": "High",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/490533",
+      "cves": [
+        "CVE-2025-6013"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: multiple splunk-otel-collector packages: security update to 0.138.0-r0splunk-otel-collector-fips: security update to 0.138.0-r1multiple vault-1.17 packages: security update to 1.17.6-r23",
+      "severity": "High",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/490533",
+      "cves": [
+        "CVE-2025-6013"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: arangodb-3.12: security update to 3.12.11-r1gitlab-rails-ce-fips-19.1: security update to 19.1.7-r5keep-ui: security update to 0.54.2-r8keep-ui-fips: security update to 0.54.2-r11multiple kibana-9.2 packages: security update to 9.2.8-r20kibana-9.3: security update to 9.3.8-r3multiple langfuse-4 packages: security update to 4.27.0-r1multiple langfuse-fips-4 packages: security update to 4.26.0-r1nextcloud-server-32: security update to 32.0.14-r1nextcloud-server-34: security update to 34.0.3-r3multiple opensearch-dashboards-2 packages: security update to 2.19.6-r16multiple opensearch-dashboards-2-fips packages: security update to 2.19.6-r5multiple opensearch-dashboards-3 packages: security update to 3.8.0-r1prism: security update to 5.16.0-r7multiple tileserver-gl packages: security update to 5.6.0-r14tileserver-gl-fips: security update to 5.6.0-r13multiple unleash packages: security update to 8.1.0-r2unleash-proxy: security update to 1.4.19-r9multiple vitess-24 packages: security update to 24.0.2-r19vitess-24-compat: security update to 24.0.3-r7multiple wazuh-dashboard packages: security update to 4.14.7-r14multiple wazuh-dashboard-fips packages: security update to 4.14.7-r13yaml-language-server: security update to 1.24.0-r5",
+      "severity": "High",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/490532",
+      "cves": [
+        "CVE-2026-75931"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: arangodb-3.12: security update to 3.12.11-r1gitlab-rails-ce-fips-19.1: security update to 19.1.7-r5keep-ui: security update to 0.54.2-r8keep-ui-fips: security update to 0.54.2-r11multiple kibana-9.2 packages: security update to 9.2.8-r20kibana-9.3: security update to 9.3.8-r3multiple langfuse-4 packages: security update to 4.27.0-r1multiple langfuse-fips-4 packages: security update to 4.26.0-r1nextcloud-server-32: security update to 32.0.14-r1nextcloud-server-34: security update to 34.0.3-r3multiple opensearch-dashboards-2 packages: security update to 2.19.6-r16multiple opensearch-dashboards-2-fips packages: security update to 2.19.6-r5multiple opensearch-dashboards-3 packages: security update to 3.8.0-r1prism: security update to 5.16.0-r7multiple tileserver-gl packages: security update to 5.6.0-r14tileserver-gl-fips: security update to 5.6.0-r13multiple unleash packages: security update to 8.1.0-r2unleash-proxy: security update to 1.4.19-r9multiple vitess-24 packages: security update to 24.0.2-r19vitess-24-compat: security update to 24.0.3-r7multiple wazuh-dashboard packages: security update to 4.14.7-r14multiple wazuh-dashboard-fips packages: security update to 4.14.7-r13yaml-language-server: security update to 1.24.0-r5",
+      "severity": "High",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/490532",
+      "cves": [
+        "CVE-2026-75931"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: multiple firefox packages: security update to 148.0-r0",
+      "severity": "Medium",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/490531",
+      "cves": [
+        "CVE-2026-2802"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: multiple firefox packages: security update to 148.0-r0",
+      "severity": "Medium",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/490531",
+      "cves": [
+        "CVE-2026-2802"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: multiple mysql-8.0 packages: security update to 8.0.38-r0",
+      "severity": "Medium",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/490530",
+      "cves": [
+        "CVE-2021-2298"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: multiple mysql-8.0 packages: security update to 8.0.38-r0",
+      "severity": "Medium",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/490530",
+      "cves": [
+        "CVE-2021-2298"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: multiple linux-aws-6.12 packages: security update to 6.12.85-r2",
+      "severity": "Medium",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/490529",
+      "cves": [
+        "CVE-2026-43127"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: multiple linux-aws-6.12 packages: security update to 6.12.85-r2",
+      "severity": "Medium",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/490529",
+      "cves": [
+        "CVE-2026-43127"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: multiple kibana-8.19 packages: security update to 8.19.15-r0multiple kibana-9.0 packages: security update to 9.0.8-r32kibana-9.2: security update to 9.2.5-r0librechat: security update to 0.8.1-r0",
       "severity": "Critical",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/486120",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/490528",
       "cves": [
-        "CVE-2026-137189"
+        "CVE-2025-13204"
       ]
     },
     {
       "id": null,
-      "title": "SCA: security update for jupyter-mcp-server (GHSA-f8rf-rcrx-h6r9)",
+      "title": "Chainguard: multiple kibana-8.19 packages: security update to 8.19.15-r0multiple kibana-9.0 packages: security update to 9.0.8-r32kibana-9.2: security update to 9.2.5-r0librechat: security update to 0.8.1-r0",
       "severity": "Critical",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/486120",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/490528",
       "cves": [
-        "CVE-2026-137189"
+        "CVE-2025-13204"
       ]
     },
     {
       "id": null,
-      "title": "SCA: security update for tastyigniter/core (GHSA-rfq9-vxwf-vmg8)",
+      "title": "Chainguard: multiple chromium packages: security update to 158.0.8127.88-r0multiple chromium-lang packages: security update to 158.0.8127.36-r0",
+      "severity": "High",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/490527",
+      "cves": [
+        "CVE-2026-130945"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: multiple chromium packages: security update to 158.0.8127.88-r0multiple chromium-lang packages: security update to 158.0.8127.36-r0",
+      "severity": "High",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/490527",
+      "cves": [
+        "CVE-2026-130945"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: redisinsight: security update to 3.8.0-r1",
       "severity": "Medium",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/486119",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/490526",
       "cves": [
-        "CVE-2026-134024"
+        "CVE-2026-73651"
       ]
     },
     {
       "id": null,
-      "title": "SCA: security update for tastyigniter/core (GHSA-rfq9-vxwf-vmg8)",
+      "title": "Chainguard: redisinsight: security update to 3.8.0-r1",
       "severity": "Medium",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/486119",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/490526",
       "cves": [
-        "CVE-2026-134024"
+        "CVE-2026-73651"
       ]
     },
     {
       "id": null,
-      "title": "SCA: security update for nukeviet/nukeviet (GHSA-9xfw-vx6g-wpmm)",
+      "title": "Chainguard: tbot: security update to 18.9.2-r2multiple teleport-17 packages: security update to 17.7.26-r1multiple teleport-18 packages: security update to 18.9.2-r1multiple teleport-18.6 packages: security update to 18.6.8-r30teleport-operator-fips-16: security update to 16.5.18-r20",
       "severity": "High",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/486118",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/490525",
       "cves": [
-        "CVE-2026-61832"
+        "CVE-2026-12681"
       ]
     },
     {
       "id": null,
-      "title": "SCA: security update for nukeviet/nukeviet (GHSA-9xfw-vx6g-wpmm)",
+      "title": "Chainguard: tbot: security update to 18.9.2-r2multiple teleport-17 packages: security update to 17.7.26-r1multiple teleport-18 packages: security update to 18.9.2-r1multiple teleport-18.6 packages: security update to 18.6.8-r30teleport-operator-fips-16: security update to 16.5.18-r20",
       "severity": "High",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/486118",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/490525",
       "cves": [
-        "CVE-2026-61832"
+        "CVE-2026-12681"
       ]
     },
     {
       "id": null,
-      "title": "SCA: security update for nukeviet/nukeviet (GHSA-p7cw-whjw-crcm)",
+      "title": "Chainguard: hadoop-fips-3.3.6: security update to 3.3.6-r21",
       "severity": "High",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/486117",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/490524",
       "cves": [
-        "CVE-2026-94598"
+        "CVE-2022-28108"
       ]
     },
     {
       "id": null,
-      "title": "SCA: security update for nukeviet/nukeviet (GHSA-p7cw-whjw-crcm)",
+      "title": "Chainguard: hadoop-fips-3.3.6: security update to 3.3.6-r21",
       "severity": "High",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/486117",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/490524",
       "cves": [
-        "CVE-2026-94598"
+        "CVE-2022-28108"
       ]
     },
     {
       "id": null,
-      "title": "SCA: security update for nukeviet/nukeviet (GHSA-8xch-674f-grqr)",
-      "severity": "High",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/486116",
+      "title": "Chainguard: multiple chromium packages: security update to 158.0.8127.88-r0multiple chromium-lang packages: security update to 158.0.8127.36-r0",
+      "severity": "Medium",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/490523",
       "cves": [
-        "CVE-2026-94561"
+        "CVE-2026-131040"
       ]
     },
     {
       "id": null,
-      "title": "SCA: security update for nukeviet/nukeviet (GHSA-8xch-674f-grqr)",
-      "severity": "High",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/486116",
+      "title": "Chainguard: multiple chromium packages: security update to 158.0.8127.88-r0multiple chromium-lang packages: security update to 158.0.8127.36-r0",
+      "severity": "Medium",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/490523",
       "cves": [
-        "CVE-2026-94561"
+        "CVE-2026-131040"
       ]
     },
     {
       "id": null,
-      "title": "SCA: security update for nukeviet/nukeviet (GHSA-cp55-wmv6-wxpp)",
+      "title": "Chainguard: multiple chromium packages: security update to 151.0.7922.75-r0",
       "severity": "Critical",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/486115",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/490522",
       "cves": [
-        "CVE-2026-94567"
+        "CVE-2026-17682"
       ]
     },
     {
       "id": null,
-      "title": "SCA: security update for nukeviet/nukeviet (GHSA-cp55-wmv6-wxpp)",
+      "title": "Chainguard: multiple chromium packages: security update to 151.0.7922.75-r0",
       "severity": "Critical",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/486115",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/490522",
       "cves": [
-        "CVE-2026-94567"
+        "CVE-2026-17682"
       ]
     },
     {
       "id": null,
-      "title": "SCA: security update for nukeviet/nukeviet (GHSA-ccf2-6mf6-j78j)",
+      "title": "Chainguard: datahub-ingestion-fips: security update to 1.5.0.1-r2kubeflow-pipelines-visualization-server: security update to 2.16.1-r2",
       "severity": "Medium",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/486114",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/490521",
       "cves": [
-        "CVE-2026-94566"
+        "CVE-2026-44897"
       ]
     },
     {
       "id": null,
-      "title": "SCA: security update for nukeviet/nukeviet (GHSA-ccf2-6mf6-j78j)",
+      "title": "Chainguard: datahub-ingestion-fips: security update to 1.5.0.1-r2kubeflow-pipelines-visualization-server: security update to 2.16.1-r2",
       "severity": "Medium",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/486114",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/490521",
       "cves": [
-        "CVE-2026-94566"
+        "CVE-2026-44897"
       ]
     },
     {
       "id": null,
-      "title": "SCA: security update for @imrrd/powershell-mcp, powershell-mcp (GHSA-mf4q-589h-8gwx)",
+      "title": "Chainguard: multiple eco-python-openssl-4 packages, multiple openssl-4.0 packages: security update to 4.0.2-r0multiple openssl-3.5 packages: security update to 3.5.8-r0",
       "severity": "High",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/486113",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/490520",
       "cves": [
-        "CVE-2026-137184"
+        "CVE-2026-63075"
       ]
     },
     {
       "id": null,
-      "title": "SCA: security update for @imrrd/powershell-mcp, powershell-mcp (GHSA-mf4q-589h-8gwx)",
+      "title": "Chainguard: multiple eco-python-openssl-4 packages, multiple openssl-4.0 packages: security update to 4.0.2-r0multiple openssl-3.5 packages: security update to 3.5.8-r0",
       "severity": "High",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/486113",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/490520",
       "cves": [
-        "CVE-2026-137184"
+        "CVE-2026-63075"
       ]
     },
     {
       "id": null,
-      "title": "SCA: security update for tastyigniter/ti-ext-user (GHSA-46f8-hgf3-9p6m)",
-      "severity": "High",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/486112",
-      "cves": [
-        "CVE-2026-134023"
-      ]
-    },
-    {
-      "id": null,
-      "title": "SCA: security update for tastyigniter/ti-ext-user (GHSA-46f8-hgf3-9p6m)",
-      "severity": "High",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/486112",
-      "cves": [
-        "CVE-2026-134023"
-      ]
-    },
-    {
-      "id": null,
-      "title": "SCA: security update for mcp-ssh-manager (GHSA-4jx9-2fwj-pg4j)",
-      "severity": "High",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/486111",
-      "cves": [
-        "CVE-2026-77383"
-      ]
-    },
-    {
-      "id": null,
-      "title": "SCA: security update for mcp-ssh-manager (GHSA-4jx9-2fwj-pg4j)",
-      "severity": "High",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/486111",
-      "cves": [
-        "CVE-2026-77383"
-      ]
-    },
-    {
-      "id": null,
-      "title": "SCA: security update for nukeviet/nukeviet (GHSA-2cvj-x8hg-6wcq)",
-      "severity": "High",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/486110",
-      "cves": [
-        "CVE-2026-94597"
-      ]
-    },
-    {
-      "id": null,
-      "title": "SCA: security update for nukeviet/nukeviet (GHSA-2cvj-x8hg-6wcq)",
-      "severity": "High",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/486110",
-      "cves": [
-        "CVE-2026-94597"
-      ]
-    },
-    {
-      "id": null,
-      "title": "SCA: security update for isomorphic-git (GHSA-pvh8-4vwp-j58p)",
-      "severity": "High",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/486109",
-      "cves": [
-        "CVE-2026-86017"
-      ]
-    },
-    {
-      "id": null,
-      "title": "SCA: security update for isomorphic-git (GHSA-pvh8-4vwp-j58p)",
-      "severity": "High",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/486109",
-      "cves": [
-        "CVE-2026-86017"
-      ]
-    },
-    {
-      "id": null,
-      "title": "SCA: security update for nukeviet/nukeviet (GHSA-j79f-jrwm-2f2h)",
-      "severity": "Medium",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/486108",
-      "cves": [
-        "CVE-2026-94563"
-      ]
-    },
-    {
-      "id": null,
-      "title": "SCA: security update for nukeviet/nukeviet (GHSA-j79f-jrwm-2f2h)",
-      "severity": "Medium",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/486108",
-      "cves": [
-        "CVE-2026-94563"
-      ]
-    },
-    {
-      "id": null,
-      "title": "SCA: security update for tastyigniter/ti-ext-user, tastyigniter/ti-theme-orange (GHSA-w5x6-r6v9-m8mg)",
+      "title": "Chainguard: py3.13-vici: security update to 6.1.0-r1",
       "severity": "Low",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/486107",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/490519",
       "cves": [
-        "CVE-2026-134022"
+        "CVE-2026-78131"
       ]
     },
     {
       "id": null,
-      "title": "SCA: security update for tastyigniter/ti-ext-user, tastyigniter/ti-theme-orange (GHSA-w5x6-r6v9-m8mg)",
+      "title": "Chainguard: py3.13-vici: security update to 6.1.0-r1",
       "severity": "Low",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/486107",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/490519",
       "cves": [
-        "CVE-2026-134022"
+        "CVE-2026-78131"
       ]
     },
     {
       "id": null,
-      "title": "SCA: security update for nukeviet/nukeviet (GHSA-3q6c-wfxw-7hj6)",
+      "title": "Chainguard: multiple bat packages: security update to 0.24.0-r2berg: security update to 0.3.5-r2pgcat: security update to 1.2.0-r1zed: security update to 0.147.2-r0multiple zellij packages: security update to 0.42.1-r0",
       "severity": "Medium",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/486106",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/490518",
       "cves": [
-        "CVE-2026-94599"
+        "CVE-2024-43806"
       ]
     },
     {
       "id": null,
-      "title": "SCA: security update for nukeviet/nukeviet (GHSA-3q6c-wfxw-7hj6)",
+      "title": "Chainguard: multiple bat packages: security update to 0.24.0-r2berg: security update to 0.3.5-r2pgcat: security update to 1.2.0-r1zed: security update to 0.147.2-r0multiple zellij packages: security update to 0.42.1-r0",
       "severity": "Medium",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/486106",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/490518",
       "cves": [
-        "CVE-2026-94599"
+        "CVE-2024-43806"
       ]
     },
     {
       "id": null,
-      "title": "SCA: security update for github.com/gohugoio/hugo (GHSA-r73q-gwx2-fpxm)",
+      "title": "Chainguard: awx: security update to 24.6.1-r66commercial-gitlab-rails-ee-19.1: security update to 19.1.7-r3multiple commercial-gitlab-rails-ee-19.2 packages: security update to 19.2.7-r1multiple commercial-gitlab-rails-ee-19.3 packages: security update to 19.3.3-r1multiple commercial-gitlab-rails-ee-19.4 packages: security update to 19.4.1-r1commercial-gitlab-rails-ee-fips-19.1: security update to 19.1.9-r0gitlab-rails-ce-19.0: security update to 19.0.10-r0multiple gitlab-rails-ce-19.1 packages: security update to 19.1.8-r8gitlab-rails-ce-19.2: security update to 19.2.7-r6gitlab-rails-ce-19.3: security update to 19.3.3-r5gitlab-rails-ce-19.4: security update to 19.4.1-r3gitlab-rails-ce-fips-19.0: security update to 19.0.9-r2gitlab-rails-ce-fips-19.2: security update to 19.2.7-r5gitlab-rails-ce-fips-19.3: security update to 19.3.3-r3gitlab-rails-ce-fips-19.4: security update to 19.4.1-r5multiple kibana-8.19 packages: security update to 8.19.22-r4kibana-9.2: security update to 9.2.8-r25kubeflow-centraldashboard: security update to 2.0.0-r5lambda-nodejs22: security update to 4.0.2-r4multiple langfuse-3 packages: security update to 3.225.11-r2multiple langfuse-4 packages: security update to 4.49.0-r0lerna: security update to 10.0.1-r8librechat: security update to 0.8.7-r16multiple nextcloud-server-33 packages: security update to 33.0.9-r1nextcloud-server-34: security update to 34.0.4-r2nextcloud-server-35: security update to 35.0.0-r1opensearch-dashboards-2: security update to 2.19.6-r21opensearch-dashboards-2-fips: security update to 2.19.6-r10multiple opensearch-dashboards-3 packages, redisinsight: security update to 3.8.0-r8opensearch-dashboards-3-fips: security update to 3.8.0-r5prism: security update to 5.16.0-r13semaphore: security update to 2.19.12-r3multiple wazuh-dashboard packages: security update to 4.14.8-r3",
       "severity": "High",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/486105",
-      "cves": []
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/490517",
+      "cves": [
+        "CVE-2026-101906"
+      ]
     },
     {
       "id": null,
-      "title": "SCA: security update for github.com/gohugoio/hugo (GHSA-r73q-gwx2-fpxm)",
+      "title": "Chainguard: awx: security update to 24.6.1-r66commercial-gitlab-rails-ee-19.1: security update to 19.1.7-r3multiple commercial-gitlab-rails-ee-19.2 packages: security update to 19.2.7-r1multiple commercial-gitlab-rails-ee-19.3 packages: security update to 19.3.3-r1multiple commercial-gitlab-rails-ee-19.4 packages: security update to 19.4.1-r1commercial-gitlab-rails-ee-fips-19.1: security update to 19.1.9-r0gitlab-rails-ce-19.0: security update to 19.0.10-r0multiple gitlab-rails-ce-19.1 packages: security update to 19.1.8-r8gitlab-rails-ce-19.2: security update to 19.2.7-r6gitlab-rails-ce-19.3: security update to 19.3.3-r5gitlab-rails-ce-19.4: security update to 19.4.1-r3gitlab-rails-ce-fips-19.0: security update to 19.0.9-r2gitlab-rails-ce-fips-19.2: security update to 19.2.7-r5gitlab-rails-ce-fips-19.3: security update to 19.3.3-r3gitlab-rails-ce-fips-19.4: security update to 19.4.1-r5multiple kibana-8.19 packages: security update to 8.19.22-r4kibana-9.2: security update to 9.2.8-r25kubeflow-centraldashboard: security update to 2.0.0-r5lambda-nodejs22: security update to 4.0.2-r4multiple langfuse-3 packages: security update to 3.225.11-r2multiple langfuse-4 packages: security update to 4.49.0-r0lerna: security update to 10.0.1-r8librechat: security update to 0.8.7-r16multiple nextcloud-server-33 packages: security update to 33.0.9-r1nextcloud-server-34: security update to 34.0.4-r2nextcloud-server-35: security update to 35.0.0-r1opensearch-dashboards-2: security update to 2.19.6-r21opensearch-dashboards-2-fips: security update to 2.19.6-r10multiple opensearch-dashboards-3 packages, redisinsight: security update to 3.8.0-r8opensearch-dashboards-3-fips: security update to 3.8.0-r5prism: security update to 5.16.0-r13semaphore: security update to 2.19.12-r3multiple wazuh-dashboard packages: security update to 4.14.8-r3",
       "severity": "High",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/486105",
-      "cves": []
-    },
-    {
-      "id": null,
-      "title": "SCA: security update for github.com/pion/dtls/v2, github.com/pion/dtls/v3 (GHSA-7c2r-jhm9-43vf)",
-      "severity": "Critical",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/486104",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/490517",
       "cves": [
-        "CVE-2026-135388"
+        "CVE-2026-101906"
       ]
     },
     {
       "id": null,
-      "title": "SCA: security update for github.com/pion/dtls/v2, github.com/pion/dtls/v3 (GHSA-7c2r-jhm9-43vf)",
-      "severity": "Critical",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/486104",
-      "cves": [
-        "CVE-2026-135388"
-      ]
-    },
-    {
-      "id": null,
-      "title": "SCA: security update for tables (GHSA-3r7g-mq96-7hhc)",
-      "severity": "Critical",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/486103",
-      "cves": [
-        "CVE-2026-134019"
-      ]
-    },
-    {
-      "id": null,
-      "title": "SCA: security update for tables (GHSA-3r7g-mq96-7hhc)",
-      "severity": "Critical",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/486103",
-      "cves": [
-        "CVE-2026-134019"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Chainguard: multiple linux-aws-6.18 packages: security update to 6.18.59-r0multiple linux-gcp-6.18 packages: security update to 6.18.59-r1",
+      "title": "Chainguard: multiple nginx-mainline packages: security update to 1.29.7-r0multiple nginx-stable packages: security update to 1.28.3-r0",
       "severity": "High",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/486102",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/490516",
       "cves": [
-        "CVE-2026-100072"
+        "CVE-2026-32647"
       ]
     },
     {
       "id": null,
-      "title": "Chainguard: multiple linux-aws-6.18 packages: security update to 6.18.59-r0multiple linux-gcp-6.18 packages: security update to 6.18.59-r1",
+      "title": "Chainguard: multiple nginx-mainline packages: security update to 1.29.7-r0multiple nginx-stable packages: security update to 1.28.3-r0",
       "severity": "High",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/486102",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/490516",
       "cves": [
-        "CVE-2026-100072"
+        "CVE-2026-32647"
       ]
     },
     {
       "id": null,
-      "title": "Chainguard: multiple ffmpeg-cuda-fips-9.0 packages: security update to 9.0.3-r0",
+      "title": "Chainguard: multiple chromium packages: security update to 150.0.7871.100-r2",
       "severity": "High",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/486101",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/490515",
       "cves": [
-        "CVE-2026-125218"
+        "CVE-2026-13834"
       ]
     },
     {
       "id": null,
-      "title": "Chainguard: multiple ffmpeg-cuda-fips-9.0 packages: security update to 9.0.3-r0",
+      "title": "Chainguard: multiple chromium packages: security update to 150.0.7871.100-r2",
       "severity": "High",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/486101",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/490515",
       "cves": [
-        "CVE-2026-125218"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Chainguard: multiple linux-desktop-6.18 packages: security update to 6.18.66-r0",
-      "severity": "Medium",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/486100",
-      "cves": [
-        "CVE-2026-99660"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Chainguard: multiple linux-desktop-6.18 packages: security update to 6.18.66-r0",
-      "severity": "Medium",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/486100",
-      "cves": [
-        "CVE-2026-99660"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Chainguard: multiple ffmpeg-cuda-fips-9.0 packages: security update to 9.0.3-r0",
-      "severity": "Medium",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/486099",
-      "cves": [
-        "CVE-2026-125200"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Chainguard: multiple ffmpeg-cuda-fips-9.0 packages: security update to 9.0.3-r0",
-      "severity": "Medium",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/486099",
-      "cves": [
-        "CVE-2026-125200"
+        "CVE-2026-13834"
       ]
     }
   ]

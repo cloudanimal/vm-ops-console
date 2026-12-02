@@ -1,325 +1,430 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "source": "FIRST EPSS",
-  "current_date": "2026-11-30",
-  "previous_date": "2026-11-24",
+  "current_date": "2026-12-01",
+  "previous_date": "2026-11-25",
   "risers": [
     {
-      "id": "CVE-2026-16232",
-      "now": 0.79552,
-      "prev": 0.03517,
-      "delta": 0.76035,
-      "name": "Authentication Bypass in the SmartConsole Login Process Using an Application Token"
+      "id": "CVE-2026-43284",
+      "now": 0.99224,
+      "prev": 0.0247,
+      "delta": 0.96754,
+      "name": "xfrm: esp: avoid in-place decrypt on shared skb frags"
     },
     {
-      "id": "CVE-2026-48939",
-      "now": 0.91199,
-      "prev": 0.20069,
-      "delta": 0.7113,
-      "name": "Joomla Extension - icagenda.com - Remote Code Execution in iCaganda extension for Joomla <"
+      "id": "CVE-2025-49706",
+      "now": 0.99863,
+      "prev": 0.03404,
+      "delta": 0.96459,
+      "name": "Microsoft SharePoint Server Spoofing Vulnerability"
     },
     {
-      "id": "CVE-2026-56291",
-      "now": 0.81423,
-      "prev": 0.14854,
-      "delta": 0.66569,
-      "name": "Joomla Extension - balbooa.com - Unauthenticated file upload in Balbooa Forms extension < "
+      "id": "CVE-2025-6218",
+      "now": 0.98795,
+      "prev": 0.02777,
+      "delta": 0.96018,
+      "name": "RARLAB WinRAR Directory Traversal Remote Code Execution Vulnerability"
     },
     {
-      "id": "CVE-2024-23624",
-      "now": 0.69534,
-      "prev": 0.07145,
-      "delta": 0.62389,
-      "name": "D-Link DAP-1650 gena.cgi SUBSCRIBE Command Injection Vulnerability"
+      "id": "CVE-2023-2442",
+      "now": 0.96058,
+      "prev": 0.00919,
+      "delta": 0.95139,
+      "name": "GitLab GitLab"
     },
     {
-      "id": "CVE-2024-23625",
-      "now": 0.69534,
-      "prev": 0.07292,
-      "delta": 0.62242,
-      "name": "D-Link DAP-1650 SUBSCRIBE Callback Command Injection Vulnerability"
+      "id": "CVE-2022-2024",
+      "now": 0.97839,
+      "prev": 0.04222,
+      "delta": 0.93617,
+      "name": "OS Command Injection in gogs/gogs"
     },
     {
-      "id": "CVE-2023-4873",
-      "now": 0.71321,
-      "prev": 0.22132,
-      "delta": 0.49189,
-      "name": "Byzoro Smart S45F Multi-Service Secure Gateway Intelligent Management Platform importexpor"
+      "id": "CVE-2022-3562",
+      "now": 0.94216,
+      "prev": 0.00616,
+      "delta": 0.936,
+      "name": "Cross-site Scripting (XSS) - Stored in librenms/librenms"
     },
     {
-      "id": "CVE-2026-133469",
-      "now": 0.33324,
-      "prev": 0.00779,
-      "delta": 0.32545,
-      "name": "Xen Orchestra: Empty-object login token"
+      "id": "CVE-2022-4067",
+      "now": 0.93712,
+      "prev": 0.00616,
+      "delta": 0.93096,
+      "name": "Cross-site Scripting (XSS) - Stored in librenms/librenms"
     },
     {
-      "id": "CVE-2023-4414",
-      "now": 0.40847,
-      "prev": 0.09092,
-      "delta": 0.31755,
-      "name": "Byzoro Smart S85F Management Platform decodmail.php command injection"
+      "id": "CVE-2023-24941",
+      "now": 0.94683,
+      "prev": 0.01946,
+      "delta": 0.92737,
+      "name": "Windows Network File System Remote Code Execution Vulnerability"
     },
     {
-      "id": "CVE-2023-5683",
-      "now": 0.40086,
-      "prev": 0.09326,
-      "delta": 0.3076,
-      "name": "Byzoro Smart S85F Management Platform importconf.php os command injection"
+      "id": "CVE-2022-4069",
+      "now": 0.93343,
+      "prev": 0.00614,
+      "delta": 0.92729,
+      "name": "Cross-site Scripting (XSS) - Generic in librenms/librenms"
     },
     {
-      "id": "CVE-2026-49049",
-      "now": 0.31715,
-      "prev": 0.00992,
-      "delta": 0.30723,
-      "name": "Joomla Extension - joomshaper.com - Unauthenticated access to Helix3 template ajax handler"
+      "id": "CVE-2023-28341",
+      "now": 0.98701,
+      "prev": 0.06155,
+      "delta": 0.92546,
+      "name": "Stored Cross site scripting (XSS) vulnerability in Zoho ManageEngine Applications Manager through 16340 allows"
     },
     {
-      "id": "CVE-2024-10697",
-      "now": 0.56235,
-      "prev": 0.26166,
-      "delta": 0.30069,
-      "name": "Tenda AC6 API Endpoint WriteFacMac formWriteFacMac command injection"
+      "id": "CVE-2025-27636",
+      "now": 0.97057,
+      "prev": 0.04714,
+      "delta": 0.92343,
+      "name": "Apache Camel: Camel Message Header Injection via Improper Filtering"
     },
     {
-      "id": "CVE-2026-86060",
-      "now": 0.3552,
-      "prev": 0.06392,
-      "delta": 0.29128,
-      "name": "SSH session privilege manipulation via a crafted username in Mikrotik RouterOS"
+      "id": "CVE-2023-0992",
+      "now": 0.93046,
+      "prev": 0.00714,
+      "delta": 0.92332,
+      "name": "Shield Security <= 17.0.17 - Unauthenticated Stored Cross-Site Scripting"
     },
     {
-      "id": "CVE-2026-129289",
-      "now": 0.44302,
-      "prev": 0.16163,
-      "delta": 0.28139,
-      "name": "PHP-FPM request smuggling through an unread HTTP request body"
+      "id": "CVE-2024-21412",
+      "now": 0.9941,
+      "prev": 0.07398,
+      "delta": 0.92012,
+      "name": "Internet Shortcut Files Security Feature Bypass Vulnerability"
     },
     {
-      "id": "CVE-2023-5684",
-      "now": 0.54031,
-      "prev": 0.26556,
-      "delta": 0.27475,
-      "name": "Byzoro Smart S85F Management Platform importexport.php os command injection"
+      "id": "CVE-2023-2948",
+      "now": 0.96731,
+      "prev": 0.04765,
+      "delta": 0.91966,
+      "name": "Cross-site Scripting (XSS) - Generic in openemr/openemr"
     },
     {
-      "id": "CVE-2023-5494",
-      "now": 0.3478,
-      "prev": 0.07722,
-      "delta": 0.27058,
-      "name": "Byzoro Smart S45F Multi-Service Secure Gateway Intelligent Management Platform download.ph"
+      "id": "CVE-2026-34486",
+      "now": 0.98503,
+      "prev": 0.06561,
+      "delta": 0.91942,
+      "name": "Apache Tomcat: Fix for CVE-2026-29146 allowed bypass of EncryptInterceptor"
     },
     {
-      "id": "CVE-2018-11133",
-      "now": 0.3449,
-      "prev": 0.08453,
-      "delta": 0.26037,
-      "name": "The 'fmt' parameter of the '/common/run_cross_report.php' script in the the Quest KACE System Management Appli"
+      "id": "CVE-2026-43500",
+      "now": 0.94118,
+      "prev": 0.02617,
+      "delta": 0.91501,
+      "name": "rxrpc: Also unshare DATA/RESPONSE packets when paged frags are present"
     },
     {
-      "id": "CVE-2026-76904",
-      "now": 0.29775,
-      "prev": 0.03976,
-      "delta": 0.25799,
-      "name": "GeoTools has unauthenticated SQL injection in the jsonArrayContains filter function agains"
+      "id": "CVE-2023-0050",
+      "now": 0.9242,
+      "prev": 0.00982,
+      "delta": 0.91438,
+      "name": "GitLab GitLab"
     },
     {
-      "id": "CVE-2025-34086",
-      "now": 0.39811,
-      "prev": 0.14797,
-      "delta": 0.25014,
-      "name": "Bolt CMS Authenticated Remote Code Execution via Profile Injection and File Rename"
+      "id": "CVE-2023-35708",
+      "now": 0.96682,
+      "prev": 0.05334,
+      "delta": 0.91348,
+      "name": "In Progress MOVEit Transfer before 2021.0.8 (13.0.8), 2021.1.6 (13.1.6), 2022.0.6 (14.0.6), 2022.1.7 (14.1.7),"
     },
     {
-      "id": "CVE-2014-4688",
-      "now": 0.3169,
-      "prev": 0.06972,
-      "delta": 0.24718,
-      "name": "pfSense before 2.1.4 allows remote authenticated users to execute arbitrary commands via (1) the hostname valu"
+      "id": "CVE-2025-8088",
+      "now": 0.94287,
+      "prev": 0.03177,
+      "delta": 0.9111,
+      "name": "Path traversal vulnerability in WinRAR"
     },
     {
-      "id": "CVE-2024-43917",
-      "now": 0.47603,
-      "prev": 0.22955,
-      "delta": 0.24648,
-      "name": "WordPress TI WooCommerce Wishlist plugin <= 2.8.2 - SQL Injection vulnerability"
+      "id": "CVE-2023-35628",
+      "now": 0.92817,
+      "prev": 0.01971,
+      "delta": 0.90846,
+      "name": "Windows MSHTML Platform Remote Code Execution Vulnerability"
     },
     {
-      "id": "CVE-2024-8353",
-      "now": 0.56409,
-      "prev": 0.3263,
-      "delta": 0.23779,
-      "name": "GiveWP \u2013 Donation Plugin and Fundraising Platform <= 3.16.1 - Unauthenticated PHP Object I"
+      "id": "CVE-2023-36934",
+      "now": 0.95184,
+      "prev": 0.04425,
+      "delta": 0.90759,
+      "name": "In Progress MOVEit Transfer before 2020.1.11 (12.1.11), 2021.0.9 (13.0.9), 2021.1.7 (13.1.7), 2022.0.7 (14.0.7"
     },
     {
-      "id": "CVE-2025-34077",
-      "now": 0.43305,
-      "prev": 0.2001,
-      "delta": 0.23295,
-      "name": "WordPress Pie Register Plugin \u2264 3.7.1.4 Authentication Bypass RCE"
+      "id": "CVE-2025-53771",
+      "now": 0.99884,
+      "prev": 0.09151,
+      "delta": 0.90733,
+      "name": "Microsoft SharePoint Server Spoofing Vulnerability"
     },
     {
-      "id": "CVE-2018-11139",
-      "now": 0.62033,
-      "prev": 0.42409,
-      "delta": 0.19624,
-      "name": "The '/common/ajax_email_connection_test.php' script in the Quest KACE System Management Appliance 8.0.318 is a"
+      "id": "CVE-2025-49704",
+      "now": 0.99996,
+      "prev": 0.09335,
+      "delta": 0.90661,
+      "name": "Microsoft SharePoint Remote Code Execution Vulnerability"
     },
     {
-      "id": "CVE-2026-111214",
-      "now": 0.32401,
-      "prev": 0.12974,
-      "delta": 0.19427,
-      "name": "Netgate pfSense CE 2.7.0 through 2.9.0 and Plus through 26.07 OS Command Injection via int"
+      "id": "CVE-2023-28302",
+      "now": 0.92573,
+      "prev": 0.02425,
+      "delta": 0.90148,
+      "name": "Microsoft Message Queuing (MSMQ) Denial of Service Vulnerability"
     },
     {
-      "id": "CVE-2025-34102",
-      "now": 0.48475,
-      "prev": 0.29077,
-      "delta": 0.19398,
-      "name": "CryptoLog Unauthenticated RCE via SQL Injection and Command Injection"
+      "id": "CVE-2023-21758",
+      "now": 0.92529,
+      "prev": 0.02505,
+      "delta": 0.90024,
+      "name": "Windows Internet Key Exchange (IKE) Extension Denial of Service Vulnerability"
     },
     {
-      "id": "CVE-2023-5824",
-      "now": 0.21987,
-      "prev": 0.03284,
-      "delta": 0.18703,
-      "name": "Squid: dos against http and https"
+      "id": "CVE-2025-11371",
+      "now": 0.96318,
+      "prev": 0.06421,
+      "delta": 0.89897,
+      "name": "Gladinet CentreStack and TrioFox Local File Inclusion Flaw"
     },
     {
-      "id": "CVE-2023-46848",
-      "now": 0.30069,
-      "prev": 0.11376,
-      "delta": 0.18693,
-      "name": "Squid: denial of service in ftp"
+      "id": "CVE-2026-20127",
+      "now": 0.91947,
+      "prev": 0.02307,
+      "delta": 0.8964,
+      "name": "Cisco Catalyst SD-WAN Controller Authentication Bypass Vulnerability"
     },
     {
-      "id": "CVE-2024-37894",
-      "now": 0.249,
-      "prev": 0.06255,
-      "delta": 0.18645,
-      "name": "Squid vulnerable to heap corruption in ESI assign"
+      "id": "CVE-2023-2947",
+      "now": 0.90401,
+      "prev": 0.01316,
+      "delta": 0.89085,
+      "name": "Cross-site Scripting (XSS) - Stored in openemr/openemr"
     },
     {
-      "id": "CVE-2026-126714",
-      "now": 0.316,
-      "prev": 0.13297,
-      "delta": 0.18303,
-      "name": "Partially overwritten session files can lead to remote code execution"
+      "id": "CVE-2023-36884",
+      "now": 0.99439,
+      "prev": 0.10417,
+      "delta": 0.89022,
+      "name": "Windows Search Remote Code Execution Vulnerability"
     },
     {
-      "id": "CVE-2023-51385",
-      "now": 0.36988,
-      "prev": 0.19753,
-      "delta": 0.17235,
-      "name": "In ssh in OpenSSH before 9.6, OS command injection might occur if a user name or host name has shell metachara"
+      "id": "CVE-2025-4123",
+      "now": 0.97396,
+      "prev": 0.08558,
+      "delta": 0.88838,
+      "name": "Grafana Grafana"
     }
   ],
   "newly_high": [
     {
-      "id": "CVE-2026-16232",
-      "now": 0.79552,
-      "prev": 0.03517,
-      "delta": 0.76035,
-      "name": "Authentication Bypass in the SmartConsole Login Process Using an Application Token"
+      "id": "CVE-2026-43284",
+      "now": 0.99224,
+      "prev": 0.0247,
+      "delta": 0.96754,
+      "name": "xfrm: esp: avoid in-place decrypt on shared skb frags"
     },
     {
-      "id": "CVE-2026-48939",
-      "now": 0.91199,
-      "prev": 0.20069,
-      "delta": 0.7113,
-      "name": "Joomla Extension - icagenda.com - Remote Code Execution in iCaganda extension for Joomla <"
+      "id": "CVE-2025-49706",
+      "now": 0.99863,
+      "prev": 0.03404,
+      "delta": 0.96459,
+      "name": "Microsoft SharePoint Server Spoofing Vulnerability"
     },
     {
-      "id": "CVE-2026-56291",
-      "now": 0.81423,
-      "prev": 0.14854,
-      "delta": 0.66569,
-      "name": "Joomla Extension - balbooa.com - Unauthenticated file upload in Balbooa Forms extension < "
+      "id": "CVE-2025-6218",
+      "now": 0.98795,
+      "prev": 0.02777,
+      "delta": 0.96018,
+      "name": "RARLAB WinRAR Directory Traversal Remote Code Execution Vulnerability"
     },
     {
-      "id": "CVE-2024-23624",
-      "now": 0.69534,
-      "prev": 0.07145,
-      "delta": 0.62389,
-      "name": "D-Link DAP-1650 gena.cgi SUBSCRIBE Command Injection Vulnerability"
+      "id": "CVE-2023-2442",
+      "now": 0.96058,
+      "prev": 0.00919,
+      "delta": 0.95139,
+      "name": "GitLab GitLab"
     },
     {
-      "id": "CVE-2024-23625",
-      "now": 0.69534,
-      "prev": 0.07292,
-      "delta": 0.62242,
-      "name": "D-Link DAP-1650 SUBSCRIBE Callback Command Injection Vulnerability"
+      "id": "CVE-2022-2024",
+      "now": 0.97839,
+      "prev": 0.04222,
+      "delta": 0.93617,
+      "name": "OS Command Injection in gogs/gogs"
     },
     {
-      "id": "CVE-2023-4873",
-      "now": 0.71321,
-      "prev": 0.22132,
-      "delta": 0.49189,
-      "name": "Byzoro Smart S45F Multi-Service Secure Gateway Intelligent Management Platform importexpor"
+      "id": "CVE-2022-3562",
+      "now": 0.94216,
+      "prev": 0.00616,
+      "delta": 0.936,
+      "name": "Cross-site Scripting (XSS) - Stored in librenms/librenms"
     },
     {
-      "id": "CVE-2024-10697",
-      "now": 0.56235,
-      "prev": 0.26166,
-      "delta": 0.30069,
-      "name": "Tenda AC6 API Endpoint WriteFacMac formWriteFacMac command injection"
+      "id": "CVE-2022-4067",
+      "now": 0.93712,
+      "prev": 0.00616,
+      "delta": 0.93096,
+      "name": "Cross-site Scripting (XSS) - Stored in librenms/librenms"
     },
     {
-      "id": "CVE-2023-5684",
-      "now": 0.54031,
-      "prev": 0.26556,
-      "delta": 0.27475,
-      "name": "Byzoro Smart S85F Management Platform importexport.php os command injection"
+      "id": "CVE-2023-24941",
+      "now": 0.94683,
+      "prev": 0.01946,
+      "delta": 0.92737,
+      "name": "Windows Network File System Remote Code Execution Vulnerability"
     },
     {
-      "id": "CVE-2024-8353",
-      "now": 0.56409,
-      "prev": 0.3263,
-      "delta": 0.23779,
-      "name": "GiveWP \u2013 Donation Plugin and Fundraising Platform <= 3.16.1 - Unauthenticated PHP Object I"
+      "id": "CVE-2022-4069",
+      "now": 0.93343,
+      "prev": 0.00614,
+      "delta": 0.92729,
+      "name": "Cross-site Scripting (XSS) - Generic in librenms/librenms"
     },
     {
-      "id": "CVE-2018-11139",
-      "now": 0.62033,
-      "prev": 0.42409,
-      "delta": 0.19624,
-      "name": "The '/common/ajax_email_connection_test.php' script in the Quest KACE System Management Appliance 8.0.318 is a"
+      "id": "CVE-2023-28341",
+      "now": 0.98701,
+      "prev": 0.06155,
+      "delta": 0.92546,
+      "name": "Stored Cross site scripting (XSS) vulnerability in Zoho ManageEngine Applications Manager through 16340 allows"
     },
     {
-      "id": "CVE-2023-50917",
-      "now": 0.54059,
-      "prev": 0.37126,
-      "delta": 0.16933,
-      "name": "MajorDoMo (aka Major Domestic Module) before 0662e5e allows command execution via thumb.php shell metacharacte"
+      "id": "CVE-2025-27636",
+      "now": 0.97057,
+      "prev": 0.04714,
+      "delta": 0.92343,
+      "name": "Apache Camel: Camel Message Header Injection via Improper Filtering"
     },
     {
-      "id": "CVE-2026-133968",
-      "now": 0.6275,
-      "prev": 0.49795,
-      "delta": 0.12955,
-      "name": "Project-MONIA MONAI Label"
+      "id": "CVE-2023-0992",
+      "now": 0.93046,
+      "prev": 0.00714,
+      "delta": 0.92332,
+      "name": "Shield Security <= 17.0.17 - Unauthenticated Stored Cross-Site Scripting"
     },
     {
-      "id": "CVE-2023-43654",
-      "now": 0.50561,
-      "prev": 0.42495,
-      "delta": 0.08066,
-      "name": "TorchServe Server-Side Request Forgery"
+      "id": "CVE-2024-21412",
+      "now": 0.9941,
+      "prev": 0.07398,
+      "delta": 0.92012,
+      "name": "Internet Shortcut Files Security Feature Bypass Vulnerability"
     },
     {
-      "id": "CVE-2020-11998",
-      "now": 0.52696,
-      "prev": 0.48885,
-      "delta": 0.03811,
-      "name": "Apache ActiveMQ"
+      "id": "CVE-2023-2948",
+      "now": 0.96731,
+      "prev": 0.04765,
+      "delta": 0.91966,
+      "name": "Cross-site Scripting (XSS) - Generic in openemr/openemr"
     },
     {
-      "id": "CVE-2007-0015",
-      "now": 0.50856,
-      "prev": 0.48793,
-      "delta": 0.02063,
-      "name": "Buffer overflow in Apple QuickTime 7.1.3 allows remote attackers to execute arbitrary code via a long rtsp:// "
+      "id": "CVE-2026-34486",
+      "now": 0.98503,
+      "prev": 0.06561,
+      "delta": 0.91942,
+      "name": "Apache Tomcat: Fix for CVE-2026-29146 allowed bypass of EncryptInterceptor"
+    },
+    {
+      "id": "CVE-2026-43500",
+      "now": 0.94118,
+      "prev": 0.02617,
+      "delta": 0.91501,
+      "name": "rxrpc: Also unshare DATA/RESPONSE packets when paged frags are present"
+    },
+    {
+      "id": "CVE-2023-0050",
+      "now": 0.9242,
+      "prev": 0.00982,
+      "delta": 0.91438,
+      "name": "GitLab GitLab"
+    },
+    {
+      "id": "CVE-2023-35708",
+      "now": 0.96682,
+      "prev": 0.05334,
+      "delta": 0.91348,
+      "name": "In Progress MOVEit Transfer before 2021.0.8 (13.0.8), 2021.1.6 (13.1.6), 2022.0.6 (14.0.6), 2022.1.7 (14.1.7),"
+    },
+    {
+      "id": "CVE-2025-8088",
+      "now": 0.94287,
+      "prev": 0.03177,
+      "delta": 0.9111,
+      "name": "Path traversal vulnerability in WinRAR"
+    },
+    {
+      "id": "CVE-2023-35628",
+      "now": 0.92817,
+      "prev": 0.01971,
+      "delta": 0.90846,
+      "name": "Windows MSHTML Platform Remote Code Execution Vulnerability"
+    },
+    {
+      "id": "CVE-2023-36934",
+      "now": 0.95184,
+      "prev": 0.04425,
+      "delta": 0.90759,
+      "name": "In Progress MOVEit Transfer before 2020.1.11 (12.1.11), 2021.0.9 (13.0.9), 2021.1.7 (13.1.7), 2022.0.7 (14.0.7"
+    },
+    {
+      "id": "CVE-2025-53771",
+      "now": 0.99884,
+      "prev": 0.09151,
+      "delta": 0.90733,
+      "name": "Microsoft SharePoint Server Spoofing Vulnerability"
+    },
+    {
+      "id": "CVE-2025-49704",
+      "now": 0.99996,
+      "prev": 0.09335,
+      "delta": 0.90661,
+      "name": "Microsoft SharePoint Remote Code Execution Vulnerability"
+    },
+    {
+      "id": "CVE-2023-28302",
+      "now": 0.92573,
+      "prev": 0.02425,
+      "delta": 0.90148,
+      "name": "Microsoft Message Queuing (MSMQ) Denial of Service Vulnerability"
+    },
+    {
+      "id": "CVE-2023-21758",
+      "now": 0.92529,
+      "prev": 0.02505,
+      "delta": 0.90024,
+      "name": "Windows Internet Key Exchange (IKE) Extension Denial of Service Vulnerability"
+    },
+    {
+      "id": "CVE-2025-11371",
+      "now": 0.96318,
+      "prev": 0.06421,
+      "delta": 0.89897,
+      "name": "Gladinet CentreStack and TrioFox Local File Inclusion Flaw"
+    },
+    {
+      "id": "CVE-2026-20127",
+      "now": 0.91947,
+      "prev": 0.02307,
+      "delta": 0.8964,
+      "name": "Cisco Catalyst SD-WAN Controller Authentication Bypass Vulnerability"
+    },
+    {
+      "id": "CVE-2023-2947",
+      "now": 0.90401,
+      "prev": 0.01316,
+      "delta": 0.89085,
+      "name": "Cross-site Scripting (XSS) - Stored in openemr/openemr"
+    },
+    {
+      "id": "CVE-2023-36884",
+      "now": 0.99439,
+      "prev": 0.10417,
+      "delta": 0.89022,
+      "name": "Windows Search Remote Code Execution Vulnerability"
+    },
+    {
+      "id": "CVE-2025-4123",
+      "now": 0.97396,
+      "prev": 0.08558,
+      "delta": 0.88838,
+      "name": "Grafana Grafana"
     }
   ]
 }
