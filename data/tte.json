@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-02",
+ "updated": "2026-12-03",
  "window_start": 2018,
  "sources": {
-  "cisa_kev": 1766,
+  "cisa_kev": 1810,
   "vulncheck_kev": 0,
   "vulncheck_xdb": 0,
-  "cves_with_tte": 1733
+  "cves_with_tte": 1777
  },
  "by_year": {
   "2018": {
@@ -39,28 +39,28 @@
    "zero_day_pct": 0.277
   },
   "2023": {
-   "n": 166,
+   "n": 168,
    "median": 7,
-   "trimmed_mean": 90.1,
-   "zero_day_pct": 0.283
+   "trimmed_mean": 99.5,
+   "zero_day_pct": 0.28
   },
   "2024": {
-   "n": 164,
-   "median": 16,
-   "trimmed_mean": 64.6,
-   "zero_day_pct": 0.226
+   "n": 166,
+   "median": 17,
+   "trimmed_mean": 70.5,
+   "zero_day_pct": 0.223
   },
   "2025": {
-   "n": 189,
+   "n": 191,
    "median": 7,
-   "trimmed_mean": 40.3,
-   "zero_day_pct": 0.254
+   "trimmed_mean": 43.1,
+   "zero_day_pct": 0.251
   },
   "2026": {
-   "n": 194,
+   "n": 232,
    "median": 4,
-   "trimmed_mean": 12.9,
-   "zero_day_pct": 0.273
+   "trimmed_mean": 12.5,
+   "zero_day_pct": 0.254
   }
  },
  "survival": [
@@ -70,31 +70,31 @@
   },
   {
    "t": 1,
-   "pct": 0.833
+   "pct": 0.832
   },
   {
    "t": 7,
-   "pct": 0.748
+   "pct": 0.74
   },
   {
    "t": 30,
-   "pct": 0.669
+   "pct": 0.658
   },
   {
    "t": 90,
-   "pct": 0.59
+   "pct": 0.58
   },
   {
    "t": 180,
-   "pct": 0.523
+   "pct": 0.514
   },
   {
    "t": 365,
-   "pct": 0.439
+   "pct": 0.431
   },
   {
    "t": 730,
-   "pct": 0.346
+   "pct": 0.339
   }
  ],
  "milestones": [
