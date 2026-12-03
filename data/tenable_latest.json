@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "source": "Tenable newest-plugins RSS",
   "source_url": "https://www.tenable.com/plugins",
   "attribution": "Plugin metadata (c) Tenable, Inc. Syndicated from the public RSS feed; see each link for full details.",
@@ -7,604 +7,612 @@
   "items": [
     {
       "id": null,
-      "title": "Chainguard: corretto-8-dbg: security update to 8.462.08.1-r2",
+      "title": "Chainguard: gemini-cli: security update to 0.72.0-r1gitlab-rails-ce-19.4: security update to 19.4.11-r5gitlab-rails-ce-19.5: security update to 19.5.9-r5",
       "severity": "High",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/490544",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/499139",
       "cves": [
-        "CVE-2018-2825"
+        "CVE-2026-140236"
       ]
     },
     {
       "id": null,
-      "title": "Chainguard: corretto-8-dbg: security update to 8.462.08.1-r2",
+      "title": "Chainguard: gemini-cli: security update to 0.72.0-r1gitlab-rails-ce-19.4: security update to 19.4.11-r5gitlab-rails-ce-19.5: security update to 19.5.9-r5",
       "severity": "High",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/490544",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/499139",
       "cves": [
-        "CVE-2018-2825"
+        "CVE-2026-140236"
       ]
     },
     {
       "id": null,
-      "title": "Chainguard: multiple kibana-9.1 packages: security update to 9.1.10-r7librechat: security update to 0.8.3-r1opensearch-dashboards-2: security update to 2.19.5-r3opensearch-dashboards-2-fips: security update to 2.19.5-r1",
-      "severity": "Critical",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/490543",
-      "cves": [
-        "CVE-2026-29045"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Chainguard: multiple kibana-9.1 packages: security update to 9.1.10-r7librechat: security update to 0.8.3-r1opensearch-dashboards-2: security update to 2.19.5-r3opensearch-dashboards-2-fips: security update to 2.19.5-r1",
-      "severity": "Critical",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/490543",
-      "cves": [
-        "CVE-2026-29045"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Chainguard: multiple heimdal packages: security update to 7.8.0-r1",
+      "title": "Chainguard: hadoop-fips-3.5: security update to 3.5.0-r33",
       "severity": "High",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/490542",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/499138",
       "cves": [
-        "CVE-2022-3437",
-        "CVE-2022-45142"
+        "CVE-2015-2080"
       ]
     },
     {
       "id": null,
-      "title": "Chainguard: multiple heimdal packages: security update to 7.8.0-r1",
+      "title": "Chainguard: hadoop-fips-3.5: security update to 3.5.0-r33",
       "severity": "High",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/490542",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/499138",
       "cves": [
-        "CVE-2022-3437",
-        "CVE-2022-45142"
+        "CVE-2015-2080"
       ]
     },
     {
       "id": null,
-      "title": "Chainguard: grafana-12.4: security update to 12.4.3.02-r0grafana-fips-12.4: security update to 12.4.4-r0",
+      "title": "Chainguard: hadoop-fips-3.5: security update to 3.5.0-r33",
       "severity": "Medium",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/490541",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/499137",
       "cves": [
-        "CVE-2026-33378"
+        "CVE-2016-1000345"
       ]
     },
     {
       "id": null,
-      "title": "Chainguard: grafana-12.4: security update to 12.4.3.02-r0grafana-fips-12.4: security update to 12.4.4-r0",
+      "title": "Chainguard: hadoop-fips-3.5: security update to 3.5.0-r33",
       "severity": "Medium",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/490541",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/499137",
       "cves": [
-        "CVE-2026-33378"
+        "CVE-2016-1000345"
       ]
     },
     {
       "id": null,
-      "title": "Chainguard: multiple mysql-8.0 packages: security update to 8.0.38-r0",
+      "title": "Chainguard: hadoop-fips-3.5: security update to 3.5.0-r33",
       "severity": "Medium",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/490540",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/499136",
       "cves": [
-        "CVE-2019-2819"
+        "CVE-2021-21295",
+        "CVE-2021-21409"
       ]
     },
     {
       "id": null,
-      "title": "Chainguard: multiple mysql-8.0 packages: security update to 8.0.38-r0",
+      "title": "Chainguard: hadoop-fips-3.5: security update to 3.5.0-r33",
       "severity": "Medium",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/490540",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/499136",
       "cves": [
-        "CVE-2019-2819"
+        "CVE-2021-21295",
+        "CVE-2021-21409"
       ]
     },
     {
       "id": null,
-      "title": "Chainguard: multiple ruff packages: security update to 0.15.11-r0typst: security update to 0.14.2-r5",
-      "severity": "Medium",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/490539",
-      "cves": [
-        "CVE-2026-6654"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Chainguard: multiple ruff packages: security update to 0.15.11-r0typst: security update to 0.14.2-r5",
-      "severity": "Medium",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/490539",
-      "cves": [
-        "CVE-2026-6654"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Chainguard: gitlab-rails-ce-fips-18.9: security update to 18.9.8-r8wazuh-dashboard-plugins: security update to 4.14.4-r1",
-      "severity": "Medium",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/490538",
-      "cves": [
-        "CVE-2026-65914"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Chainguard: gitlab-rails-ce-fips-18.9: security update to 18.9.8-r8wazuh-dashboard-plugins: security update to 4.14.4-r1",
-      "severity": "Medium",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/490538",
-      "cves": [
-        "CVE-2026-65914"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Chainguard: multiple kibana-9.4 packages: security update to 9.4.2-r1",
+      "title": "Chainguard: hadoop-fips-3.5: security update to 3.5.0-r33",
       "severity": "High",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/490537",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/499135",
       "cves": [
-        "CVE-2026-45617"
+        "CVE-2016-1000340"
       ]
     },
     {
       "id": null,
-      "title": "Chainguard: multiple kibana-9.4 packages: security update to 9.4.2-r1",
+      "title": "Chainguard: hadoop-fips-3.5: security update to 3.5.0-r33",
       "severity": "High",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/490537",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/499135",
       "cves": [
-        "CVE-2026-45617"
+        "CVE-2016-1000340"
       ]
     },
     {
       "id": null,
-      "title": "Chainguard: cilium-cli: security update to 0.19.5-r3multiple kube-vip packages: security update to 1.2.1-r2",
-      "severity": "Medium",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/490536",
-      "cves": [
-        "CVE-2026-49838"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Chainguard: cilium-cli: security update to 0.19.5-r3multiple kube-vip packages: security update to 1.2.1-r2",
-      "severity": "Medium",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/490536",
-      "cves": [
-        "CVE-2026-49838"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Chainguard: multiple chromium packages: security update to 147.0.7727.101-r0",
-      "severity": "Medium",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/490535",
-      "cves": [
-        "CVE-2026-5892"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Chainguard: multiple chromium packages: security update to 147.0.7727.101-r0",
-      "severity": "Medium",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/490535",
-      "cves": [
-        "CVE-2026-5892"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Chainguard: multiple chromium packages: security update to 148.0.7778.178-r0",
-      "severity": "High",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/490534",
-      "cves": [
-        "CVE-2026-8575"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Chainguard: multiple chromium packages: security update to 148.0.7778.178-r0",
-      "severity": "High",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/490534",
-      "cves": [
-        "CVE-2026-8575"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Chainguard: multiple splunk-otel-collector packages: security update to 0.138.0-r0splunk-otel-collector-fips: security update to 0.138.0-r1multiple vault-1.17 packages: security update to 1.17.6-r23",
-      "severity": "High",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/490533",
-      "cves": [
-        "CVE-2025-6013"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Chainguard: multiple splunk-otel-collector packages: security update to 0.138.0-r0splunk-otel-collector-fips: security update to 0.138.0-r1multiple vault-1.17 packages: security update to 1.17.6-r23",
-      "severity": "High",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/490533",
-      "cves": [
-        "CVE-2025-6013"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Chainguard: arangodb-3.12: security update to 3.12.11-r1gitlab-rails-ce-fips-19.1: security update to 19.1.7-r5keep-ui: security update to 0.54.2-r8keep-ui-fips: security update to 0.54.2-r11multiple kibana-9.2 packages: security update to 9.2.8-r20kibana-9.3: security update to 9.3.8-r3multiple langfuse-4 packages: security update to 4.27.0-r1multiple langfuse-fips-4 packages: security update to 4.26.0-r1nextcloud-server-32: security update to 32.0.14-r1nextcloud-server-34: security update to 34.0.3-r3multiple opensearch-dashboards-2 packages: security update to 2.19.6-r16multiple opensearch-dashboards-2-fips packages: security update to 2.19.6-r5multiple opensearch-dashboards-3 packages: security update to 3.8.0-r1prism: security update to 5.16.0-r7multiple tileserver-gl packages: security update to 5.6.0-r14tileserver-gl-fips: security update to 5.6.0-r13multiple unleash packages: security update to 8.1.0-r2unleash-proxy: security update to 1.4.19-r9multiple vitess-24 packages: security update to 24.0.2-r19vitess-24-compat: security update to 24.0.3-r7multiple wazuh-dashboard packages: security update to 4.14.7-r14multiple wazuh-dashboard-fips packages: security update to 4.14.7-r13yaml-language-server: security update to 1.24.0-r5",
-      "severity": "High",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/490532",
-      "cves": [
-        "CVE-2026-75931"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Chainguard: arangodb-3.12: security update to 3.12.11-r1gitlab-rails-ce-fips-19.1: security update to 19.1.7-r5keep-ui: security update to 0.54.2-r8keep-ui-fips: security update to 0.54.2-r11multiple kibana-9.2 packages: security update to 9.2.8-r20kibana-9.3: security update to 9.3.8-r3multiple langfuse-4 packages: security update to 4.27.0-r1multiple langfuse-fips-4 packages: security update to 4.26.0-r1nextcloud-server-32: security update to 32.0.14-r1nextcloud-server-34: security update to 34.0.3-r3multiple opensearch-dashboards-2 packages: security update to 2.19.6-r16multiple opensearch-dashboards-2-fips packages: security update to 2.19.6-r5multiple opensearch-dashboards-3 packages: security update to 3.8.0-r1prism: security update to 5.16.0-r7multiple tileserver-gl packages: security update to 5.6.0-r14tileserver-gl-fips: security update to 5.6.0-r13multiple unleash packages: security update to 8.1.0-r2unleash-proxy: security update to 1.4.19-r9multiple vitess-24 packages: security update to 24.0.2-r19vitess-24-compat: security update to 24.0.3-r7multiple wazuh-dashboard packages: security update to 4.14.7-r14multiple wazuh-dashboard-fips packages: security update to 4.14.7-r13yaml-language-server: security update to 1.24.0-r5",
-      "severity": "High",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/490532",
-      "cves": [
-        "CVE-2026-75931"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Chainguard: multiple firefox packages: security update to 148.0-r0",
-      "severity": "Medium",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/490531",
-      "cves": [
-        "CVE-2026-2802"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Chainguard: multiple firefox packages: security update to 148.0-r0",
-      "severity": "Medium",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/490531",
-      "cves": [
-        "CVE-2026-2802"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Chainguard: multiple mysql-8.0 packages: security update to 8.0.38-r0",
-      "severity": "Medium",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/490530",
-      "cves": [
-        "CVE-2021-2298"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Chainguard: multiple mysql-8.0 packages: security update to 8.0.38-r0",
-      "severity": "Medium",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/490530",
-      "cves": [
-        "CVE-2021-2298"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Chainguard: multiple linux-aws-6.12 packages: security update to 6.12.85-r2",
-      "severity": "Medium",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/490529",
-      "cves": [
-        "CVE-2026-43127"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Chainguard: multiple linux-aws-6.12 packages: security update to 6.12.85-r2",
-      "severity": "Medium",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/490529",
-      "cves": [
-        "CVE-2026-43127"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Chainguard: multiple kibana-8.19 packages: security update to 8.19.15-r0multiple kibana-9.0 packages: security update to 9.0.8-r32kibana-9.2: security update to 9.2.5-r0librechat: security update to 0.8.1-r0",
-      "severity": "Critical",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/490528",
-      "cves": [
-        "CVE-2025-13204"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Chainguard: multiple kibana-8.19 packages: security update to 8.19.15-r0multiple kibana-9.0 packages: security update to 9.0.8-r32kibana-9.2: security update to 9.2.5-r0librechat: security update to 0.8.1-r0",
-      "severity": "Critical",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/490528",
-      "cves": [
-        "CVE-2025-13204"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Chainguard: multiple chromium packages: security update to 158.0.8127.88-r0multiple chromium-lang packages: security update to 158.0.8127.36-r0",
-      "severity": "High",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/490527",
-      "cves": [
-        "CVE-2026-130945"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Chainguard: multiple chromium packages: security update to 158.0.8127.88-r0multiple chromium-lang packages: security update to 158.0.8127.36-r0",
-      "severity": "High",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/490527",
-      "cves": [
-        "CVE-2026-130945"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Chainguard: redisinsight: security update to 3.8.0-r1",
-      "severity": "Medium",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/490526",
-      "cves": [
-        "CVE-2026-73651"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Chainguard: redisinsight: security update to 3.8.0-r1",
-      "severity": "Medium",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/490526",
-      "cves": [
-        "CVE-2026-73651"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Chainguard: tbot: security update to 18.9.2-r2multiple teleport-17 packages: security update to 17.7.26-r1multiple teleport-18 packages: security update to 18.9.2-r1multiple teleport-18.6 packages: security update to 18.6.8-r30teleport-operator-fips-16: security update to 16.5.18-r20",
-      "severity": "High",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/490525",
-      "cves": [
-        "CVE-2026-12681"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Chainguard: tbot: security update to 18.9.2-r2multiple teleport-17 packages: security update to 17.7.26-r1multiple teleport-18 packages: security update to 18.9.2-r1multiple teleport-18.6 packages: security update to 18.6.8-r30teleport-operator-fips-16: security update to 16.5.18-r20",
-      "severity": "High",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/490525",
-      "cves": [
-        "CVE-2026-12681"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Chainguard: hadoop-fips-3.3.6: security update to 3.3.6-r21",
-      "severity": "High",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/490524",
-      "cves": [
-        "CVE-2022-28108"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Chainguard: hadoop-fips-3.3.6: security update to 3.3.6-r21",
-      "severity": "High",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/490524",
-      "cves": [
-        "CVE-2022-28108"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Chainguard: multiple chromium packages: security update to 158.0.8127.88-r0multiple chromium-lang packages: security update to 158.0.8127.36-r0",
-      "severity": "Medium",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/490523",
-      "cves": [
-        "CVE-2026-131040"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Chainguard: multiple chromium packages: security update to 158.0.8127.88-r0multiple chromium-lang packages: security update to 158.0.8127.36-r0",
-      "severity": "Medium",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/490523",
-      "cves": [
-        "CVE-2026-131040"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Chainguard: multiple chromium packages: security update to 151.0.7922.75-r0",
-      "severity": "Critical",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/490522",
-      "cves": [
-        "CVE-2026-17682"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Chainguard: multiple chromium packages: security update to 151.0.7922.75-r0",
-      "severity": "Critical",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/490522",
-      "cves": [
-        "CVE-2026-17682"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Chainguard: datahub-ingestion-fips: security update to 1.5.0.1-r2kubeflow-pipelines-visualization-server: security update to 2.16.1-r2",
-      "severity": "Medium",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/490521",
-      "cves": [
-        "CVE-2026-44897"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Chainguard: datahub-ingestion-fips: security update to 1.5.0.1-r2kubeflow-pipelines-visualization-server: security update to 2.16.1-r2",
-      "severity": "Medium",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/490521",
-      "cves": [
-        "CVE-2026-44897"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Chainguard: multiple eco-python-openssl-4 packages, multiple openssl-4.0 packages: security update to 4.0.2-r0multiple openssl-3.5 packages: security update to 3.5.8-r0",
-      "severity": "High",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/490520",
-      "cves": [
-        "CVE-2026-63075"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Chainguard: multiple eco-python-openssl-4 packages, multiple openssl-4.0 packages: security update to 4.0.2-r0multiple openssl-3.5 packages: security update to 3.5.8-r0",
-      "severity": "High",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/490520",
-      "cves": [
-        "CVE-2026-63075"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Chainguard: py3.13-vici: security update to 6.1.0-r1",
+      "title": "Chainguard: cinc-auditor: security update to 7.1.7-r11ruby3.3-fluentd-kubernetes-daemonset-1.19-kinesis: security update to 1.19.4.1.2-r4ruby3.3-fluentd-kubernetes-daemonset-1.20-kinesis: security update to 1.20.1.1.1-r1ruby4.0-fluentd-kubernetes-daemonset-1.19-kinesis: security update to 1.19.4.1.2-r3",
       "severity": "Low",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/490519",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/499134",
       "cves": [
-        "CVE-2026-78131"
+        "CVE-2026-141529"
       ]
     },
     {
       "id": null,
-      "title": "Chainguard: py3.13-vici: security update to 6.1.0-r1",
+      "title": "Chainguard: cinc-auditor: security update to 7.1.7-r11ruby3.3-fluentd-kubernetes-daemonset-1.19-kinesis: security update to 1.19.4.1.2-r4ruby3.3-fluentd-kubernetes-daemonset-1.20-kinesis: security update to 1.20.1.1.1-r1ruby4.0-fluentd-kubernetes-daemonset-1.19-kinesis: security update to 1.19.4.1.2-r3",
       "severity": "Low",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/490519",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/499134",
       "cves": [
-        "CVE-2026-78131"
+        "CVE-2026-141529"
       ]
     },
     {
       "id": null,
-      "title": "Chainguard: multiple bat packages: security update to 0.24.0-r2berg: security update to 0.3.5-r2pgcat: security update to 1.2.0-r1zed: security update to 0.147.2-r0multiple zellij packages: security update to 0.42.1-r0",
+      "title": "Chainguard: hadoop-fips-3.5: security update to 3.5.0-r33",
+      "severity": "Critical",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/499133",
+      "cves": [
+        "CVE-2019-14540",
+        "CVE-2019-16335"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: hadoop-fips-3.5: security update to 3.5.0-r33",
+      "severity": "Critical",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/499133",
+      "cves": [
+        "CVE-2019-14540",
+        "CVE-2019-16335"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: hadoop-fips-3.5: security update to 3.5.0-r33",
+      "severity": "High",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/499132",
+      "cves": [
+        "CVE-2020-36181"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: hadoop-fips-3.5: security update to 3.5.0-r33",
+      "severity": "High",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/499132",
+      "cves": [
+        "CVE-2020-36181"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: hadoop-fips-3.5: security update to 3.5.0-r33",
+      "severity": "High",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/499131",
+      "cves": [
+        "CVE-2026-24400"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: hadoop-fips-3.5: security update to 3.5.0-r33",
+      "severity": "High",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/499131",
+      "cves": [
+        "CVE-2026-24400"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: hadoop-fips-3.5: security update to 3.5.0-r33",
       "severity": "Medium",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/490518",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/499130",
       "cves": [
-        "CVE-2024-43806"
+        "CVE-2018-12536"
       ]
     },
     {
       "id": null,
-      "title": "Chainguard: multiple bat packages: security update to 0.24.0-r2berg: security update to 0.3.5-r2pgcat: security update to 1.2.0-r1zed: security update to 0.147.2-r0multiple zellij packages: security update to 0.42.1-r0",
+      "title": "Chainguard: hadoop-fips-3.5: security update to 3.5.0-r33",
       "severity": "Medium",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/490518",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/499130",
       "cves": [
-        "CVE-2024-43806"
+        "CVE-2018-12536"
       ]
     },
     {
       "id": null,
-      "title": "Chainguard: awx: security update to 24.6.1-r66commercial-gitlab-rails-ee-19.1: security update to 19.1.7-r3multiple commercial-gitlab-rails-ee-19.2 packages: security update to 19.2.7-r1multiple commercial-gitlab-rails-ee-19.3 packages: security update to 19.3.3-r1multiple commercial-gitlab-rails-ee-19.4 packages: security update to 19.4.1-r1commercial-gitlab-rails-ee-fips-19.1: security update to 19.1.9-r0gitlab-rails-ce-19.0: security update to 19.0.10-r0multiple gitlab-rails-ce-19.1 packages: security update to 19.1.8-r8gitlab-rails-ce-19.2: security update to 19.2.7-r6gitlab-rails-ce-19.3: security update to 19.3.3-r5gitlab-rails-ce-19.4: security update to 19.4.1-r3gitlab-rails-ce-fips-19.0: security update to 19.0.9-r2gitlab-rails-ce-fips-19.2: security update to 19.2.7-r5gitlab-rails-ce-fips-19.3: security update to 19.3.3-r3gitlab-rails-ce-fips-19.4: security update to 19.4.1-r5multiple kibana-8.19 packages: security update to 8.19.22-r4kibana-9.2: security update to 9.2.8-r25kubeflow-centraldashboard: security update to 2.0.0-r5lambda-nodejs22: security update to 4.0.2-r4multiple langfuse-3 packages: security update to 3.225.11-r2multiple langfuse-4 packages: security update to 4.49.0-r0lerna: security update to 10.0.1-r8librechat: security update to 0.8.7-r16multiple nextcloud-server-33 packages: security update to 33.0.9-r1nextcloud-server-34: security update to 34.0.4-r2nextcloud-server-35: security update to 35.0.0-r1opensearch-dashboards-2: security update to 2.19.6-r21opensearch-dashboards-2-fips: security update to 2.19.6-r10multiple opensearch-dashboards-3 packages, redisinsight: security update to 3.8.0-r8opensearch-dashboards-3-fips: security update to 3.8.0-r5prism: security update to 5.16.0-r13semaphore: security update to 2.19.12-r3multiple wazuh-dashboard packages: security update to 4.14.8-r3",
+      "title": "Chainguard: hadoop-fips-3.5: security update to 3.5.0-r33",
       "severity": "High",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/490517",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/499129",
       "cves": [
-        "CVE-2026-101906"
+        "CVE-2020-10650"
       ]
     },
     {
       "id": null,
-      "title": "Chainguard: awx: security update to 24.6.1-r66commercial-gitlab-rails-ee-19.1: security update to 19.1.7-r3multiple commercial-gitlab-rails-ee-19.2 packages: security update to 19.2.7-r1multiple commercial-gitlab-rails-ee-19.3 packages: security update to 19.3.3-r1multiple commercial-gitlab-rails-ee-19.4 packages: security update to 19.4.1-r1commercial-gitlab-rails-ee-fips-19.1: security update to 19.1.9-r0gitlab-rails-ce-19.0: security update to 19.0.10-r0multiple gitlab-rails-ce-19.1 packages: security update to 19.1.8-r8gitlab-rails-ce-19.2: security update to 19.2.7-r6gitlab-rails-ce-19.3: security update to 19.3.3-r5gitlab-rails-ce-19.4: security update to 19.4.1-r3gitlab-rails-ce-fips-19.0: security update to 19.0.9-r2gitlab-rails-ce-fips-19.2: security update to 19.2.7-r5gitlab-rails-ce-fips-19.3: security update to 19.3.3-r3gitlab-rails-ce-fips-19.4: security update to 19.4.1-r5multiple kibana-8.19 packages: security update to 8.19.22-r4kibana-9.2: security update to 9.2.8-r25kubeflow-centraldashboard: security update to 2.0.0-r5lambda-nodejs22: security update to 4.0.2-r4multiple langfuse-3 packages: security update to 3.225.11-r2multiple langfuse-4 packages: security update to 4.49.0-r0lerna: security update to 10.0.1-r8librechat: security update to 0.8.7-r16multiple nextcloud-server-33 packages: security update to 33.0.9-r1nextcloud-server-34: security update to 34.0.4-r2nextcloud-server-35: security update to 35.0.0-r1opensearch-dashboards-2: security update to 2.19.6-r21opensearch-dashboards-2-fips: security update to 2.19.6-r10multiple opensearch-dashboards-3 packages, redisinsight: security update to 3.8.0-r8opensearch-dashboards-3-fips: security update to 3.8.0-r5prism: security update to 5.16.0-r13semaphore: security update to 2.19.12-r3multiple wazuh-dashboard packages: security update to 4.14.8-r3",
+      "title": "Chainguard: hadoop-fips-3.5: security update to 3.5.0-r33",
       "severity": "High",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/490517",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/499129",
       "cves": [
-        "CVE-2026-101906"
+        "CVE-2020-10650"
       ]
     },
     {
       "id": null,
-      "title": "Chainguard: multiple nginx-mainline packages: security update to 1.29.7-r0multiple nginx-stable packages: security update to 1.28.3-r0",
+      "title": "Chainguard: gemini-cli: security update to 0.72.0-r1",
       "severity": "High",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/490516",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/499128",
       "cves": [
-        "CVE-2026-32647"
+        "CVE-2026-140240"
       ]
     },
     {
       "id": null,
-      "title": "Chainguard: multiple nginx-mainline packages: security update to 1.29.7-r0multiple nginx-stable packages: security update to 1.28.3-r0",
+      "title": "Chainguard: gemini-cli: security update to 0.72.0-r1",
       "severity": "High",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/490516",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/499128",
       "cves": [
-        "CVE-2026-32647"
+        "CVE-2026-140240"
       ]
     },
     {
       "id": null,
-      "title": "Chainguard: multiple chromium packages: security update to 150.0.7871.100-r2",
+      "title": "Chainguard: gitlab-rails-ce-19.6: security update to 19.6.2-r7salesforce-cli: security update to 2.161.13-r0",
       "severity": "High",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/490515",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/499127",
       "cves": [
-        "CVE-2026-13834"
+        "CVE-2026-140001"
       ]
     },
     {
       "id": null,
-      "title": "Chainguard: multiple chromium packages: security update to 150.0.7871.100-r2",
+      "title": "Chainguard: gitlab-rails-ce-19.6: security update to 19.6.2-r7salesforce-cli: security update to 2.161.13-r0",
       "severity": "High",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/490515",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/499127",
       "cves": [
-        "CVE-2026-13834"
+        "CVE-2026-140001"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: gemini-cli: security update to 0.72.0-r1gitlab-rails-ce-19.4: security update to 19.4.11-r5gitlab-rails-ce-19.5: security update to 19.5.9-r5",
+      "severity": "High",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/499126",
+      "cves": [
+        "CVE-2026-140235"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: gemini-cli: security update to 0.72.0-r1gitlab-rails-ce-19.4: security update to 19.4.11-r5gitlab-rails-ce-19.5: security update to 19.5.9-r5",
+      "severity": "High",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/499126",
+      "cves": [
+        "CVE-2026-140235"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: cinc-auditor: security update to 7.1.7-r11ruby3.3-fluentd-kubernetes-daemonset-1.19-kinesis: security update to 1.19.4.1.2-r4ruby3.3-fluentd-kubernetes-daemonset-1.20-kinesis: security update to 1.20.1.1.1-r1ruby4.0-fluentd-kubernetes-daemonset-1.19-kinesis: security update to 1.19.4.1.2-r3",
+      "severity": "Low",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/499125",
+      "cves": [
+        "CVE-2026-141535"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: cinc-auditor: security update to 7.1.7-r11ruby3.3-fluentd-kubernetes-daemonset-1.19-kinesis: security update to 1.19.4.1.2-r4ruby3.3-fluentd-kubernetes-daemonset-1.20-kinesis: security update to 1.20.1.1.1-r1ruby4.0-fluentd-kubernetes-daemonset-1.19-kinesis: security update to 1.19.4.1.2-r3",
+      "severity": "Low",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/499125",
+      "cves": [
+        "CVE-2026-141535"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: hadoop-fips-3.5: security update to 3.5.0-r33",
+      "severity": "High",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/499124",
+      "cves": [
+        "CVE-2020-36182"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: hadoop-fips-3.5: security update to 3.5.0-r33",
+      "severity": "High",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/499124",
+      "cves": [
+        "CVE-2020-36182"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: cinc-auditor: security update to 7.1.7-r11ruby3.3-fluentd-kubernetes-daemonset-1.19-kinesis: security update to 1.19.4.1.2-r4ruby3.3-fluentd-kubernetes-daemonset-1.20-kinesis: security update to 1.20.1.1.1-r1ruby4.0-fluentd-kubernetes-daemonset-1.19-kinesis: security update to 1.19.4.1.2-r3",
+      "severity": "Low",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/499123",
+      "cves": [
+        "CVE-2026-141530"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: cinc-auditor: security update to 7.1.7-r11ruby3.3-fluentd-kubernetes-daemonset-1.19-kinesis: security update to 1.19.4.1.2-r4ruby3.3-fluentd-kubernetes-daemonset-1.20-kinesis: security update to 1.20.1.1.1-r1ruby4.0-fluentd-kubernetes-daemonset-1.19-kinesis: security update to 1.19.4.1.2-r3",
+      "severity": "Low",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/499123",
+      "cves": [
+        "CVE-2026-141530"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: hadoop-fips-3.5: security update to 3.5.0-r33",
+      "severity": "Medium",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/499122",
+      "cves": [
+        "CVE-2020-13959"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: hadoop-fips-3.5: security update to 3.5.0-r33",
+      "severity": "Medium",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/499122",
+      "cves": [
+        "CVE-2020-13959"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: hadoop-fips-3.5: security update to 3.5.0-r33",
+      "severity": "High",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/499121",
+      "cves": [
+        "CVE-2024-52012"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: hadoop-fips-3.5: security update to 3.5.0-r33",
+      "severity": "High",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/499121",
+      "cves": [
+        "CVE-2024-52012"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: hadoop-fips-3.5: security update to 3.5.0-r33",
+      "severity": "High",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/499120",
+      "cves": [
+        "CVE-2021-37136"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: hadoop-fips-3.5: security update to 3.5.0-r33",
+      "severity": "High",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/499120",
+      "cves": [
+        "CVE-2021-37136"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: hadoop-fips-3.5: security update to 3.5.0-r33",
+      "severity": "Critical",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/499119",
+      "cves": [
+        "CVE-2019-20444"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: hadoop-fips-3.5: security update to 3.5.0-r33",
+      "severity": "Critical",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/499119",
+      "cves": [
+        "CVE-2019-20444"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: hadoop-fips-3.5: security update to 3.5.0-r33",
+      "severity": "Medium",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/499118",
+      "cves": [
+        "CVE-2012-5783",
+        "CVE-2012-6153"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: hadoop-fips-3.5: security update to 3.5.0-r33",
+      "severity": "Medium",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/499118",
+      "cves": [
+        "CVE-2012-5783",
+        "CVE-2012-6153"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: hadoop-fips-3.5: security update to 3.5.0-r33",
+      "severity": "High",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/499117",
+      "cves": [
+        "CVE-2016-1000344"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: hadoop-fips-3.5: security update to 3.5.0-r33",
+      "severity": "High",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/499117",
+      "cves": [
+        "CVE-2016-1000344"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: hadoop-fips-3.5: security update to 3.5.0-r33",
+      "severity": "Critical",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/499116",
+      "cves": [
+        "CVE-2018-11307"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: hadoop-fips-3.5: security update to 3.5.0-r33",
+      "severity": "Critical",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/499116",
+      "cves": [
+        "CVE-2018-11307"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: hadoop-fips-3.5: security update to 3.5.0-r33",
+      "severity": "Critical",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/499115",
+      "cves": [
+        "CVE-2017-17485",
+        "CVE-2017-7525"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: hadoop-fips-3.5: security update to 3.5.0-r33",
+      "severity": "Critical",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/499115",
+      "cves": [
+        "CVE-2017-17485",
+        "CVE-2017-7525"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: hadoop-fips-3.5: security update to 3.5.0-r33",
+      "severity": "High",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/499114",
+      "cves": [
+        "CVE-2020-9493",
+        "CVE-2022-23307"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: hadoop-fips-3.5: security update to 3.5.0-r33",
+      "severity": "High",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/499114",
+      "cves": [
+        "CVE-2020-9493",
+        "CVE-2022-23307"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: dotstatsuite-supercore: security update to 3.1.0_git20261022-r9kubeflow-pipelines-frontend: security update to 2.18.3-r0multiple langfuse-4 packages: security update to 4.83.0-r4librechat: security update to 0.8.8-r14",
+      "severity": "Medium",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/499113",
+      "cves": [
+        "CVE-2026-141469"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: dotstatsuite-supercore: security update to 3.1.0_git20261022-r9kubeflow-pipelines-frontend: security update to 2.18.3-r0multiple langfuse-4 packages: security update to 4.83.0-r4librechat: security update to 0.8.8-r14",
+      "severity": "Medium",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/499113",
+      "cves": [
+        "CVE-2026-141469"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: gitlab-rails-ce-19.4: security update to 19.4.11-r5gitlab-rails-ce-19.5: security update to 19.5.9-r5multiple thingsboard-tb-js-executor packages: security update to 4.4.1-r1",
+      "severity": "High",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/499112",
+      "cves": [
+        "CVE-2026-140242"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: gitlab-rails-ce-19.4: security update to 19.4.11-r5gitlab-rails-ce-19.5: security update to 19.5.9-r5multiple thingsboard-tb-js-executor packages: security update to 4.4.1-r1",
+      "severity": "High",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/499112",
+      "cves": [
+        "CVE-2026-140242"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: hadoop-fips-3.5: security update to 3.5.0-r33",
+      "severity": "Critical",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/499111",
+      "cves": [
+        "CVE-2017-7658"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: hadoop-fips-3.5: security update to 3.5.0-r33",
+      "severity": "Critical",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/499111",
+      "cves": [
+        "CVE-2017-7658"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: hadoop-fips-3.5: security update to 3.5.0-r33",
+      "severity": "High",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/499110",
+      "cves": [
+        "CVE-2020-5529"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: hadoop-fips-3.5: security update to 3.5.0-r33",
+      "severity": "High",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/499110",
+      "cves": [
+        "CVE-2020-5529"
       ]
     }
   ]

@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "source": "FIRST EPSS",
-  "current_date": "2026-12-01",
-  "previous_date": "2026-11-25",
+  "current_date": "2026-12-03",
+  "previous_date": "2026-11-26",
   "risers": [
     {
       "id": "CVE-2026-43284",
@@ -110,6 +110,13 @@
       "name": "Apache Tomcat: Fix for CVE-2026-29146 allowed bypass of EncryptInterceptor"
     },
     {
+      "id": "CVE-2025-25181",
+      "now": 0.93667,
+      "prev": 0.01761,
+      "delta": 0.91906,
+      "name": "Advantive VeraCore"
+    },
+    {
       "id": "CVE-2026-43500",
       "now": 0.94118,
       "prev": 0.02617,
@@ -206,13 +213,6 @@
       "prev": 0.10417,
       "delta": 0.89022,
       "name": "Windows Search Remote Code Execution Vulnerability"
-    },
-    {
-      "id": "CVE-2025-4123",
-      "now": 0.97396,
-      "prev": 0.08558,
-      "delta": 0.88838,
-      "name": "Grafana Grafana"
     }
   ],
   "newly_high": [
@@ -322,6 +322,13 @@
       "name": "Apache Tomcat: Fix for CVE-2026-29146 allowed bypass of EncryptInterceptor"
     },
     {
+      "id": "CVE-2025-25181",
+      "now": 0.93667,
+      "prev": 0.01761,
+      "delta": 0.91906,
+      "name": "Advantive VeraCore"
+    },
+    {
       "id": "CVE-2026-43500",
       "now": 0.94118,
       "prev": 0.02617,
@@ -418,13 +425,6 @@
       "prev": 0.10417,
       "delta": 0.89022,
       "name": "Windows Search Remote Code Execution Vulnerability"
-    },
-    {
-      "id": "CVE-2025-4123",
-      "now": 0.97396,
-      "prev": 0.08558,
-      "delta": 0.88838,
-      "name": "Grafana Grafana"
     }
   ]
 }
