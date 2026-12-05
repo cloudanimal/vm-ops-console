@@ -1,699 +1,647 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "source": "Tenable newest-plugins RSS",
   "source_url": "https://www.tenable.com/plugins",
   "attribution": "Plugin metadata (c) Tenable, Inc. Syndicated from the public RSS feed; see each link for full details.",
   "count": 60,
   "items": [
     {
-      "id": null,
-      "title": "Echo: glib2.0: security update to 2.84.4-3~deb13u5+e2",
+      "id": "394252",
+      "title": "Ubuntu 18.04 LTS / 20.04 LTS / 22.04 LTS / 24.04 LTS / 26.04 LTS : cyrus-imapd vulnerabilities (USN-9513-1)",
       "severity": "Medium",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/499417",
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394252",
       "cves": [
-        "CVE-2026-140124"
+        "CVE-2026-47081",
+        "CVE-2026-47082",
+        "CVE-2026-47084",
+        "CVE-2026-47085",
+        "CVE-2026-47086",
+        "CVE-2026-47087",
+        "CVE-2026-47088",
+        "CVE-2026-47089"
       ]
     },
     {
-      "id": null,
-      "title": "Echo: glib2.0: security update to 2.84.4-3~deb13u5+e2",
-      "severity": "Medium",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/499417",
-      "cves": [
-        "CVE-2026-140124"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Echo: samba: security update to 2:4.22.11+dfsg-0+deb13u1+e3",
-      "severity": "Medium",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/499416",
-      "cves": [
-        "CVE-2026-135111"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Echo: samba: security update to 2:4.22.11+dfsg-0+deb13u1+e3",
-      "severity": "Medium",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/499416",
-      "cves": [
-        "CVE-2026-135111"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Echo: samba: security update to 2:4.22.11+dfsg-0+deb13u1+e2",
-      "severity": "Medium",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/499415",
-      "cves": [
-        "CVE-2026-125635"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Echo: samba: security update to 2:4.22.11+dfsg-0+deb13u1+e2",
-      "severity": "Medium",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/499415",
-      "cves": [
-        "CVE-2026-125635"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Echo: glib2.0: security update to 2.84.4-3~deb13u5+e3",
-      "severity": "Medium",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/499414",
-      "cves": [
-        "CVE-2026-139844"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Echo: glib2.0: security update to 2.84.4-3~deb13u5+e3",
-      "severity": "Medium",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/499414",
-      "cves": [
-        "CVE-2026-139844"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Alpine: multiple xen packages: security update to 4.20.5-r1",
+      "id": "394251",
+      "title": "Ubuntu 22.04 LTS : pymatgen vulnerability (USN-9506-1)",
       "severity": "High",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/499413",
-      "cves": [
-        "CVE-2026-142563",
-        "CVE-2026-142564"
-      ]
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394251",
+      "cves": []
     },
     {
-      "id": null,
-      "title": "Alpine: multiple xen packages: security update to 4.20.5-r1",
-      "severity": "High",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/499413",
-      "cves": [
-        "CVE-2026-142563",
-        "CVE-2026-142564"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Alpine: multiple xen packages: security update to 4.22.0-r5",
+      "id": "394250",
+      "title": "Ubuntu 16.04 LTS : swauth vulnerability (USN-9521-1)",
       "severity": "Critical",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/499412",
-      "cves": [
-        "CVE-2026-119781",
-        "CVE-2026-119782",
-        "CVE-2026-119783"
-      ]
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394250",
+      "cves": []
     },
     {
-      "id": null,
-      "title": "Alpine: multiple xen packages: security update to 4.22.0-r5",
+      "id": "394249",
+      "title": "Ubuntu 16.04 LTS / 18.04 LTS : python-eventlet vulnerability (USN-9514-1)",
+      "severity": "Medium",
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394249",
+      "cves": []
+    },
+    {
+      "id": "394248",
+      "title": "Ubuntu 14.04 LTS / 16.04 LTS / 18.04 LTS / 20.04 LTS / 22.04 LTS / 24.04 LTS / 26.04 LTS / 26.10 : rsyslog vulnerabilities (USN-9527-1)",
+      "severity": "Info",
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394248",
+      "cves": []
+    },
+    {
+      "id": "394247",
+      "title": "Ubuntu 14.04 LTS / 16.04 LTS : nbd vulnerability (USN-9497-1)",
       "severity": "Critical",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/499412",
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394247",
+      "cves": []
+    },
+    {
+      "id": "394246",
+      "title": "Ubuntu 16.04 LTS / 18.04 LTS : yubikey-val vulnerabilities (USN-9525-1)",
+      "severity": "High",
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394246",
       "cves": [
-        "CVE-2026-119781",
-        "CVE-2026-119782",
-        "CVE-2026-119783"
+        "CVE-2020-10184",
+        "CVE-2020-10185"
       ]
     },
     {
-      "id": null,
-      "title": "Alpine: multiple xen packages: security update to 4.22.0-r2",
+      "id": "394245",
+      "title": "Ubuntu 18.04 LTS : libmaxminddb vulnerability (USN-9490-1)",
+      "severity": "Medium",
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394245",
+      "cves": []
+    },
+    {
+      "id": "394244",
+      "title": "Ubuntu 14.04 LTS / 16.04 LTS / 18.04 LTS / 20.04 LTS / 22.04 LTS / 24.04 LTS / 26.04 LTS : ruby-oj vulnerabilities (USN-9518-1)",
+      "severity": "Medium",
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394244",
+      "cves": [
+        "CVE-2026-54500",
+        "CVE-2026-54502",
+        "CVE-2026-54592",
+        "CVE-2026-54896",
+        "CVE-2026-54897",
+        "CVE-2026-54898",
+        "CVE-2026-54899",
+        "CVE-2026-54900",
+        "CVE-2026-54901",
+        "CVE-2026-54902",
+        "CVE-2026-54903"
+      ]
+    },
+    {
+      "id": "394243",
+      "title": "Ubuntu 16.04 LTS : kedpm vulnerability (USN-9485-1)",
+      "severity": "High",
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394243",
+      "cves": []
+    },
+    {
+      "id": "394242",
+      "title": "Ubuntu 14.04 LTS / 16.04 LTS / 18.04 LTS / 20.04 LTS / 22.04 LTS : libpgjava vulnerabilities (USN-9491-1)",
       "severity": "Critical",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/499411",
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394242",
       "cves": [
-        "CVE-2023-20593",
-        "CVE-2023-34321",
-        "CVE-2026-102699",
-        "CVE-2026-102702",
-        "CVE-2026-79608",
-        "CVE-2026-79610",
-        "CVE-2026-79611"
+        "CVE-2022-21724",
+        "CVE-2022-31197",
+        "CVE-2022-41946",
+        "CVE-2024-1597"
       ]
     },
     {
-      "id": null,
-      "title": "Alpine: multiple xen packages: security update to 4.22.0-r2",
+      "id": "394241",
+      "title": "Ubuntu 16.04 LTS : w3m vulnerability (USN-9524-1)",
+      "severity": "High",
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394241",
+      "cves": []
+    },
+    {
+      "id": "394240",
+      "title": "Ubuntu 14.04 LTS / 16.04 LTS / 18.04 LTS / 20.04 LTS / 22.04 LTS / 24.04 LTS : tcpdf vulnerabilities (USN-9522-1)",
+      "severity": "Medium",
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394240",
+      "cves": [
+        "CVE-2024-22640",
+        "CVE-2024-22641",
+        "CVE-2024-32489",
+        "CVE-2024-51058",
+        "CVE-2024-56519",
+        "CVE-2024-56520",
+        "CVE-2024-56522",
+        "CVE-2024-56527"
+      ]
+    },
+    {
+      "id": "394239",
+      "title": "Ubuntu 18.04 LTS / 20.04 LTS / 22.04 LTS / 24.04 LTS : orthanc vulnerabilities (USN-9517-1)",
+      "severity": "Medium",
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394239",
+      "cves": [
+        "CVE-2023-33466",
+        "CVE-2025-15581"
+      ]
+    },
+    {
+      "id": "394238",
+      "title": "Ubuntu 16.04 LTS / 18.04 LTS / 20.04 LTS / 22.04 LTS / 24.04 LTS / 26.04 LTS : mapserver vulnerabilities (USN-9495-1)",
       "severity": "Critical",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/499411",
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394238",
       "cves": [
-        "CVE-2023-20593",
-        "CVE-2023-34321",
-        "CVE-2026-102699",
-        "CVE-2026-102702",
-        "CVE-2026-79608",
-        "CVE-2026-79610",
-        "CVE-2026-79611"
+        "CVE-2021-32062",
+        "CVE-2025-59431",
+        "CVE-2026-33721",
+        "CVE-2026-42030",
+        "CVE-2026-45104",
+        "CVE-2026-54355",
+        "CVE-2026-77323",
+        "CVE-2026-77324",
+        "CVE-2026-77325",
+        "CVE-2026-77326",
+        "CVE-2026-77328"
       ]
     },
     {
-      "id": null,
-      "title": "Alpine: multiple valkey packages: security update to 9.1.3-r0",
+      "id": "394237",
+      "title": "Ubuntu 16.04 LTS / 18.04 LTS : php-horde-imp vulnerability (USN-9505-1)",
       "severity": "High",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/499410",
-      "cves": [
-        "CVE-2026-56684",
-        "CVE-2026-63639"
-      ]
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394237",
+      "cves": []
     },
     {
-      "id": null,
-      "title": "Alpine: multiple valkey packages: security update to 9.1.3-r0",
+      "id": "394236",
+      "title": "Ubuntu 22.04 LTS / 24.04 LTS : openh264 vulnerability (USN-9499-1)",
       "severity": "High",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/499410",
-      "cves": [
-        "CVE-2026-56684",
-        "CVE-2026-63639"
-      ]
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394236",
+      "cves": []
     },
     {
-      "id": null,
-      "title": "Alpine: multiple unbound packages, py3-unbound: security update to 1.26.2-r0",
+      "id": "394235",
+      "title": "Ubuntu 16.04 LTS / 18.04 LTS / 20.04 LTS / 22.04 LTS : ruby-loofah vulnerabilities (USN-9510-1)",
       "severity": "Medium",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/499409",
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394235",
       "cves": [
-        "CVE-2026-109125",
-        "CVE-2026-35501",
-        "CVE-2026-50106",
-        "CVE-2026-96405",
-        "CVE-2026-97206"
+        "CVE-2018-16468",
+        "CVE-2019-15587",
+        "CVE-2022-23514",
+        "CVE-2022-23515",
+        "CVE-2022-23516"
       ]
     },
     {
-      "id": null,
-      "title": "Alpine: multiple unbound packages, py3-unbound: security update to 1.26.2-r0",
-      "severity": "Medium",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/499409",
-      "cves": [
-        "CVE-2026-109125",
-        "CVE-2026-35501",
-        "CVE-2026-50106",
-        "CVE-2026-96405",
-        "CVE-2026-97206"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Alpine: multiple tcpflow packages: security update to 1.7.0-r0",
-      "severity": "Medium",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/499408",
-      "cves": [
-        "CVE-2026-119600"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Alpine: multiple tcpflow packages: security update to 1.7.0-r0",
-      "severity": "Medium",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/499408",
-      "cves": [
-        "CVE-2026-119600"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Alpine: multiple py3-vici packages, multiple strongswan packages: security update to 6.1.0-r0",
+      "id": "394234",
+      "title": "Ubuntu 16.04 LTS / 18.04 LTS / 20.04 LTS / 22.04 LTS / 24.04 LTS : smb4k vulnerabilities (USN-9520-1)",
       "severity": "High",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/499407",
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394234",
       "cves": [
-        "CVE-2026-78127",
-        "CVE-2026-78131",
-        "CVE-2026-78134",
-        "CVE-2026-78135"
+        "CVE-2017-8849",
+        "CVE-2025-66002",
+        "CVE-2025-66003"
       ]
     },
     {
-      "id": null,
-      "title": "Alpine: multiple py3-vici packages, multiple strongswan packages: security update to 6.1.0-r0",
-      "severity": "High",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/499407",
-      "cves": [
-        "CVE-2026-78127",
-        "CVE-2026-78131",
-        "CVE-2026-78134",
-        "CVE-2026-78135"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Alpine: multiple pyc packages: security update to 3.14.8-r0",
+      "id": "394233",
+      "title": "Ubuntu 16.04 LTS / 18.04 LTS / 20.04 LTS / 22.04 LTS / 24.04 LTS / 26.04 LTS : radsecproxy vulnerability (USN-9508-1)",
       "severity": "Critical",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/499406",
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394233",
+      "cves": []
+    },
+    {
+      "id": "394232",
+      "title": "Ubuntu 16.04 LTS / 18.04 LTS / 20.04 LTS : python-reportlab vulnerabilities (USN-9507-1)",
+      "severity": "High",
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394232",
       "cves": [
-        "CVE-2026-15310",
-        "CVE-2026-15806",
-        "CVE-2026-17084",
-        "CVE-2026-82049"
+        "CVE-2019-19450",
+        "CVE-2020-28463"
       ]
     },
     {
-      "id": null,
-      "title": "Alpine: multiple pyc packages: security update to 3.14.8-r0",
+      "id": "394231",
+      "title": "Ubuntu 16.04 LTS : libwebp vulnerability (USN-9526-1)",
+      "severity": "High",
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394231",
+      "cves": []
+    },
+    {
+      "id": "394230",
+      "title": "Ubuntu 16.04 LTS / 18.04 LTS : gstreamer1.0 vulnerability (USN-9481-1)",
+      "severity": "High",
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394230",
+      "cves": []
+    },
+    {
+      "id": "394229",
+      "title": "Ubuntu 16.04 LTS / 18.04 LTS / 20.04 LTS : libfile-find-rule-perl vulnerability (USN-9488-1)",
+      "severity": "High",
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394229",
+      "cves": []
+    },
+    {
+      "id": "394228",
+      "title": "Ubuntu 16.04 LTS / 18.04 LTS / 20.04 LTS / 24.04 LTS : twitter-bootstrap3 vulnerabilities (USN-9523-1)",
+      "severity": "Medium",
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394228",
+      "cves": [
+        "CVE-2018-14040",
+        "CVE-2025-1647"
+      ]
+    },
+    {
+      "id": "394227",
+      "title": "Ubuntu 22.04 LTS / 24.04 LTS / 26.04 LTS : starlette vulnerabilities (USN-9512-1)",
+      "severity": "High",
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394227",
+      "cves": [
+        "CVE-2023-29159",
+        "CVE-2023-30798",
+        "CVE-2024-47874",
+        "CVE-2026-48710",
+        "CVE-2026-48817",
+        "CVE-2026-54282",
+        "CVE-2026-54283"
+      ]
+    },
+    {
+      "id": "394226",
+      "title": "Ubuntu 14.04 LTS / 16.04 LTS / 18.04 LTS / 20.04 LTS / 22.04 LTS / 24.04 LTS / 26.04 LTS / 26.10 : nsis vulnerabilities (USN-9516-1)",
+      "severity": "Medium",
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394226",
+      "cves": [
+        "CVE-2023-37378",
+        "CVE-2025-43715",
+        "CVE-2026-42171"
+      ]
+    },
+    {
+      "id": "394225",
+      "title": "Ubuntu 16.04 LTS / 18.04 LTS / 20.04 LTS / 22.04 LTS / 24.04 LTS : scilab vulnerabilities (USN-9519-1)",
+      "severity": "High",
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394225",
+      "cves": [
+        "CVE-2021-30485",
+        "CVE-2021-31229",
+        "CVE-2021-31347",
+        "CVE-2021-31348",
+        "CVE-2021-31598"
+      ]
+    },
+    {
+      "id": "394224",
+      "title": "Ubuntu 16.04 LTS / 18.04 LTS : php-horde-form vulnerabilities (USN-9503-1)",
+      "severity": "High",
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394224",
+      "cves": [
+        "CVE-2019-9858",
+        "CVE-2020-8866"
+      ]
+    },
+    {
+      "id": "394223",
+      "title": "Ubuntu 14.04 LTS / 16.04 LTS / 18.04 LTS / 20.04 LTS : libjson-xs-perl vulnerability (USN-9515-1)",
+      "severity": "High",
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394223",
+      "cves": []
+    },
+    {
+      "id": "394222",
+      "title": "Ubuntu 16.04 LTS : resiprocate vulnerabilities (USN-9509-1)",
       "severity": "Critical",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/499406",
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394222",
       "cves": [
-        "CVE-2026-15310",
-        "CVE-2026-15806",
-        "CVE-2026-17084",
-        "CVE-2026-82049"
+        "CVE-2017-11521",
+        "CVE-2018-12584"
       ]
     },
     {
-      "id": null,
-      "title": "Alpine: multiple py3-urllib3 packages: security update to 2.8.0-r0",
+      "id": "394221",
+      "title": "Ubuntu 16.04 LTS : php-horde-crypt vulnerabilities (USN-9501-1)",
       "severity": "High",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/499405",
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394221",
       "cves": [
-        "CVE-2026-97687",
-        "CVE-2026-97688",
-        "CVE-2026-97689"
+        "CVE-2017-7413",
+        "CVE-2017-7414"
       ]
     },
     {
-      "id": null,
-      "title": "Alpine: multiple py3-urllib3 packages: security update to 2.8.0-r0",
+      "id": "394220",
+      "title": "Ubuntu 22.04 LTS : sqlite3 vulnerabilities (USN-9511-1)",
       "severity": "High",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/499405",
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394220",
       "cves": [
-        "CVE-2026-97687",
-        "CVE-2026-97688",
-        "CVE-2026-97689"
+        "CVE-2026-119371",
+        "CVE-2026-119372",
+        "CVE-2026-119373",
+        "CVE-2026-119375",
+        "CVE-2026-119376",
+        "CVE-2026-119378",
+        "CVE-2026-119379",
+        "CVE-2026-119586"
       ]
     },
     {
-      "id": null,
-      "title": "Alpine: multiple perl-http-body packages: security update to 1.25-r0",
-      "severity": "High",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/499404",
-      "cves": [
-        "CVE-2026-117500",
-        "CVE-2026-117501",
-        "CVE-2026-121006"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Alpine: multiple perl-http-body packages: security update to 1.25-r0",
-      "severity": "High",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/499404",
-      "cves": [
-        "CVE-2026-117500",
-        "CVE-2026-117501",
-        "CVE-2026-121006"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Alpine: multiple perl-cgi-psgi packages: security update to 0.16-r0",
-      "severity": "Critical",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/499403",
-      "cves": [
-        "CVE-2026-120638",
-        "CVE-2026-120639",
-        "CVE-2026-120647"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Alpine: multiple perl-cgi-psgi packages: security update to 0.16-r0",
-      "severity": "Critical",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/499403",
-      "cves": [
-        "CVE-2026-120638",
-        "CVE-2026-120639",
-        "CVE-2026-120647"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Alpine: multiple openssh packages: security update to 10.6_p2-r0",
-      "severity": "High",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/499402",
-      "cves": [
-        "CVE-2026-123158"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Alpine: multiple openssh packages: security update to 10.6_p2-r0",
-      "severity": "High",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/499402",
-      "cves": [
-        "CVE-2026-123158"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Alpine: multiple mtools packages: security update to 4.0.50-r0",
-      "severity": "Medium",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/499401",
-      "cves": [
-        "CVE-2026-118384"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Alpine: multiple mtools packages: security update to 4.0.50-r0",
-      "severity": "Medium",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/499401",
-      "cves": [
-        "CVE-2026-118384"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Alpine: multiple iperf3 packages: security update to 3.18-r0",
-      "severity": "Medium",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/499400",
-      "cves": [
-        "CVE-2026-71218"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Alpine: multiple iperf3 packages: security update to 3.18-r0",
-      "severity": "Medium",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/499400",
-      "cves": [
-        "CVE-2026-71218"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Alpine: ipptool, multiple cups packages: security update to 2.4.20-r0",
-      "severity": "Medium",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/499399",
-      "cves": [
-        "CVE-2026-105326",
-        "CVE-2026-55453",
-        "CVE-2026-61702",
-        "CVE-2026-87876"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Alpine: ipptool, multiple cups packages: security update to 2.4.20-r0",
-      "severity": "Medium",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/499399",
-      "cves": [
-        "CVE-2026-105326",
-        "CVE-2026-55453",
-        "CVE-2026-61702",
-        "CVE-2026-87876"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Alpine: multiple confuse packages: security update to 3.4-r0",
-      "severity": "High",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/499398",
-      "cves": [
-        "CVE-2022-40320"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Alpine: multiple confuse packages: security update to 3.4-r0",
-      "severity": "High",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/499398",
-      "cves": [
-        "CVE-2022-40320"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Alpine: multiple cifs-utils packages: security update to 7.9-r0",
-      "severity": "High",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/499397",
-      "cves": [
-        "CVE-2026-104715"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Alpine: multiple cifs-utils packages: security update to 7.9-r0",
-      "severity": "High",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/499397",
-      "cves": [
-        "CVE-2026-104715"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Alpine: multiple busybox packages, ssl_client: security update to 1.38.0-r9",
-      "severity": "High",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/499396",
-      "cves": [
-        "CVE-2026-140044"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Alpine: multiple busybox packages, ssl_client: security update to 1.38.0-r9",
-      "severity": "High",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/499396",
-      "cves": [
-        "CVE-2026-140044"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Alpine: multiple yaml packages: security update to 0.2.7-r0",
-      "severity": "Critical",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/499395",
-      "cves": [
-        "CVE-2026-44842"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Alpine: multiple yaml packages: security update to 0.2.7-r0",
-      "severity": "Critical",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/499395",
-      "cves": [
-        "CVE-2026-44842"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Alpine: multiple xen packages: security update to 4.22.0-r4",
-      "severity": "Medium",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/499394",
-      "cves": [
-        "CVE-2024-21963",
-        "CVE-2024-36350",
-        "CVE-2024-36357"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Alpine: multiple xen packages: security update to 4.22.0-r4",
-      "severity": "Medium",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/499394",
-      "cves": [
-        "CVE-2024-21963",
-        "CVE-2024-36350",
-        "CVE-2024-36357"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Alpine: multiple xen packages: security update to 4.22.0-r0",
-      "severity": "High",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/499393",
-      "cves": [
-        "CVE-2026-42493",
-        "CVE-2026-42494",
-        "CVE-2026-42495",
-        "CVE-2026-62423",
-        "CVE-2026-62424",
-        "CVE-2026-62425",
-        "CVE-2026-62426",
-        "CVE-2026-62427",
-        "CVE-2026-62434"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Alpine: multiple xen packages: security update to 4.22.0-r0",
-      "severity": "High",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/499393",
-      "cves": [
-        "CVE-2026-42493",
-        "CVE-2026-42494",
-        "CVE-2026-42495",
-        "CVE-2026-62423",
-        "CVE-2026-62424",
-        "CVE-2026-62425",
-        "CVE-2026-62426",
-        "CVE-2026-62427",
-        "CVE-2026-62434"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Alpine: writefreely: security update to 0.17.2-r0",
-      "severity": "High",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/499392",
-      "cves": [
-        "CVE-2025-24337"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Alpine: writefreely: security update to 0.17.2-r0",
-      "severity": "High",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/499392",
-      "cves": [
-        "CVE-2025-24337"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Alpine: multiple wireshark packages, tshark: security update to 4.6.7-r0",
+      "id": "394219",
+      "title": "Ubuntu 16.04 LTS / 18.04 LTS / 20.04 LTS : lynis vulnerability (USN-9494-1)",
       "severity": "Low",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/499391",
-      "cves": [
-        "CVE-2026-15163",
-        "CVE-2026-15164",
-        "CVE-2026-15171",
-        "CVE-2026-15174"
-      ]
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394219",
+      "cves": []
     },
     {
-      "id": null,
-      "title": "Alpine: multiple wireshark packages, tshark: security update to 4.6.7-r0",
-      "severity": "Low",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/499391",
-      "cves": [
-        "CVE-2026-15163",
-        "CVE-2026-15164",
-        "CVE-2026-15171",
-        "CVE-2026-15174"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Alpine: multiple valkey packages: security update to 9.2.0-r0",
+      "id": "394218",
+      "title": "Ubuntu 18.04 LTS / 20.04 LTS / 22.04 LTS / 24.04 LTS / 26.04 LTS : gegl vulnerabilities (USN-9424-2)",
       "severity": "High",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/499390",
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394218",
       "cves": [
-        "CVE-2026-130822"
+        "CVE-2025-10921",
+        "CVE-2026-2049",
+        "CVE-2026-2050"
       ]
     },
     {
-      "id": null,
-      "title": "Alpine: multiple valkey packages: security update to 9.2.0-r0",
+      "id": "394217",
+      "title": "Ubuntu 16.04 LTS / 18.04 LTS / 20.04 LTS : libconfig-inifiles-perl vulnerability (USN-8445-2)",
       "severity": "High",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/499390",
-      "cves": [
-        "CVE-2026-130822"
-      ]
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394217",
+      "cves": []
     },
     {
-      "id": null,
-      "title": "Alpine: multiple unbound packages, py3-unbound: security update to 1.26.1-r0",
+      "id": "394216",
+      "title": "Ubuntu 22.04 LTS : libuev vulnerability (USN-9492-1)",
       "severity": "Critical",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/499389",
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394216",
+      "cves": []
+    },
+    {
+      "id": "394215",
+      "title": "Ubuntu 14.04 LTS / 16.04 LTS / 18.04 LTS / 20.04 LTS / 22.04 LTS / 26.04 LTS : perl vulnerabilities (USN-9471-1)",
+      "severity": "High",
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394215",
       "cves": [
-        "CVE-2026-80225",
-        "CVE-2026-81634",
-        "CVE-2026-82717",
-        "CVE-2026-82720"
+        "CVE-2026-48959",
+        "CVE-2026-48961",
+        "CVE-2026-48962",
+        "CVE-2026-7017",
+        "CVE-2026-9538"
       ]
     },
     {
-      "id": null,
-      "title": "Alpine: multiple unbound packages, py3-unbound: security update to 1.26.1-r0",
+      "id": "394214",
+      "title": "Ubuntu 16.04 LTS / 18.04 LTS / 20.04 LTS : cimg vulnerabilities (USN-9480-1)",
       "severity": "Critical",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/499389",
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394214",
       "cves": [
-        "CVE-2026-80225",
-        "CVE-2026-81634",
-        "CVE-2026-82717",
-        "CVE-2026-82720"
+        "CVE-2018-7588",
+        "CVE-2018-7589",
+        "CVE-2018-7637",
+        "CVE-2018-7638",
+        "CVE-2018-7639",
+        "CVE-2018-7640",
+        "CVE-2018-7641",
+        "CVE-2019-1010174",
+        "CVE-2020-25693"
       ]
     },
     {
-      "id": null,
-      "title": "Alpine: multiple syslog-ng packages: security update to 4.13.0-r0",
+      "id": "394213",
+      "title": "Ubuntu 16.04 LTS : php-horde-data vulnerability (USN-9502-1)",
+      "severity": "Critical",
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394213",
+      "cves": []
+    },
+    {
+      "id": "394212",
+      "title": "Ubuntu 16.04 LTS : php-horde-image vulnerabilities (USN-9504-1)",
       "severity": "High",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/499388",
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394212",
       "cves": [
-        "CVE-2026-39879"
+        "CVE-2017-14650",
+        "CVE-2017-9774"
       ]
     },
     {
-      "id": null,
-      "title": "Alpine: multiple syslog-ng packages: security update to 4.13.0-r0",
+      "id": "394211",
+      "title": "Ubuntu 14.04 LTS : nettle vulnerability (USN-9498-1)",
       "severity": "High",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/499388",
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394211",
+      "cves": []
+    },
+    {
+      "id": "394210",
+      "title": "Ubuntu 16.04 LTS / 18.04 LTS : gupnp vulnerability (USN-9482-1)",
+      "severity": "High",
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394210",
+      "cves": []
+    },
+    {
+      "id": "394209",
+      "title": "Ubuntu 14.04 LTS / 16.04 LTS / 18.04 LTS / 20.04 LTS : libexif vulnerabilities (USN-8531-2)",
+      "severity": "High",
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394209",
       "cves": [
-        "CVE-2026-39879"
+        "CVE-2026-32775",
+        "CVE-2026-40385",
+        "CVE-2026-40386"
       ]
+    },
+    {
+      "id": "394208",
+      "title": "Ubuntu 14.04 LTS / 16.04 LTS / 18.04 LTS / 20.04 LTS : libhtml-parser-perl vulnerability (USN-8587-2)",
+      "severity": "High",
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394208",
+      "cves": []
+    },
+    {
+      "id": "394207",
+      "title": "Ubuntu 16.04 LTS / 18.04 LTS : libical vulnerabilities (USN-9489-1)",
+      "severity": "Critical",
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394207",
+      "cves": [
+        "CVE-2016-5824",
+        "CVE-2016-5827",
+        "CVE-2016-9584"
+      ]
+    },
+    {
+      "id": "394206",
+      "title": "Ubuntu 20.04 LTS : scrollz vulnerability (USN-9375-2)",
+      "severity": "High",
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394206",
+      "cves": []
+    },
+    {
+      "id": "394205",
+      "title": "Ubuntu 22.04 LTS : libbson-xs-perl vulnerabilities (USN-9487-1)",
+      "severity": "Medium",
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394205",
+      "cves": [
+        "CVE-2024-6381",
+        "CVE-2024-6383",
+        "CVE-2025-0755"
+      ]
+    },
+    {
+      "id": "394204",
+      "title": "Ubuntu 22.04 LTS / 24.04 LTS / 26.04 LTS : libavif vulnerabilities (USN-9486-1)",
+      "severity": "Critical",
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394204",
+      "cves": [
+        "CVE-2025-48174",
+        "CVE-2025-48175"
+      ]
+    },
+    {
+      "id": "394203",
+      "title": "Ubuntu 16.04 LTS : ipsec-tools vulnerability (USN-9484-1)",
+      "severity": "High",
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394203",
+      "cves": []
+    },
+    {
+      "id": "394202",
+      "title": "Ubuntu 22.04 LTS : mujs vulnerability (USN-9496-1)",
+      "severity": "High",
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394202",
+      "cves": []
+    },
+    {
+      "id": "394201",
+      "title": "Ubuntu 16.04 LTS / 18.04 LTS / 20.04 LTS : libgd-perl vulnerability (USN-8484-2)",
+      "severity": "Critical",
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394201",
+      "cves": []
+    },
+    {
+      "id": "394200",
+      "title": "Ubuntu 16.04 LTS : aodh vulnerability (USN-9479-1)",
+      "severity": "High",
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394200",
+      "cves": []
+    },
+    {
+      "id": "394199",
+      "title": "Ubuntu 16.04 LTS / 18.04 LTS / 20.04 LTS : hplip vulnerabilities (USN-8483-2)",
+      "severity": "Critical",
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394199",
+      "cves": [
+        "CVE-2026-8631",
+        "CVE-2026-8632"
+      ]
+    },
+    {
+      "id": "394198",
+      "title": "Ubuntu 14.04 LTS / 16.04 LTS / 18.04 LTS / 20.04 LTS : libjdom1-java vulnerability (USN-9380-2)",
+      "severity": "High",
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394198",
+      "cves": []
+    },
+    {
+      "id": "394197",
+      "title": "Ubuntu 16.04 LTS / 18.04 LTS / 20.04 LTS : libxml-parser-perl vulnerabilities (USN-9493-1)",
+      "severity": "Critical",
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394197",
+      "cves": [
+        "CVE-2006-10002",
+        "CVE-2006-10003"
+      ]
+    },
+    {
+      "id": "394196",
+      "title": "Ubuntu 18.04 LTS : htmlunit vulnerability (USN-9483-1)",
+      "severity": "High",
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394196",
+      "cves": []
+    },
+    {
+      "id": "394195",
+      "title": "Ubuntu 18.04 LTS : kamailio vulnerabilities (USN-9473-2)",
+      "severity": "Medium",
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394195",
+      "cves": [
+        "CVE-2026-106803",
+        "CVE-2026-106804",
+        "CVE-2026-39863",
+        "CVE-2026-39864",
+        "CVE-2026-52022",
+        "CVE-2026-52023",
+        "CVE-2026-82608",
+        "CVE-2026-93962"
+      ]
+    },
+    {
+      "id": "394194",
+      "title": "Ubuntu 16.04 LTS : optipng vulnerability (USN-9500-1)",
+      "severity": "High",
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394194",
+      "cves": []
+    },
+    {
+      "id": "394193",
+      "title": "Fedora 44 : openvpn (2026-4d5360c085)",
+      "severity": "High",
+      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394193",
+      "cves": []
     }
   ]
 }

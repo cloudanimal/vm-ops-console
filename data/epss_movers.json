@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "source": "FIRST EPSS",
-  "current_date": "2026-12-04",
-  "previous_date": "2026-11-27",
+  "current_date": "2026-12-05",
+  "previous_date": "2026-11-28",
   "risers": [
     {
       "id": "CVE-2026-43284",
-      "now": 0.99224,
+      "now": 0.99265,
       "prev": 0.0247,
-      "delta": 0.96754,
+      "delta": 0.96795,
       "name": "xfrm: esp: avoid in-place decrypt on shared skb frags"
     },
     {
@@ -103,18 +103,18 @@
       "name": "Cross-site Scripting (XSS) - Generic in openemr/openemr"
     },
     {
-      "id": "CVE-2026-34486",
-      "now": 0.98503,
-      "prev": 0.06561,
-      "delta": 0.91942,
-      "name": "Apache Tomcat: Fix for CVE-2026-29146 allowed bypass of EncryptInterceptor"
-    },
-    {
       "id": "CVE-2025-25181",
       "now": 0.93667,
       "prev": 0.01761,
       "delta": 0.91906,
       "name": "Advantive VeraCore"
+    },
+    {
+      "id": "CVE-2026-34486",
+      "now": 0.98393,
+      "prev": 0.06561,
+      "delta": 0.91832,
+      "name": "Apache Tomcat: Fix for CVE-2026-29146 allowed bypass of EncryptInterceptor"
     },
     {
       "id": "CVE-2026-43500",
@@ -218,9 +218,9 @@
   "newly_high": [
     {
       "id": "CVE-2026-43284",
-      "now": 0.99224,
+      "now": 0.99265,
       "prev": 0.0247,
-      "delta": 0.96754,
+      "delta": 0.96795,
       "name": "xfrm: esp: avoid in-place decrypt on shared skb frags"
     },
     {
@@ -315,18 +315,18 @@
       "name": "Cross-site Scripting (XSS) - Generic in openemr/openemr"
     },
     {
-      "id": "CVE-2026-34486",
-      "now": 0.98503,
-      "prev": 0.06561,
-      "delta": 0.91942,
-      "name": "Apache Tomcat: Fix for CVE-2026-29146 allowed bypass of EncryptInterceptor"
-    },
-    {
       "id": "CVE-2025-25181",
       "now": 0.93667,
       "prev": 0.01761,
       "delta": 0.91906,
       "name": "Advantive VeraCore"
+    },
+    {
+      "id": "CVE-2026-34486",
+      "now": 0.98393,
+      "prev": 0.06561,
+      "delta": 0.91832,
+      "name": "Apache Tomcat: Fix for CVE-2026-29146 allowed bypass of EncryptInterceptor"
     },
     {
       "id": "CVE-2026-43500",
