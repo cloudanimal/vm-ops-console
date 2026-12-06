@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "source": "FIRST EPSS",
-  "current_date": "2026-12-05",
-  "previous_date": "2026-11-28",
+  "current_date": "2026-12-06",
+  "previous_date": "2026-11-29",
   "risers": [
     {
       "id": "CVE-2026-43284",
@@ -187,13 +187,6 @@
       "name": "Windows Internet Key Exchange (IKE) Extension Denial of Service Vulnerability"
     },
     {
-      "id": "CVE-2025-11371",
-      "now": 0.96318,
-      "prev": 0.06421,
-      "delta": 0.89897,
-      "name": "Gladinet CentreStack and TrioFox Local File Inclusion Flaw"
-    },
-    {
       "id": "CVE-2026-20127",
       "now": 0.91947,
       "prev": 0.02307,
@@ -213,6 +206,13 @@
       "prev": 0.10417,
       "delta": 0.89022,
       "name": "Windows Search Remote Code Execution Vulnerability"
+    },
+    {
+      "id": "CVE-2025-4123",
+      "now": 0.97396,
+      "prev": 0.08558,
+      "delta": 0.88838,
+      "name": "Grafana Grafana"
     }
   ],
   "newly_high": [
@@ -399,13 +399,6 @@
       "name": "Windows Internet Key Exchange (IKE) Extension Denial of Service Vulnerability"
     },
     {
-      "id": "CVE-2025-11371",
-      "now": 0.96318,
-      "prev": 0.06421,
-      "delta": 0.89897,
-      "name": "Gladinet CentreStack and TrioFox Local File Inclusion Flaw"
-    },
-    {
       "id": "CVE-2026-20127",
       "now": 0.91947,
       "prev": 0.02307,
@@ -425,6 +418,13 @@
       "prev": 0.10417,
       "delta": 0.89022,
       "name": "Windows Search Remote Code Execution Vulnerability"
+    },
+    {
+      "id": "CVE-2025-4123",
+      "now": 0.97396,
+      "prev": 0.08558,
+      "delta": 0.88838,
+      "name": "Grafana Grafana"
     }
   ]
 }

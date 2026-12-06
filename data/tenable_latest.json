@@ -1,647 +1,580 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "source": "Tenable newest-plugins RSS",
   "source_url": "https://www.tenable.com/plugins",
   "attribution": "Plugin metadata (c) Tenable, Inc. Syndicated from the public RSS feed; see each link for full details.",
   "count": 60,
   "items": [
     {
-      "id": "394252",
-      "title": "Ubuntu 18.04 LTS / 20.04 LTS / 22.04 LTS / 24.04 LTS / 26.04 LTS : cyrus-imapd vulnerabilities (USN-9513-1)",
+      "id": "394421",
+      "title": "CentOS Linux 8.5 [TuxCare] Security Update: compat-libpthread-nonshared / glibc / glibc-all-langpacks / etc Multiple Vulnerabilities (CENTOS8.5:CLSA-2026:1796431966)",
       "severity": "Medium",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394252",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394421",
       "cves": [
-        "CVE-2026-47081",
-        "CVE-2026-47082",
-        "CVE-2026-47084",
-        "CVE-2026-47085",
-        "CVE-2026-47086",
-        "CVE-2026-47087",
-        "CVE-2026-47088",
-        "CVE-2026-47089"
+        "CVE-2026-8674",
+        "CVE-2026-86805",
+        "CVE-2026-89092",
+        "CVE-2026-95818"
       ]
     },
     {
-      "id": "394251",
-      "title": "Ubuntu 22.04 LTS : pymatgen vulnerability (USN-9506-1)",
-      "severity": "High",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394251",
-      "cves": []
-    },
-    {
-      "id": "394250",
-      "title": "Ubuntu 16.04 LTS : swauth vulnerability (USN-9521-1)",
-      "severity": "Critical",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394250",
-      "cves": []
-    },
-    {
-      "id": "394249",
-      "title": "Ubuntu 16.04 LTS / 18.04 LTS : python-eventlet vulnerability (USN-9514-1)",
+      "id": "394420",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004180)",
       "severity": "Medium",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394249",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394420",
       "cves": []
     },
     {
-      "id": "394248",
-      "title": "Ubuntu 14.04 LTS / 16.04 LTS / 18.04 LTS / 20.04 LTS / 22.04 LTS / 24.04 LTS / 26.04 LTS / 26.10 : rsyslog vulnerabilities (USN-9527-1)",
-      "severity": "Info",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394248",
-      "cves": []
-    },
-    {
-      "id": "394247",
-      "title": "Ubuntu 14.04 LTS / 16.04 LTS : nbd vulnerability (USN-9497-1)",
+      "id": "394419",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004247)",
       "severity": "Critical",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394247",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394419",
       "cves": []
     },
     {
-      "id": "394246",
-      "title": "Ubuntu 16.04 LTS / 18.04 LTS : yubikey-val vulnerabilities (USN-9525-1)",
+      "id": "394418",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004262)",
       "severity": "High",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394246",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394418",
       "cves": [
-        "CVE-2020-10184",
-        "CVE-2020-10185"
+        "CVE-2018-7160"
       ]
     },
     {
-      "id": "394245",
-      "title": "Ubuntu 18.04 LTS : libmaxminddb vulnerability (USN-9490-1)",
+      "id": "394417",
+      "title": "Unity Linux 20.1060a / 20.1070a Security Update: kernel (UTSA-2026-032280)",
       "severity": "Medium",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394245",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394417",
       "cves": []
     },
     {
-      "id": "394244",
-      "title": "Ubuntu 14.04 LTS / 16.04 LTS / 18.04 LTS / 20.04 LTS / 22.04 LTS / 24.04 LTS / 26.04 LTS : ruby-oj vulnerabilities (USN-9518-1)",
+      "id": "394416",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004215)",
+      "severity": "High",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394416",
+      "cves": []
+    },
+    {
+      "id": "394415",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004231)",
+      "severity": "High",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394415",
+      "cves": []
+    },
+    {
+      "id": "394414",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004113)",
       "severity": "Medium",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394244",
-      "cves": [
-        "CVE-2026-54500",
-        "CVE-2026-54502",
-        "CVE-2026-54592",
-        "CVE-2026-54896",
-        "CVE-2026-54897",
-        "CVE-2026-54898",
-        "CVE-2026-54899",
-        "CVE-2026-54900",
-        "CVE-2026-54901",
-        "CVE-2026-54902",
-        "CVE-2026-54903"
-      ]
-    },
-    {
-      "id": "394243",
-      "title": "Ubuntu 16.04 LTS : kedpm vulnerability (USN-9485-1)",
-      "severity": "High",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394243",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394414",
       "cves": []
     },
     {
-      "id": "394242",
-      "title": "Ubuntu 14.04 LTS / 16.04 LTS / 18.04 LTS / 20.04 LTS / 22.04 LTS : libpgjava vulnerabilities (USN-9491-1)",
-      "severity": "Critical",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394242",
-      "cves": [
-        "CVE-2022-21724",
-        "CVE-2022-31197",
-        "CVE-2022-41946",
-        "CVE-2024-1597"
-      ]
-    },
-    {
-      "id": "394241",
-      "title": "Ubuntu 16.04 LTS : w3m vulnerability (USN-9524-1)",
+      "id": "394413",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004194)",
       "severity": "High",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394241",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394413",
       "cves": []
     },
     {
-      "id": "394240",
-      "title": "Ubuntu 14.04 LTS / 16.04 LTS / 18.04 LTS / 20.04 LTS / 22.04 LTS / 24.04 LTS : tcpdf vulnerabilities (USN-9522-1)",
+      "id": "394412",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004200)",
       "severity": "Medium",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394240",
-      "cves": [
-        "CVE-2024-22640",
-        "CVE-2024-22641",
-        "CVE-2024-32489",
-        "CVE-2024-51058",
-        "CVE-2024-56519",
-        "CVE-2024-56520",
-        "CVE-2024-56522",
-        "CVE-2024-56527"
-      ]
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394412",
+      "cves": []
     },
     {
-      "id": "394239",
-      "title": "Ubuntu 18.04 LTS / 20.04 LTS / 22.04 LTS / 24.04 LTS : orthanc vulnerabilities (USN-9517-1)",
+      "id": "394411",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004195)",
+      "severity": "High",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394411",
+      "cves": []
+    },
+    {
+      "id": "394410",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004109)",
+      "severity": "High",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394410",
+      "cves": []
+    },
+    {
+      "id": "394409",
+      "title": "Unity Linux 20.1060a / 20.1070a Security Update: kernel (UTSA-2026-049792)",
       "severity": "Medium",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394239",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394409",
       "cves": [
-        "CVE-2023-33466",
-        "CVE-2025-15581"
+        "CVE-2022-42328",
+        "CVE-2022-42329"
       ]
     },
     {
-      "id": "394238",
-      "title": "Ubuntu 16.04 LTS / 18.04 LTS / 20.04 LTS / 22.04 LTS / 24.04 LTS / 26.04 LTS : mapserver vulnerabilities (USN-9495-1)",
-      "severity": "Critical",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394238",
-      "cves": [
-        "CVE-2021-32062",
-        "CVE-2025-59431",
-        "CVE-2026-33721",
-        "CVE-2026-42030",
-        "CVE-2026-45104",
-        "CVE-2026-54355",
-        "CVE-2026-77323",
-        "CVE-2026-77324",
-        "CVE-2026-77325",
-        "CVE-2026-77326",
-        "CVE-2026-77328"
-      ]
-    },
-    {
-      "id": "394237",
-      "title": "Ubuntu 16.04 LTS / 18.04 LTS : php-horde-imp vulnerability (USN-9505-1)",
+      "id": "394408",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004239)",
       "severity": "High",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394237",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394408",
       "cves": []
     },
     {
-      "id": "394236",
-      "title": "Ubuntu 22.04 LTS / 24.04 LTS : openh264 vulnerability (USN-9499-1)",
+      "id": "394407",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004253)",
       "severity": "High",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394236",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394407",
       "cves": []
     },
     {
-      "id": "394235",
-      "title": "Ubuntu 16.04 LTS / 18.04 LTS / 20.04 LTS / 22.04 LTS : ruby-loofah vulnerabilities (USN-9510-1)",
+      "id": "394406",
+      "title": "Unity Linux 20.1070a Security Update: kernel (UTSA-2026-146182)",
       "severity": "Medium",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394235",
-      "cves": [
-        "CVE-2018-16468",
-        "CVE-2019-15587",
-        "CVE-2022-23514",
-        "CVE-2022-23515",
-        "CVE-2022-23516"
-      ]
-    },
-    {
-      "id": "394234",
-      "title": "Ubuntu 16.04 LTS / 18.04 LTS / 20.04 LTS / 22.04 LTS / 24.04 LTS : smb4k vulnerabilities (USN-9520-1)",
-      "severity": "High",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394234",
-      "cves": [
-        "CVE-2017-8849",
-        "CVE-2025-66002",
-        "CVE-2025-66003"
-      ]
-    },
-    {
-      "id": "394233",
-      "title": "Ubuntu 16.04 LTS / 18.04 LTS / 20.04 LTS / 22.04 LTS / 24.04 LTS / 26.04 LTS : radsecproxy vulnerability (USN-9508-1)",
-      "severity": "Critical",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394233",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394406",
       "cves": []
     },
     {
-      "id": "394232",
-      "title": "Ubuntu 16.04 LTS / 18.04 LTS / 20.04 LTS : python-reportlab vulnerabilities (USN-9507-1)",
-      "severity": "High",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394232",
-      "cves": [
-        "CVE-2019-19450",
-        "CVE-2020-28463"
-      ]
-    },
-    {
-      "id": "394231",
-      "title": "Ubuntu 16.04 LTS : libwebp vulnerability (USN-9526-1)",
-      "severity": "High",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394231",
-      "cves": []
-    },
-    {
-      "id": "394230",
-      "title": "Ubuntu 16.04 LTS / 18.04 LTS : gstreamer1.0 vulnerability (USN-9481-1)",
-      "severity": "High",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394230",
-      "cves": []
-    },
-    {
-      "id": "394229",
-      "title": "Ubuntu 16.04 LTS / 18.04 LTS / 20.04 LTS : libfile-find-rule-perl vulnerability (USN-9488-1)",
-      "severity": "High",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394229",
-      "cves": []
-    },
-    {
-      "id": "394228",
-      "title": "Ubuntu 16.04 LTS / 18.04 LTS / 20.04 LTS / 24.04 LTS : twitter-bootstrap3 vulnerabilities (USN-9523-1)",
+      "id": "394405",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004293)",
       "severity": "Medium",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394228",
-      "cves": [
-        "CVE-2018-14040",
-        "CVE-2025-1647"
-      ]
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394405",
+      "cves": []
     },
     {
-      "id": "394227",
-      "title": "Ubuntu 22.04 LTS / 24.04 LTS / 26.04 LTS : starlette vulnerabilities (USN-9512-1)",
+      "id": "394404",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004245)",
+      "severity": "Critical",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394404",
+      "cves": []
+    },
+    {
+      "id": "394403",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004265)",
       "severity": "High",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394227",
-      "cves": [
-        "CVE-2023-29159",
-        "CVE-2023-30798",
-        "CVE-2024-47874",
-        "CVE-2026-48710",
-        "CVE-2026-48817",
-        "CVE-2026-54282",
-        "CVE-2026-54283"
-      ]
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394403",
+      "cves": []
     },
     {
-      "id": "394226",
-      "title": "Ubuntu 14.04 LTS / 16.04 LTS / 18.04 LTS / 20.04 LTS / 22.04 LTS / 24.04 LTS / 26.04 LTS / 26.10 : nsis vulnerabilities (USN-9516-1)",
+      "id": "394402",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004197)",
       "severity": "Medium",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394226",
-      "cves": [
-        "CVE-2023-37378",
-        "CVE-2025-43715",
-        "CVE-2026-42171"
-      ]
-    },
-    {
-      "id": "394225",
-      "title": "Ubuntu 16.04 LTS / 18.04 LTS / 20.04 LTS / 22.04 LTS / 24.04 LTS : scilab vulnerabilities (USN-9519-1)",
-      "severity": "High",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394225",
-      "cves": [
-        "CVE-2021-30485",
-        "CVE-2021-31229",
-        "CVE-2021-31347",
-        "CVE-2021-31348",
-        "CVE-2021-31598"
-      ]
-    },
-    {
-      "id": "394224",
-      "title": "Ubuntu 16.04 LTS / 18.04 LTS : php-horde-form vulnerabilities (USN-9503-1)",
-      "severity": "High",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394224",
-      "cves": [
-        "CVE-2019-9858",
-        "CVE-2020-8866"
-      ]
-    },
-    {
-      "id": "394223",
-      "title": "Ubuntu 14.04 LTS / 16.04 LTS / 18.04 LTS / 20.04 LTS : libjson-xs-perl vulnerability (USN-9515-1)",
-      "severity": "High",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394223",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394402",
       "cves": []
     },
     {
-      "id": "394222",
-      "title": "Ubuntu 16.04 LTS : resiprocate vulnerabilities (USN-9509-1)",
-      "severity": "Critical",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394222",
-      "cves": [
-        "CVE-2017-11521",
-        "CVE-2018-12584"
-      ]
-    },
-    {
-      "id": "394221",
-      "title": "Ubuntu 16.04 LTS : php-horde-crypt vulnerabilities (USN-9501-1)",
-      "severity": "High",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394221",
-      "cves": [
-        "CVE-2017-7413",
-        "CVE-2017-7414"
-      ]
-    },
-    {
-      "id": "394220",
-      "title": "Ubuntu 22.04 LTS : sqlite3 vulnerabilities (USN-9511-1)",
-      "severity": "High",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394220",
-      "cves": [
-        "CVE-2026-119371",
-        "CVE-2026-119372",
-        "CVE-2026-119373",
-        "CVE-2026-119375",
-        "CVE-2026-119376",
-        "CVE-2026-119378",
-        "CVE-2026-119379",
-        "CVE-2026-119586"
-      ]
-    },
-    {
-      "id": "394219",
-      "title": "Ubuntu 16.04 LTS / 18.04 LTS / 20.04 LTS : lynis vulnerability (USN-9494-1)",
-      "severity": "Low",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394219",
-      "cves": []
-    },
-    {
-      "id": "394218",
-      "title": "Ubuntu 18.04 LTS / 20.04 LTS / 22.04 LTS / 24.04 LTS / 26.04 LTS : gegl vulnerabilities (USN-9424-2)",
-      "severity": "High",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394218",
-      "cves": [
-        "CVE-2025-10921",
-        "CVE-2026-2049",
-        "CVE-2026-2050"
-      ]
-    },
-    {
-      "id": "394217",
-      "title": "Ubuntu 16.04 LTS / 18.04 LTS / 20.04 LTS : libconfig-inifiles-perl vulnerability (USN-8445-2)",
-      "severity": "High",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394217",
-      "cves": []
-    },
-    {
-      "id": "394216",
-      "title": "Ubuntu 22.04 LTS : libuev vulnerability (USN-9492-1)",
-      "severity": "Critical",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394216",
-      "cves": []
-    },
-    {
-      "id": "394215",
-      "title": "Ubuntu 14.04 LTS / 16.04 LTS / 18.04 LTS / 20.04 LTS / 22.04 LTS / 26.04 LTS : perl vulnerabilities (USN-9471-1)",
-      "severity": "High",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394215",
-      "cves": [
-        "CVE-2026-48959",
-        "CVE-2026-48961",
-        "CVE-2026-48962",
-        "CVE-2026-7017",
-        "CVE-2026-9538"
-      ]
-    },
-    {
-      "id": "394214",
-      "title": "Ubuntu 16.04 LTS / 18.04 LTS / 20.04 LTS : cimg vulnerabilities (USN-9480-1)",
-      "severity": "Critical",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394214",
-      "cves": [
-        "CVE-2018-7588",
-        "CVE-2018-7589",
-        "CVE-2018-7637",
-        "CVE-2018-7638",
-        "CVE-2018-7639",
-        "CVE-2018-7640",
-        "CVE-2018-7641",
-        "CVE-2019-1010174",
-        "CVE-2020-25693"
-      ]
-    },
-    {
-      "id": "394213",
-      "title": "Ubuntu 16.04 LTS : php-horde-data vulnerability (USN-9502-1)",
-      "severity": "Critical",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394213",
-      "cves": []
-    },
-    {
-      "id": "394212",
-      "title": "Ubuntu 16.04 LTS : php-horde-image vulnerabilities (USN-9504-1)",
-      "severity": "High",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394212",
-      "cves": [
-        "CVE-2017-14650",
-        "CVE-2017-9774"
-      ]
-    },
-    {
-      "id": "394211",
-      "title": "Ubuntu 14.04 LTS : nettle vulnerability (USN-9498-1)",
-      "severity": "High",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394211",
-      "cves": []
-    },
-    {
-      "id": "394210",
-      "title": "Ubuntu 16.04 LTS / 18.04 LTS : gupnp vulnerability (USN-9482-1)",
-      "severity": "High",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394210",
-      "cves": []
-    },
-    {
-      "id": "394209",
-      "title": "Ubuntu 14.04 LTS / 16.04 LTS / 18.04 LTS / 20.04 LTS : libexif vulnerabilities (USN-8531-2)",
-      "severity": "High",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394209",
-      "cves": [
-        "CVE-2026-32775",
-        "CVE-2026-40385",
-        "CVE-2026-40386"
-      ]
-    },
-    {
-      "id": "394208",
-      "title": "Ubuntu 14.04 LTS / 16.04 LTS / 18.04 LTS / 20.04 LTS : libhtml-parser-perl vulnerability (USN-8587-2)",
-      "severity": "High",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394208",
-      "cves": []
-    },
-    {
-      "id": "394207",
-      "title": "Ubuntu 16.04 LTS / 18.04 LTS : libical vulnerabilities (USN-9489-1)",
-      "severity": "Critical",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394207",
-      "cves": [
-        "CVE-2016-5824",
-        "CVE-2016-5827",
-        "CVE-2016-9584"
-      ]
-    },
-    {
-      "id": "394206",
-      "title": "Ubuntu 20.04 LTS : scrollz vulnerability (USN-9375-2)",
-      "severity": "High",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394206",
-      "cves": []
-    },
-    {
-      "id": "394205",
-      "title": "Ubuntu 22.04 LTS : libbson-xs-perl vulnerabilities (USN-9487-1)",
+      "id": "394401",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004249)",
       "severity": "Medium",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394205",
-      "cves": [
-        "CVE-2024-6381",
-        "CVE-2024-6383",
-        "CVE-2025-0755"
-      ]
-    },
-    {
-      "id": "394204",
-      "title": "Ubuntu 22.04 LTS / 24.04 LTS / 26.04 LTS : libavif vulnerabilities (USN-9486-1)",
-      "severity": "Critical",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394204",
-      "cves": [
-        "CVE-2025-48174",
-        "CVE-2025-48175"
-      ]
-    },
-    {
-      "id": "394203",
-      "title": "Ubuntu 16.04 LTS : ipsec-tools vulnerability (USN-9484-1)",
-      "severity": "High",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394203",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394401",
       "cves": []
     },
     {
-      "id": "394202",
-      "title": "Ubuntu 22.04 LTS : mujs vulnerability (USN-9496-1)",
-      "severity": "High",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394202",
-      "cves": []
-    },
-    {
-      "id": "394201",
-      "title": "Ubuntu 16.04 LTS / 18.04 LTS / 20.04 LTS : libgd-perl vulnerability (USN-8484-2)",
-      "severity": "Critical",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394201",
-      "cves": []
-    },
-    {
-      "id": "394200",
-      "title": "Ubuntu 16.04 LTS : aodh vulnerability (USN-9479-1)",
-      "severity": "High",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394200",
-      "cves": []
-    },
-    {
-      "id": "394199",
-      "title": "Ubuntu 16.04 LTS / 18.04 LTS / 20.04 LTS : hplip vulnerabilities (USN-8483-2)",
-      "severity": "Critical",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394199",
-      "cves": [
-        "CVE-2026-8631",
-        "CVE-2026-8632"
-      ]
-    },
-    {
-      "id": "394198",
-      "title": "Ubuntu 14.04 LTS / 16.04 LTS / 18.04 LTS / 20.04 LTS : libjdom1-java vulnerability (USN-9380-2)",
-      "severity": "High",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394198",
-      "cves": []
-    },
-    {
-      "id": "394197",
-      "title": "Ubuntu 16.04 LTS / 18.04 LTS / 20.04 LTS : libxml-parser-perl vulnerabilities (USN-9493-1)",
-      "severity": "Critical",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394197",
-      "cves": [
-        "CVE-2006-10002",
-        "CVE-2006-10003"
-      ]
-    },
-    {
-      "id": "394196",
-      "title": "Ubuntu 18.04 LTS : htmlunit vulnerability (USN-9483-1)",
-      "severity": "High",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394196",
-      "cves": []
-    },
-    {
-      "id": "394195",
-      "title": "Ubuntu 18.04 LTS : kamailio vulnerabilities (USN-9473-2)",
+      "id": "394400",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004222)",
       "severity": "Medium",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394195",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394400",
+      "cves": []
+    },
+    {
+      "id": "394399",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004201)",
+      "severity": "Medium",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394399",
+      "cves": []
+    },
+    {
+      "id": "394398",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004221)",
+      "severity": "Medium",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394398",
+      "cves": []
+    },
+    {
+      "id": "394397",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004246)",
+      "severity": "Critical",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394397",
+      "cves": []
+    },
+    {
+      "id": "394396",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004226)",
+      "severity": "High",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394396",
+      "cves": []
+    },
+    {
+      "id": "394395",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004126)",
+      "severity": "Medium",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394395",
+      "cves": []
+    },
+    {
+      "id": "394394",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004274)",
+      "severity": "Medium",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394394",
+      "cves": []
+    },
+    {
+      "id": "394393",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004251)",
+      "severity": "Medium",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394393",
+      "cves": []
+    },
+    {
+      "id": "394392",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004216)",
+      "severity": "High",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394392",
+      "cves": []
+    },
+    {
+      "id": "394391",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004235)",
+      "severity": "Critical",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394391",
+      "cves": []
+    },
+    {
+      "id": "394390",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004254)",
+      "severity": "High",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394390",
+      "cves": []
+    },
+    {
+      "id": "394389",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004238)",
+      "severity": "High",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394389",
+      "cves": []
+    },
+    {
+      "id": "394388",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: xdg-desktop-portal (UTSA-2026-175596)",
+      "severity": "High",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394388",
+      "cves": []
+    },
+    {
+      "id": "394387",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004252)",
+      "severity": "High",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394387",
+      "cves": []
+    },
+    {
+      "id": "394386",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004232)",
+      "severity": "High",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394386",
+      "cves": []
+    },
+    {
+      "id": "394385",
+      "title": "Unity Linux 20.1060a / 20.1070a Security Update: kernel (UTSA-2026-050042)",
+      "severity": "Medium",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394385",
+      "cves": []
+    },
+    {
+      "id": "394384",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004114)",
+      "severity": "Medium",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394384",
+      "cves": []
+    },
+    {
+      "id": "394383",
+      "title": "Unity Linux 20.1050a Security Update: kernel (UTSA-2026-143655)",
+      "severity": "High",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394383",
+      "cves": []
+    },
+    {
+      "id": "394382",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004217)",
+      "severity": "High",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394382",
+      "cves": []
+    },
+    {
+      "id": "394381",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004129)",
+      "severity": "Medium",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394381",
+      "cves": []
+    },
+    {
+      "id": "394380",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004250)",
+      "severity": "Medium",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394380",
+      "cves": []
+    },
+    {
+      "id": "394379",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004223)",
+      "severity": "Medium",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394379",
+      "cves": []
+    },
+    {
+      "id": "394378",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004237)",
+      "severity": "Critical",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394378",
+      "cves": []
+    },
+    {
+      "id": "394377",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004236)",
+      "severity": "Critical",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394377",
+      "cves": []
+    },
+    {
+      "id": "394376",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004112)",
+      "severity": "Critical",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394376",
+      "cves": []
+    },
+    {
+      "id": "394375",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2026-147307)",
+      "severity": "Medium",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394375",
+      "cves": []
+    },
+    {
+      "id": "394374",
+      "title": "Unity Linux 20.1060a / 20.1070a Security Update: kernel (UTSA-2026-050195)",
+      "severity": "High",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394374",
+      "cves": []
+    },
+    {
+      "id": "394373",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004315)",
+      "severity": "High",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394373",
+      "cves": []
+    },
+    {
+      "id": "394372",
+      "title": "Unity Linux 20.1070a Security Update: kernel (UTSA-2026-050198)",
+      "severity": "Medium",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394372",
+      "cves": []
+    },
+    {
+      "id": "394371",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004123)",
+      "severity": "High",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394371",
+      "cves": []
+    },
+    {
+      "id": "394370",
+      "title": "Unity Linux 20.1060e / 20.1070e Security Update: kernel (UTSA-2026-032277)",
+      "severity": "Medium",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394370",
+      "cves": []
+    },
+    {
+      "id": "394369",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004319)",
+      "severity": "High",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394369",
+      "cves": []
+    },
+    {
+      "id": "394368",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004198)",
+      "severity": "Medium",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394368",
+      "cves": []
+    },
+    {
+      "id": "394367",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004187)",
+      "severity": "High",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394367",
+      "cves": []
+    },
+    {
+      "id": "394366",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004224)",
+      "severity": "Medium",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394366",
+      "cves": []
+    },
+    {
+      "id": "394365",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004214)",
+      "severity": "High",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394365",
+      "cves": []
+    },
+    {
+      "id": "394364",
+      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004186)",
+      "severity": "High",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394364",
+      "cves": []
+    },
+    {
+      "id": "394363",
+      "title": "RHEL 10 : kernel (RHSA-2026:109164)",
+      "severity": "High",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394363",
       "cves": [
-        "CVE-2026-106803",
-        "CVE-2026-106804",
-        "CVE-2026-39863",
-        "CVE-2026-39864",
-        "CVE-2026-52022",
-        "CVE-2026-52023",
-        "CVE-2026-82608",
-        "CVE-2026-93962"
+        "CVE-2025-21737",
+        "CVE-2025-68192",
+        "CVE-2025-68284",
+        "CVE-2026-139281",
+        "CVE-2026-46052",
+        "CVE-2026-46119",
+        "CVE-2026-52956",
+        "CVE-2026-52957",
+        "CVE-2026-53236",
+        "CVE-2026-64487",
+        "CVE-2026-64526",
+        "CVE-2026-68125",
+        "CVE-2026-68136",
+        "CVE-2026-68156",
+        "CVE-2026-68158",
+        "CVE-2026-68160",
+        "CVE-2026-68397",
+        "CVE-2026-72049",
+        "CVE-2026-74476",
+        "CVE-2026-74661",
+        "CVE-2026-74743",
+        "CVE-2026-80558",
+        "CVE-2026-80561",
+        "CVE-2026-89569",
+        "CVE-2026-89652",
+        "CVE-2026-89922",
+        "CVE-2026-89957",
+        "CVE-2026-90049",
+        "CVE-2026-90369",
+        "CVE-2026-90371",
+        "CVE-2026-90380",
+        "CVE-2026-90398",
+        "CVE-2026-90399",
+        "CVE-2026-98050",
+        "CVE-2026-98282",
+        "CVE-2026-99235"
       ]
     },
     {
-      "id": "394194",
-      "title": "Ubuntu 16.04 LTS : optipng vulnerability (USN-9500-1)",
-      "severity": "High",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394194",
-      "cves": []
-    },
-    {
-      "id": "394193",
-      "title": "Fedora 44 : openvpn (2026-4d5360c085)",
-      "severity": "High",
-      "date": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394193",
-      "cves": []
+      "id": "394362",
+      "title": "RHEL 10 : kernel (RHSA-2026:109165)",
+      "severity": "Critical",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/394362",
+      "cves": [
+        "CVE-2026-139281",
+        "CVE-2026-46280",
+        "CVE-2026-52929",
+        "CVE-2026-53384",
+        "CVE-2026-64106",
+        "CVE-2026-64551",
+        "CVE-2026-68161",
+        "CVE-2026-72051",
+        "CVE-2026-72053",
+        "CVE-2026-72061",
+        "CVE-2026-72220",
+        "CVE-2026-72282",
+        "CVE-2026-72383",
+        "CVE-2026-72405",
+        "CVE-2026-74316",
+        "CVE-2026-74385",
+        "CVE-2026-74597",
+        "CVE-2026-89476",
+        "CVE-2026-89477",
+        "CVE-2026-89478",
+        "CVE-2026-89545",
+        "CVE-2026-89560",
+        "CVE-2026-89563",
+        "CVE-2026-89569",
+        "CVE-2026-89700",
+        "CVE-2026-89708",
+        "CVE-2026-89713",
+        "CVE-2026-89843",
+        "CVE-2026-89861",
+        "CVE-2026-90102",
+        "CVE-2026-92508",
+        "CVE-2026-92511",
+        "CVE-2026-93221",
+        "CVE-2026-93224",
+        "CVE-2026-97533",
+        "CVE-2026-97991",
+        "CVE-2026-98108",
+        "CVE-2026-98171",
+        "CVE-2026-98549",
+        "CVE-2026-98614",
+        "CVE-2026-98741",
+        "CVE-2026-99236",
+        "CVE-2026-99288"
+      ]
     }
   ]
 }
