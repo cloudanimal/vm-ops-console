@@ -1,7 +1,7 @@
 {
   "updated": "2026-12-08",
   "source": "FIRST EPSS",
-  "current_date": "2026-12-07",
+  "current_date": "2026-12-08",
   "previous_date": "2026-12-01",
   "risers": [
     {
@@ -10,6 +10,13 @@
       "prev": 0.05981,
       "delta": 0.49339,
       "name": "Rejetto HFS < 3.2.1 Session Forgery via Predictable Signing Key"
+    },
+    {
+      "id": "CVE-2026-136716",
+      "now": 0.54725,
+      "prev": 0.05559,
+      "delta": 0.49166,
+      "name": "Drupal core - Highly critical - Access bypass - SA-CORE-2026-019"
     },
     {
       "id": "CVE-2026-119977",
@@ -103,6 +110,13 @@
       "name": "GeoServer: Unauthenticated WFS GetFeatureById XML injection"
     },
     {
+      "id": "CVE-2025-52876",
+      "now": 0.57972,
+      "prev": 0.39922,
+      "delta": 0.1805,
+      "name": "JetBrains TeamCity"
+    },
+    {
       "id": "CVE-2008-5499",
       "now": 0.96935,
       "prev": 0.79426,
@@ -117,6 +131,13 @@
       "name": "Langflow has an Arbitrary File Write (RCE) via v2 API"
     },
     {
+      "id": "CVE-2026-72529",
+      "now": 0.18788,
+      "prev": 0.01419,
+      "delta": 0.17369,
+      "name": "TrueConf TrueConf Server"
+    },
+    {
       "id": "CVE-2025-57773",
       "now": 0.29097,
       "prev": 0.12417,
@@ -129,6 +150,20 @@
       "prev": 0.08346,
       "delta": 0.16546,
       "name": "An issue was discovered in the 3CX Phone System Management Console prior to version 18 Update 3 FINAL. An unau"
+    },
+    {
+      "id": "CVE-2006-4343",
+      "now": 0.33696,
+      "prev": 0.19405,
+      "delta": 0.14291,
+      "name": "The get_server_hello function in the SSLv2 client code in OpenSSL 0.9.7 before 0.9.7l, 0.9.8 before 0.9.8d, an"
+    },
+    {
+      "id": "CVE-2026-125812",
+      "now": 0.21548,
+      "prev": 0.07323,
+      "delta": 0.14225,
+      "name": "WordPress WP Rocket plugin < 3.24.2 - Remote Code Execution (RCE) vulnerability"
     },
     {
       "id": "CVE-2024-53677",
@@ -159,6 +194,13 @@
       "name": "Heap overflow issue with the Lua cjson library used by Redis"
     },
     {
+      "id": "CVE-2006-3738",
+      "now": 0.60734,
+      "prev": 0.49909,
+      "delta": 0.10825,
+      "name": "Buffer overflow in the SSL_get_shared_ciphers function in OpenSSL 0.9.7 before 0.9.7l, 0.9.8 before 0.9.8d, an"
+    },
+    {
       "id": "CVE-2024-42327",
       "now": 0.87413,
       "prev": 0.76628,
@@ -166,53 +208,11 @@
       "name": "SQL injection in user.get API"
     },
     {
-      "id": "CVE-2026-90436",
-      "now": 0.70714,
-      "prev": 0.6022,
-      "delta": 0.10494,
-      "name": "Apache Axis 1.x (EOL): unauthenticated remote class instantiation via SOAP fault exception"
-    },
-    {
       "id": "CVE-2025-50538",
       "now": 0.26314,
       "prev": 0.16055,
       "delta": 0.10259,
       "name": "FlowiseAI Flowise"
-    },
-    {
-      "id": "CVE-2016-5003",
-      "now": 0.24892,
-      "prev": 0.14876,
-      "delta": 0.10016,
-      "name": "The Apache XML-RPC (aka ws-xmlrpc) library 3.1.3, as used in Apache Archiva, allows remote attackers to execut"
-    },
-    {
-      "id": "CVE-2026-3854",
-      "now": 0.51563,
-      "prev": 0.41936,
-      "delta": 0.09627,
-      "name": "Remote code execution via git push option injection in GitHub Enterprise Server"
-    },
-    {
-      "id": "CVE-2026-106023",
-      "now": 0.16526,
-      "prev": 0.07026,
-      "delta": 0.095,
-      "name": "Apache HTTP Server: mod_md NULL pointer dereference leads to child process crash"
-    },
-    {
-      "id": "CVE-2024-28988",
-      "now": 0.50876,
-      "prev": 0.42419,
-      "delta": 0.08457,
-      "name": "SolarWinds Web Help Desk Java Deserialization Remote Code Execution Vulnerability"
-    },
-    {
-      "id": "CVE-2026-94127",
-      "now": 0.34676,
-      "prev": 0.2636,
-      "delta": 0.08316,
-      "name": "BIG-IP APM OAuth vulnerability"
     }
   ],
   "newly_high": [
@@ -222,6 +222,13 @@
       "prev": 0.05981,
       "delta": 0.49339,
       "name": "Rejetto HFS < 3.2.1 Session Forgery via Predictable Signing Key"
+    },
+    {
+      "id": "CVE-2026-136716",
+      "now": 0.54725,
+      "prev": 0.05559,
+      "delta": 0.49166,
+      "name": "Drupal core - Highly critical - Access bypass - SA-CORE-2026-019"
     },
     {
       "id": "CVE-2026-119977",
@@ -273,11 +280,25 @@
       "name": "GeoServer 2, in some configurations, allows remote attackers to execute arbitrary code via java.lang.Runtime.g"
     },
     {
+      "id": "CVE-2025-52876",
+      "now": 0.57972,
+      "prev": 0.39922,
+      "delta": 0.1805,
+      "name": "JetBrains TeamCity"
+    },
+    {
       "id": "CVE-2022-24834",
       "now": 0.52468,
       "prev": 0.41409,
       "delta": 0.11059,
       "name": "Heap overflow issue with the Lua cjson library used by Redis"
+    },
+    {
+      "id": "CVE-2006-3738",
+      "now": 0.60734,
+      "prev": 0.49909,
+      "delta": 0.10825,
+      "name": "Buffer overflow in the SSL_get_shared_ciphers function in OpenSSL 0.9.7 before 0.9.7l, 0.9.8 before 0.9.8d, an"
     },
     {
       "id": "CVE-2026-3854",
@@ -313,13 +334,6 @@
       "prev": 0.49844,
       "delta": 0.00282,
       "name": "Windows NT allows remote attackers to list all users in a domain by obtaining the domain SID with the LsaQuery"
-    },
-    {
-      "id": "CVE-2006-3738",
-      "now": 0.5019,
-      "prev": 0.49909,
-      "delta": 0.00281,
-      "name": "Buffer overflow in the SSL_get_shared_ciphers function in OpenSSL 0.9.7 before 0.9.7l, 0.9.8 before 0.9.8d, an"
     }
   ]
 }
