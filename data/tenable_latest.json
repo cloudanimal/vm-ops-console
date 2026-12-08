@@ -1,579 +1,610 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "source": "Tenable newest-plugins RSS",
   "source_url": "https://www.tenable.com/plugins",
   "attribution": "Plugin metadata (c) Tenable, Inc. Syndicated from the public RSS feed; see each link for full details.",
   "count": 60,
   "items": [
     {
-      "id": "394421",
-      "title": "CentOS Linux 8.5 [TuxCare] Security Update: compat-libpthread-nonshared / glibc / glibc-all-langpacks / etc Multiple Vulnerabilities (CENTOS8.5:CLSA-2026:1796431966)",
-      "severity": "Medium",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394421",
+      "id": null,
+      "title": "SCA: security update for github.com/openbao/openbao, github.com/openbao/openbao/v2 (GHSA-rh46-vc3j-w2w3)",
+      "severity": "Critical",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/401465",
       "cves": [
-        "CVE-2026-8674",
-        "CVE-2026-86805",
-        "CVE-2026-89092",
-        "CVE-2026-95818"
+        "CVE-2026-104088"
       ]
     },
     {
-      "id": "394420",
-      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004180)",
-      "severity": "Medium",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394420",
-      "cves": []
-    },
-    {
-      "id": "394419",
-      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004247)",
+      "id": null,
+      "title": "SCA: security update for github.com/openbao/openbao, github.com/openbao/openbao/v2 (GHSA-rh46-vc3j-w2w3)",
       "severity": "Critical",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394419",
-      "cves": []
-    },
-    {
-      "id": "394418",
-      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004262)",
-      "severity": "High",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394418",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/401465",
       "cves": [
-        "CVE-2018-7160"
+        "CVE-2026-104088"
       ]
     },
     {
-      "id": "394417",
-      "title": "Unity Linux 20.1060a / 20.1070a Security Update: kernel (UTSA-2026-032280)",
-      "severity": "Medium",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394417",
-      "cves": []
-    },
-    {
-      "id": "394416",
-      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004215)",
+      "id": null,
+      "title": "SCA: security update for everos (GHSA-grm3-hcqf-hm28)",
       "severity": "High",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394416",
-      "cves": []
-    },
-    {
-      "id": "394415",
-      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004231)",
-      "severity": "High",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394415",
-      "cves": []
-    },
-    {
-      "id": "394414",
-      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004113)",
-      "severity": "Medium",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394414",
-      "cves": []
-    },
-    {
-      "id": "394413",
-      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004194)",
-      "severity": "High",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394413",
-      "cves": []
-    },
-    {
-      "id": "394412",
-      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004200)",
-      "severity": "Medium",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394412",
-      "cves": []
-    },
-    {
-      "id": "394411",
-      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004195)",
-      "severity": "High",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394411",
-      "cves": []
-    },
-    {
-      "id": "394410",
-      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004109)",
-      "severity": "High",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394410",
-      "cves": []
-    },
-    {
-      "id": "394409",
-      "title": "Unity Linux 20.1060a / 20.1070a Security Update: kernel (UTSA-2026-049792)",
-      "severity": "Medium",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394409",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/401464",
       "cves": [
-        "CVE-2022-42328",
-        "CVE-2022-42329"
+        "CVE-2026-115875"
       ]
     },
     {
-      "id": "394408",
-      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004239)",
+      "id": null,
+      "title": "SCA: security update for everos (GHSA-grm3-hcqf-hm28)",
       "severity": "High",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394408",
-      "cves": []
-    },
-    {
-      "id": "394407",
-      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004253)",
-      "severity": "High",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394407",
-      "cves": []
-    },
-    {
-      "id": "394406",
-      "title": "Unity Linux 20.1070a Security Update: kernel (UTSA-2026-146182)",
-      "severity": "Medium",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394406",
-      "cves": []
-    },
-    {
-      "id": "394405",
-      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004293)",
-      "severity": "Medium",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394405",
-      "cves": []
-    },
-    {
-      "id": "394404",
-      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004245)",
-      "severity": "Critical",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394404",
-      "cves": []
-    },
-    {
-      "id": "394403",
-      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004265)",
-      "severity": "High",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394403",
-      "cves": []
-    },
-    {
-      "id": "394402",
-      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004197)",
-      "severity": "Medium",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394402",
-      "cves": []
-    },
-    {
-      "id": "394401",
-      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004249)",
-      "severity": "Medium",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394401",
-      "cves": []
-    },
-    {
-      "id": "394400",
-      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004222)",
-      "severity": "Medium",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394400",
-      "cves": []
-    },
-    {
-      "id": "394399",
-      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004201)",
-      "severity": "Medium",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394399",
-      "cves": []
-    },
-    {
-      "id": "394398",
-      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004221)",
-      "severity": "Medium",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394398",
-      "cves": []
-    },
-    {
-      "id": "394397",
-      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004246)",
-      "severity": "Critical",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394397",
-      "cves": []
-    },
-    {
-      "id": "394396",
-      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004226)",
-      "severity": "High",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394396",
-      "cves": []
-    },
-    {
-      "id": "394395",
-      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004126)",
-      "severity": "Medium",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394395",
-      "cves": []
-    },
-    {
-      "id": "394394",
-      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004274)",
-      "severity": "Medium",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394394",
-      "cves": []
-    },
-    {
-      "id": "394393",
-      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004251)",
-      "severity": "Medium",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394393",
-      "cves": []
-    },
-    {
-      "id": "394392",
-      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004216)",
-      "severity": "High",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394392",
-      "cves": []
-    },
-    {
-      "id": "394391",
-      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004235)",
-      "severity": "Critical",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394391",
-      "cves": []
-    },
-    {
-      "id": "394390",
-      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004254)",
-      "severity": "High",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394390",
-      "cves": []
-    },
-    {
-      "id": "394389",
-      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004238)",
-      "severity": "High",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394389",
-      "cves": []
-    },
-    {
-      "id": "394388",
-      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: xdg-desktop-portal (UTSA-2026-175596)",
-      "severity": "High",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394388",
-      "cves": []
-    },
-    {
-      "id": "394387",
-      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004252)",
-      "severity": "High",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394387",
-      "cves": []
-    },
-    {
-      "id": "394386",
-      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004232)",
-      "severity": "High",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394386",
-      "cves": []
-    },
-    {
-      "id": "394385",
-      "title": "Unity Linux 20.1060a / 20.1070a Security Update: kernel (UTSA-2026-050042)",
-      "severity": "Medium",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394385",
-      "cves": []
-    },
-    {
-      "id": "394384",
-      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004114)",
-      "severity": "Medium",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394384",
-      "cves": []
-    },
-    {
-      "id": "394383",
-      "title": "Unity Linux 20.1050a Security Update: kernel (UTSA-2026-143655)",
-      "severity": "High",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394383",
-      "cves": []
-    },
-    {
-      "id": "394382",
-      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004217)",
-      "severity": "High",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394382",
-      "cves": []
-    },
-    {
-      "id": "394381",
-      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004129)",
-      "severity": "Medium",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394381",
-      "cves": []
-    },
-    {
-      "id": "394380",
-      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004250)",
-      "severity": "Medium",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394380",
-      "cves": []
-    },
-    {
-      "id": "394379",
-      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004223)",
-      "severity": "Medium",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394379",
-      "cves": []
-    },
-    {
-      "id": "394378",
-      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004237)",
-      "severity": "Critical",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394378",
-      "cves": []
-    },
-    {
-      "id": "394377",
-      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004236)",
-      "severity": "Critical",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394377",
-      "cves": []
-    },
-    {
-      "id": "394376",
-      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004112)",
-      "severity": "Critical",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394376",
-      "cves": []
-    },
-    {
-      "id": "394375",
-      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2026-147307)",
-      "severity": "Medium",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394375",
-      "cves": []
-    },
-    {
-      "id": "394374",
-      "title": "Unity Linux 20.1060a / 20.1070a Security Update: kernel (UTSA-2026-050195)",
-      "severity": "High",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394374",
-      "cves": []
-    },
-    {
-      "id": "394373",
-      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004315)",
-      "severity": "High",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394373",
-      "cves": []
-    },
-    {
-      "id": "394372",
-      "title": "Unity Linux 20.1070a Security Update: kernel (UTSA-2026-050198)",
-      "severity": "Medium",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394372",
-      "cves": []
-    },
-    {
-      "id": "394371",
-      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004123)",
-      "severity": "High",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394371",
-      "cves": []
-    },
-    {
-      "id": "394370",
-      "title": "Unity Linux 20.1060e / 20.1070e Security Update: kernel (UTSA-2026-032277)",
-      "severity": "Medium",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394370",
-      "cves": []
-    },
-    {
-      "id": "394369",
-      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004319)",
-      "severity": "High",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394369",
-      "cves": []
-    },
-    {
-      "id": "394368",
-      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004198)",
-      "severity": "Medium",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394368",
-      "cves": []
-    },
-    {
-      "id": "394367",
-      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004187)",
-      "severity": "High",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394367",
-      "cves": []
-    },
-    {
-      "id": "394366",
-      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004224)",
-      "severity": "Medium",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394366",
-      "cves": []
-    },
-    {
-      "id": "394365",
-      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004214)",
-      "severity": "High",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394365",
-      "cves": []
-    },
-    {
-      "id": "394364",
-      "title": "Unity Linux 20.1050a / 20.1060a / 20.1070a Security Update: nodejs (UTSA-2024-004186)",
-      "severity": "High",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394364",
-      "cves": []
-    },
-    {
-      "id": "394363",
-      "title": "RHEL 10 : kernel (RHSA-2026:109164)",
-      "severity": "High",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394363",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/401464",
       "cves": [
-        "CVE-2025-21737",
-        "CVE-2025-68192",
-        "CVE-2025-68284",
-        "CVE-2026-139281",
-        "CVE-2026-46052",
-        "CVE-2026-46119",
-        "CVE-2026-52956",
-        "CVE-2026-52957",
-        "CVE-2026-53236",
-        "CVE-2026-64487",
-        "CVE-2026-64526",
-        "CVE-2026-68125",
-        "CVE-2026-68136",
-        "CVE-2026-68156",
-        "CVE-2026-68158",
-        "CVE-2026-68160",
-        "CVE-2026-68397",
-        "CVE-2026-72049",
-        "CVE-2026-74476",
-        "CVE-2026-74661",
-        "CVE-2026-74743",
-        "CVE-2026-80558",
-        "CVE-2026-80561",
-        "CVE-2026-89569",
-        "CVE-2026-89652",
-        "CVE-2026-89922",
-        "CVE-2026-89957",
-        "CVE-2026-90049",
-        "CVE-2026-90369",
-        "CVE-2026-90371",
-        "CVE-2026-90380",
-        "CVE-2026-90398",
-        "CVE-2026-90399",
-        "CVE-2026-98050",
-        "CVE-2026-98282",
-        "CVE-2026-99235"
+        "CVE-2026-115875"
       ]
     },
     {
-      "id": "394362",
-      "title": "RHEL 10 : kernel (RHSA-2026:109165)",
-      "severity": "Critical",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/394362",
+      "id": null,
+      "title": "Chainguard: datahub-ingestion: security update to 1.9.1-r2holmesgpt: security update to 0.49.0-r1keep-api-fips: security update to 0.55.0-r3multiple kserve-lgbserver packages: security update to 0.21.0-r7kserve-storage-controller: security update to 0.21.0-r18multiple nemo-rl-cuda-13.0 packages: security update to 0.7.0-r27nemo-skills: security update to 0.7.0_git20260911-r22multiple open-webui packages: security update to 0.13.5-r1openstack-rally-2025.2: security update to 4.1.0-r12openstack-rally-2026.1: security update to 4.1.0-r11openstack-rally-2026.2: security update to 4.1.0-r2openstack-rally-openstack: security update to 4.1.0-r1presidio-analyzer: security update to 2.2.366-r2py3.11-pytorch-cuda-12.6: security update to 2.15.0-r1py3.11-ray: security update to 2.60.1-r2py3.12-airflow-3: security update to 3.4.0-r7request-1276: security update to 0.31.1-r3sentry: security update to 26.11.0-r1sentry-fips: security update to 26.11.0-r2multiple superset-6.1 packages: security update to 6.1.0-r29",
+      "severity": "Low",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/401463",
       "cves": [
-        "CVE-2026-139281",
-        "CVE-2026-46280",
-        "CVE-2026-52929",
-        "CVE-2026-53384",
-        "CVE-2026-64106",
-        "CVE-2026-64551",
-        "CVE-2026-68161",
-        "CVE-2026-72051",
-        "CVE-2026-72053",
-        "CVE-2026-72061",
-        "CVE-2026-72220",
-        "CVE-2026-72282",
-        "CVE-2026-72383",
-        "CVE-2026-72405",
-        "CVE-2026-74316",
-        "CVE-2026-74385",
-        "CVE-2026-74597",
-        "CVE-2026-89476",
-        "CVE-2026-89477",
-        "CVE-2026-89478",
-        "CVE-2026-89545",
-        "CVE-2026-89560",
-        "CVE-2026-89563",
-        "CVE-2026-89569",
-        "CVE-2026-89700",
-        "CVE-2026-89708",
-        "CVE-2026-89713",
-        "CVE-2026-89843",
-        "CVE-2026-89861",
-        "CVE-2026-90102",
-        "CVE-2026-92508",
-        "CVE-2026-92511",
-        "CVE-2026-93221",
-        "CVE-2026-93224",
-        "CVE-2026-97533",
-        "CVE-2026-97991",
-        "CVE-2026-98108",
-        "CVE-2026-98171",
-        "CVE-2026-98549",
-        "CVE-2026-98614",
-        "CVE-2026-98741",
-        "CVE-2026-99236",
-        "CVE-2026-99288"
+        "CVE-2026-144350"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: datahub-ingestion: security update to 1.9.1-r2holmesgpt: security update to 0.49.0-r1keep-api-fips: security update to 0.55.0-r3multiple kserve-lgbserver packages: security update to 0.21.0-r7kserve-storage-controller: security update to 0.21.0-r18multiple nemo-rl-cuda-13.0 packages: security update to 0.7.0-r27nemo-skills: security update to 0.7.0_git20260911-r22multiple open-webui packages: security update to 0.13.5-r1openstack-rally-2025.2: security update to 4.1.0-r12openstack-rally-2026.1: security update to 4.1.0-r11openstack-rally-2026.2: security update to 4.1.0-r2openstack-rally-openstack: security update to 4.1.0-r1presidio-analyzer: security update to 2.2.366-r2py3.11-pytorch-cuda-12.6: security update to 2.15.0-r1py3.11-ray: security update to 2.60.1-r2py3.12-airflow-3: security update to 3.4.0-r7request-1276: security update to 0.31.1-r3sentry: security update to 26.11.0-r1sentry-fips: security update to 26.11.0-r2multiple superset-6.1 packages: security update to 6.1.0-r29",
+      "severity": "Low",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/401463",
+      "cves": [
+        "CVE-2026-144350"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: multiple eco-python-openssl-4 packages: security update to 4.1.1-r0",
+      "severity": "Medium",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/401462",
+      "cves": [
+        "CVE-2026-120666"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: multiple eco-python-openssl-4 packages: security update to 4.1.1-r0",
+      "severity": "Medium",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/401462",
+      "cves": [
+        "CVE-2026-120666"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: linuxserver-heimdal: security update to 2.8.5-r0",
+      "severity": "Medium",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/401461",
+      "cves": [
+        "CVE-2026-142623"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: linuxserver-heimdal: security update to 2.8.5-r0",
+      "severity": "Medium",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/401461",
+      "cves": [
+        "CVE-2026-142623"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: linuxserver-heimdal: security update to 2.8.5-r0",
+      "severity": "Medium",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/401460",
+      "cves": [
+        "CVE-2026-142644"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: linuxserver-heimdal: security update to 2.8.5-r0",
+      "severity": "Medium",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/401460",
+      "cves": [
+        "CVE-2026-142644"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: datahub-ingestion: security update to 1.9.1-r2holmesgpt: security update to 0.49.0-r1keep-api-fips: security update to 0.55.0-r3multiple kserve-lgbserver packages: security update to 0.21.0-r7kserve-storage-controller: security update to 0.21.0-r18multiple nemo-rl-cuda-13.0 packages: security update to 0.7.0-r27nemo-skills: security update to 0.7.0_git20260911-r22multiple open-webui packages: security update to 0.13.5-r1openstack-rally-2025.2: security update to 4.1.0-r12openstack-rally-2026.1: security update to 4.1.0-r11openstack-rally-2026.2: security update to 4.1.0-r2openstack-rally-openstack: security update to 4.1.0-r1presidio-analyzer: security update to 2.2.366-r2py3.11-pytorch-cuda-12.6: security update to 2.15.0-r1py3.11-ray: security update to 2.60.1-r2py3.12-airflow-3: security update to 3.4.0-r7request-1276: security update to 0.31.1-r3sentry: security update to 26.11.0-r1sentry-fips: security update to 26.11.0-r2multiple superset-6.1 packages: security update to 6.1.0-r29",
+      "severity": "Low",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/401459",
+      "cves": [
+        "CVE-2026-144386"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: datahub-ingestion: security update to 1.9.1-r2holmesgpt: security update to 0.49.0-r1keep-api-fips: security update to 0.55.0-r3multiple kserve-lgbserver packages: security update to 0.21.0-r7kserve-storage-controller: security update to 0.21.0-r18multiple nemo-rl-cuda-13.0 packages: security update to 0.7.0-r27nemo-skills: security update to 0.7.0_git20260911-r22multiple open-webui packages: security update to 0.13.5-r1openstack-rally-2025.2: security update to 4.1.0-r12openstack-rally-2026.1: security update to 4.1.0-r11openstack-rally-2026.2: security update to 4.1.0-r2openstack-rally-openstack: security update to 4.1.0-r1presidio-analyzer: security update to 2.2.366-r2py3.11-pytorch-cuda-12.6: security update to 2.15.0-r1py3.11-ray: security update to 2.60.1-r2py3.12-airflow-3: security update to 3.4.0-r7request-1276: security update to 0.31.1-r3sentry: security update to 26.11.0-r1sentry-fips: security update to 26.11.0-r2multiple superset-6.1 packages: security update to 6.1.0-r29",
+      "severity": "Low",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/401459",
+      "cves": [
+        "CVE-2026-144386"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: hive-compat: security update to 4.2.1-r0",
+      "severity": "Medium",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/401458",
+      "cves": [
+        "CVE-2021-26920",
+        "CVE-2021-36749"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: hive-compat: security update to 4.2.1-r0",
+      "severity": "Medium",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/401458",
+      "cves": [
+        "CVE-2021-26920",
+        "CVE-2021-36749"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: multiple hive packages: security update to 4.2.1-r0",
+      "severity": "High",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/401457",
+      "cves": [
+        "CVE-2022-41881"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: multiple hive packages: security update to 4.2.1-r0",
+      "severity": "High",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/401457",
+      "cves": [
+        "CVE-2022-41881"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: datahub-ingestion: security update to 1.9.1-r2holmesgpt: security update to 0.49.0-r1keep-api-fips: security update to 0.55.0-r3multiple kserve-lgbserver packages: security update to 0.21.0-r7kserve-storage-controller: security update to 0.21.0-r18multiple nemo-rl-cuda-13.0 packages: security update to 0.7.0-r27nemo-skills: security update to 0.7.0_git20260911-r22multiple open-webui packages: security update to 0.13.5-r1openstack-rally-2025.2: security update to 4.1.0-r12openstack-rally-2026.1: security update to 4.1.0-r11openstack-rally-2026.2: security update to 4.1.0-r2openstack-rally-openstack: security update to 4.1.0-r1presidio-analyzer: security update to 2.2.366-r2py3.11-pytorch-cuda-12.6: security update to 2.15.0-r1py3.11-ray: security update to 2.60.1-r2py3.12-airflow-3: security update to 3.4.0-r7request-1276: security update to 0.31.1-r3sentry: security update to 26.11.0-r1sentry-fips: security update to 26.11.0-r2multiple superset-6.1 packages: security update to 6.1.0-r29",
+      "severity": "Low",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/401456",
+      "cves": [
+        "CVE-2026-144393"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: datahub-ingestion: security update to 1.9.1-r2holmesgpt: security update to 0.49.0-r1keep-api-fips: security update to 0.55.0-r3multiple kserve-lgbserver packages: security update to 0.21.0-r7kserve-storage-controller: security update to 0.21.0-r18multiple nemo-rl-cuda-13.0 packages: security update to 0.7.0-r27nemo-skills: security update to 0.7.0_git20260911-r22multiple open-webui packages: security update to 0.13.5-r1openstack-rally-2025.2: security update to 4.1.0-r12openstack-rally-2026.1: security update to 4.1.0-r11openstack-rally-2026.2: security update to 4.1.0-r2openstack-rally-openstack: security update to 4.1.0-r1presidio-analyzer: security update to 2.2.366-r2py3.11-pytorch-cuda-12.6: security update to 2.15.0-r1py3.11-ray: security update to 2.60.1-r2py3.12-airflow-3: security update to 3.4.0-r7request-1276: security update to 0.31.1-r3sentry: security update to 26.11.0-r1sentry-fips: security update to 26.11.0-r2multiple superset-6.1 packages: security update to 6.1.0-r29",
+      "severity": "Low",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/401456",
+      "cves": [
+        "CVE-2026-144393"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: hive-compat: security update to 4.0.1-r1",
+      "severity": "Medium",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/401455",
+      "cves": [
+        "CVE-2021-38153"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: hive-compat: security update to 4.0.1-r1",
+      "severity": "Medium",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/401455",
+      "cves": [
+        "CVE-2021-38153"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: datahub-ingestion: security update to 1.9.1-r2holmesgpt: security update to 0.49.0-r1keep-api-fips: security update to 0.55.0-r3multiple kserve-lgbserver packages: security update to 0.21.0-r7kserve-storage-controller: security update to 0.21.0-r18multiple nemo-rl-cuda-13.0 packages: security update to 0.7.0-r27nemo-skills: security update to 0.7.0_git20260911-r22multiple open-webui packages: security update to 0.13.5-r1openstack-rally-2025.2: security update to 4.1.0-r12openstack-rally-2026.1: security update to 4.1.0-r11openstack-rally-2026.2: security update to 4.1.0-r2openstack-rally-openstack: security update to 4.1.0-r1presidio-analyzer: security update to 2.2.366-r2py3.11-pytorch-cuda-12.6: security update to 2.15.0-r1py3.11-ray: security update to 2.60.1-r2py3.12-airflow-3: security update to 3.4.0-r7request-1276: security update to 0.31.1-r3sentry: security update to 26.11.0-r1sentry-fips: security update to 26.11.0-r2multiple superset-6.1 packages: security update to 6.1.0-r29",
+      "severity": "Low",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/401454",
+      "cves": [
+        "CVE-2026-144404"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: datahub-ingestion: security update to 1.9.1-r2holmesgpt: security update to 0.49.0-r1keep-api-fips: security update to 0.55.0-r3multiple kserve-lgbserver packages: security update to 0.21.0-r7kserve-storage-controller: security update to 0.21.0-r18multiple nemo-rl-cuda-13.0 packages: security update to 0.7.0-r27nemo-skills: security update to 0.7.0_git20260911-r22multiple open-webui packages: security update to 0.13.5-r1openstack-rally-2025.2: security update to 4.1.0-r12openstack-rally-2026.1: security update to 4.1.0-r11openstack-rally-2026.2: security update to 4.1.0-r2openstack-rally-openstack: security update to 4.1.0-r1presidio-analyzer: security update to 2.2.366-r2py3.11-pytorch-cuda-12.6: security update to 2.15.0-r1py3.11-ray: security update to 2.60.1-r2py3.12-airflow-3: security update to 3.4.0-r7request-1276: security update to 0.31.1-r3sentry: security update to 26.11.0-r1sentry-fips: security update to 26.11.0-r2multiple superset-6.1 packages: security update to 6.1.0-r29",
+      "severity": "Low",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/401454",
+      "cves": [
+        "CVE-2026-144404"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: datahub-ingestion: security update to 1.9.1-r2holmesgpt: security update to 0.49.0-r1keep-api-fips: security update to 0.55.0-r3multiple kserve-lgbserver packages: security update to 0.21.0-r7kserve-storage-controller: security update to 0.21.0-r18multiple nemo-rl-cuda-13.0 packages: security update to 0.7.0-r27nemo-skills: security update to 0.7.0_git20260911-r22multiple open-webui packages: security update to 0.13.5-r1openstack-rally-2025.2: security update to 4.1.0-r12openstack-rally-2026.1: security update to 4.1.0-r11openstack-rally-2026.2: security update to 4.1.0-r2openstack-rally-openstack: security update to 4.1.0-r1presidio-analyzer: security update to 2.2.366-r2py3.11-pytorch-cuda-12.6: security update to 2.15.0-r1py3.11-ray: security update to 2.60.1-r2py3.12-airflow-3: security update to 3.4.0-r7request-1276: security update to 0.31.1-r3sentry: security update to 26.11.0-r1sentry-fips: security update to 26.11.0-r2multiple superset-6.1 packages: security update to 6.1.0-r29",
+      "severity": "Low",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/401453",
+      "cves": [
+        "CVE-2026-144385"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: datahub-ingestion: security update to 1.9.1-r2holmesgpt: security update to 0.49.0-r1keep-api-fips: security update to 0.55.0-r3multiple kserve-lgbserver packages: security update to 0.21.0-r7kserve-storage-controller: security update to 0.21.0-r18multiple nemo-rl-cuda-13.0 packages: security update to 0.7.0-r27nemo-skills: security update to 0.7.0_git20260911-r22multiple open-webui packages: security update to 0.13.5-r1openstack-rally-2025.2: security update to 4.1.0-r12openstack-rally-2026.1: security update to 4.1.0-r11openstack-rally-2026.2: security update to 4.1.0-r2openstack-rally-openstack: security update to 4.1.0-r1presidio-analyzer: security update to 2.2.366-r2py3.11-pytorch-cuda-12.6: security update to 2.15.0-r1py3.11-ray: security update to 2.60.1-r2py3.12-airflow-3: security update to 3.4.0-r7request-1276: security update to 0.31.1-r3sentry: security update to 26.11.0-r1sentry-fips: security update to 26.11.0-r2multiple superset-6.1 packages: security update to 6.1.0-r29",
+      "severity": "Low",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/401453",
+      "cves": [
+        "CVE-2026-144385"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: datahub-ingestion: security update to 1.9.1-r2holmesgpt: security update to 0.49.0-r1keep-api-fips: security update to 0.55.0-r3multiple kserve-lgbserver packages: security update to 0.21.0-r7kserve-storage-controller: security update to 0.21.0-r18multiple nemo-rl-cuda-13.0 packages: security update to 0.7.0-r27nemo-skills: security update to 0.7.0_git20260911-r22multiple open-webui packages: security update to 0.13.5-r1openstack-rally-2025.2: security update to 4.1.0-r12openstack-rally-2026.1: security update to 4.1.0-r11openstack-rally-2026.2: security update to 4.1.0-r2openstack-rally-openstack: security update to 4.1.0-r1presidio-analyzer: security update to 2.2.366-r2py3.11-pytorch-cuda-12.6: security update to 2.15.0-r1py3.11-ray: security update to 2.60.1-r2py3.12-airflow-3: security update to 3.4.0-r7request-1276: security update to 0.31.1-r3sentry: security update to 26.11.0-r1sentry-fips: security update to 26.11.0-r2multiple superset-6.1 packages: security update to 6.1.0-r29",
+      "severity": "Low",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/401452",
+      "cves": [
+        "CVE-2026-144394"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: datahub-ingestion: security update to 1.9.1-r2holmesgpt: security update to 0.49.0-r1keep-api-fips: security update to 0.55.0-r3multiple kserve-lgbserver packages: security update to 0.21.0-r7kserve-storage-controller: security update to 0.21.0-r18multiple nemo-rl-cuda-13.0 packages: security update to 0.7.0-r27nemo-skills: security update to 0.7.0_git20260911-r22multiple open-webui packages: security update to 0.13.5-r1openstack-rally-2025.2: security update to 4.1.0-r12openstack-rally-2026.1: security update to 4.1.0-r11openstack-rally-2026.2: security update to 4.1.0-r2openstack-rally-openstack: security update to 4.1.0-r1presidio-analyzer: security update to 2.2.366-r2py3.11-pytorch-cuda-12.6: security update to 2.15.0-r1py3.11-ray: security update to 2.60.1-r2py3.12-airflow-3: security update to 3.4.0-r7request-1276: security update to 0.31.1-r3sentry: security update to 26.11.0-r1sentry-fips: security update to 26.11.0-r2multiple superset-6.1 packages: security update to 6.1.0-r29",
+      "severity": "Low",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/401452",
+      "cves": [
+        "CVE-2026-144394"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: linuxserver-heimdal: security update to 2.8.5-r0",
+      "severity": "Medium",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/401451",
+      "cves": [
+        "CVE-2026-142643"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: linuxserver-heimdal: security update to 2.8.5-r0",
+      "severity": "Medium",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/401451",
+      "cves": [
+        "CVE-2026-142643"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: linuxserver-heimdal: security update to 2.8.5-r0",
+      "severity": "Medium",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/401450",
+      "cves": [
+        "CVE-2026-142642"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: linuxserver-heimdal: security update to 2.8.5-r0",
+      "severity": "Medium",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/401450",
+      "cves": [
+        "CVE-2026-142642"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: linuxserver-heimdal: security update to 2.8.5-r0",
+      "severity": "Low",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/401449",
+      "cves": [
+        "CVE-2026-142626"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: linuxserver-heimdal: security update to 2.8.5-r0",
+      "severity": "Low",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/401449",
+      "cves": [
+        "CVE-2026-142626"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: linuxserver-heimdal: security update to 2.8.5-r0",
+      "severity": "Medium",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/401448",
+      "cves": [
+        "CVE-2026-142635"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: linuxserver-heimdal: security update to 2.8.5-r0",
+      "severity": "Medium",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/401448",
+      "cves": [
+        "CVE-2026-142635"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: linuxserver-heimdal: security update to 2.8.5-r0",
+      "severity": "Medium",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/401447",
+      "cves": [
+        "CVE-2026-142634"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: linuxserver-heimdal: security update to 2.8.5-r0",
+      "severity": "Medium",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/401447",
+      "cves": [
+        "CVE-2026-142634"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: datahub-ingestion: security update to 1.9.1-r2holmesgpt: security update to 0.49.0-r1keep-api-fips: security update to 0.55.0-r3multiple kserve-lgbserver packages: security update to 0.21.0-r7kserve-storage-controller: security update to 0.21.0-r18multiple nemo-rl-cuda-13.0 packages: security update to 0.7.0-r27nemo-skills: security update to 0.7.0_git20260911-r22multiple open-webui packages: security update to 0.13.5-r1openstack-rally-2025.2: security update to 4.1.0-r12openstack-rally-2026.1: security update to 4.1.0-r11openstack-rally-2026.2: security update to 4.1.0-r2openstack-rally-openstack: security update to 4.1.0-r1presidio-analyzer: security update to 2.2.366-r2py3.11-pytorch-cuda-12.6: security update to 2.15.0-r1py3.11-ray: security update to 2.60.1-r2py3.12-airflow-3: security update to 3.4.0-r7request-1276: security update to 0.31.1-r3sentry: security update to 26.11.0-r1sentry-fips: security update to 26.11.0-r2multiple superset-6.1 packages: security update to 6.1.0-r29",
+      "severity": "Low",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/401446",
+      "cves": [
+        "CVE-2026-144336"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: datahub-ingestion: security update to 1.9.1-r2holmesgpt: security update to 0.49.0-r1keep-api-fips: security update to 0.55.0-r3multiple kserve-lgbserver packages: security update to 0.21.0-r7kserve-storage-controller: security update to 0.21.0-r18multiple nemo-rl-cuda-13.0 packages: security update to 0.7.0-r27nemo-skills: security update to 0.7.0_git20260911-r22multiple open-webui packages: security update to 0.13.5-r1openstack-rally-2025.2: security update to 4.1.0-r12openstack-rally-2026.1: security update to 4.1.0-r11openstack-rally-2026.2: security update to 4.1.0-r2openstack-rally-openstack: security update to 4.1.0-r1presidio-analyzer: security update to 2.2.366-r2py3.11-pytorch-cuda-12.6: security update to 2.15.0-r1py3.11-ray: security update to 2.60.1-r2py3.12-airflow-3: security update to 3.4.0-r7request-1276: security update to 0.31.1-r3sentry: security update to 26.11.0-r1sentry-fips: security update to 26.11.0-r2multiple superset-6.1 packages: security update to 6.1.0-r29",
+      "severity": "Low",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/401446",
+      "cves": [
+        "CVE-2026-144336"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: datahub-ingestion: security update to 1.9.1-r2holmesgpt: security update to 0.49.0-r1keep-api-fips: security update to 0.55.0-r3multiple kserve-lgbserver packages: security update to 0.21.0-r7kserve-storage-controller: security update to 0.21.0-r18multiple nemo-rl-cuda-13.0 packages: security update to 0.7.0-r27nemo-skills: security update to 0.7.0_git20260911-r22multiple open-webui packages: security update to 0.13.5-r1openstack-rally-2025.2: security update to 4.1.0-r12openstack-rally-2026.1: security update to 4.1.0-r11openstack-rally-2026.2: security update to 4.1.0-r2openstack-rally-openstack: security update to 4.1.0-r1presidio-analyzer: security update to 2.2.366-r2py3.11-pytorch-cuda-12.6: security update to 2.15.0-r1py3.11-ray: security update to 2.60.1-r2py3.12-airflow-3: security update to 3.4.0-r7request-1276: security update to 0.31.1-r3sentry: security update to 26.11.0-r1sentry-fips: security update to 26.11.0-r2multiple superset-6.1 packages: security update to 6.1.0-r29",
+      "severity": "Low",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/401445",
+      "cves": [
+        "CVE-2026-144383"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: datahub-ingestion: security update to 1.9.1-r2holmesgpt: security update to 0.49.0-r1keep-api-fips: security update to 0.55.0-r3multiple kserve-lgbserver packages: security update to 0.21.0-r7kserve-storage-controller: security update to 0.21.0-r18multiple nemo-rl-cuda-13.0 packages: security update to 0.7.0-r27nemo-skills: security update to 0.7.0_git20260911-r22multiple open-webui packages: security update to 0.13.5-r1openstack-rally-2025.2: security update to 4.1.0-r12openstack-rally-2026.1: security update to 4.1.0-r11openstack-rally-2026.2: security update to 4.1.0-r2openstack-rally-openstack: security update to 4.1.0-r1presidio-analyzer: security update to 2.2.366-r2py3.11-pytorch-cuda-12.6: security update to 2.15.0-r1py3.11-ray: security update to 2.60.1-r2py3.12-airflow-3: security update to 3.4.0-r7request-1276: security update to 0.31.1-r3sentry: security update to 26.11.0-r1sentry-fips: security update to 26.11.0-r2multiple superset-6.1 packages: security update to 6.1.0-r29",
+      "severity": "Low",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/401445",
+      "cves": [
+        "CVE-2026-144383"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: datahub-ingestion: security update to 1.9.1-r2holmesgpt: security update to 0.49.0-r1keep-api-fips: security update to 0.55.0-r3multiple kserve-lgbserver packages: security update to 0.21.0-r7kserve-storage-controller: security update to 0.21.0-r18multiple nemo-rl-cuda-13.0 packages: security update to 0.7.0-r27nemo-skills: security update to 0.7.0_git20260911-r22multiple open-webui packages: security update to 0.13.5-r1openstack-rally-2025.2: security update to 4.1.0-r12openstack-rally-2026.1: security update to 4.1.0-r11openstack-rally-2026.2: security update to 4.1.0-r2openstack-rally-openstack: security update to 4.1.0-r1presidio-analyzer: security update to 2.2.366-r2py3.11-pytorch-cuda-12.6: security update to 2.15.0-r1py3.11-ray: security update to 2.60.1-r2py3.12-airflow-3: security update to 3.4.0-r7request-1276: security update to 0.31.1-r3sentry: security update to 26.11.0-r1sentry-fips: security update to 26.11.0-r2multiple superset-6.1 packages: security update to 6.1.0-r29",
+      "severity": "Medium",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/401444",
+      "cves": [
+        "CVE-2026-144349"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: datahub-ingestion: security update to 1.9.1-r2holmesgpt: security update to 0.49.0-r1keep-api-fips: security update to 0.55.0-r3multiple kserve-lgbserver packages: security update to 0.21.0-r7kserve-storage-controller: security update to 0.21.0-r18multiple nemo-rl-cuda-13.0 packages: security update to 0.7.0-r27nemo-skills: security update to 0.7.0_git20260911-r22multiple open-webui packages: security update to 0.13.5-r1openstack-rally-2025.2: security update to 4.1.0-r12openstack-rally-2026.1: security update to 4.1.0-r11openstack-rally-2026.2: security update to 4.1.0-r2openstack-rally-openstack: security update to 4.1.0-r1presidio-analyzer: security update to 2.2.366-r2py3.11-pytorch-cuda-12.6: security update to 2.15.0-r1py3.11-ray: security update to 2.60.1-r2py3.12-airflow-3: security update to 3.4.0-r7request-1276: security update to 0.31.1-r3sentry: security update to 26.11.0-r1sentry-fips: security update to 26.11.0-r2multiple superset-6.1 packages: security update to 6.1.0-r29",
+      "severity": "Medium",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/401444",
+      "cves": [
+        "CVE-2026-144349"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: datahub-ingestion: security update to 1.9.1-r2holmesgpt: security update to 0.49.0-r1keep-api-fips: security update to 0.55.0-r3multiple kserve-lgbserver packages: security update to 0.21.0-r7kserve-storage-controller: security update to 0.21.0-r18multiple nemo-rl-cuda-13.0 packages: security update to 0.7.0-r27nemo-skills: security update to 0.7.0_git20260911-r22multiple open-webui packages: security update to 0.13.5-r1openstack-rally-2025.2: security update to 4.1.0-r12openstack-rally-2026.1: security update to 4.1.0-r11openstack-rally-2026.2: security update to 4.1.0-r2openstack-rally-openstack: security update to 4.1.0-r1presidio-analyzer: security update to 2.2.366-r2py3.11-pytorch-cuda-12.6: security update to 2.15.0-r1py3.11-ray: security update to 2.60.1-r2py3.12-airflow-3: security update to 3.4.0-r7request-1276: security update to 0.31.1-r3sentry: security update to 26.11.0-r1sentry-fips: security update to 26.11.0-r2multiple superset-6.1 packages: security update to 6.1.0-r29",
+      "severity": "Low",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/401443",
+      "cves": [
+        "CVE-2026-144391"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: datahub-ingestion: security update to 1.9.1-r2holmesgpt: security update to 0.49.0-r1keep-api-fips: security update to 0.55.0-r3multiple kserve-lgbserver packages: security update to 0.21.0-r7kserve-storage-controller: security update to 0.21.0-r18multiple nemo-rl-cuda-13.0 packages: security update to 0.7.0-r27nemo-skills: security update to 0.7.0_git20260911-r22multiple open-webui packages: security update to 0.13.5-r1openstack-rally-2025.2: security update to 4.1.0-r12openstack-rally-2026.1: security update to 4.1.0-r11openstack-rally-2026.2: security update to 4.1.0-r2openstack-rally-openstack: security update to 4.1.0-r1presidio-analyzer: security update to 2.2.366-r2py3.11-pytorch-cuda-12.6: security update to 2.15.0-r1py3.11-ray: security update to 2.60.1-r2py3.12-airflow-3: security update to 3.4.0-r7request-1276: security update to 0.31.1-r3sentry: security update to 26.11.0-r1sentry-fips: security update to 26.11.0-r2multiple superset-6.1 packages: security update to 6.1.0-r29",
+      "severity": "Low",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/401443",
+      "cves": [
+        "CVE-2026-144391"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: datahub-ingestion: security update to 1.9.1-r2holmesgpt: security update to 0.49.0-r1keep-api-fips: security update to 0.55.0-r3multiple kserve-lgbserver packages: security update to 0.21.0-r7kserve-storage-controller: security update to 0.21.0-r18multiple nemo-rl-cuda-13.0 packages: security update to 0.7.0-r27nemo-skills: security update to 0.7.0_git20260911-r22multiple open-webui packages: security update to 0.13.5-r1openstack-rally-2025.2: security update to 4.1.0-r12openstack-rally-2026.1: security update to 4.1.0-r11openstack-rally-2026.2: security update to 4.1.0-r2openstack-rally-openstack: security update to 4.1.0-r1presidio-analyzer: security update to 2.2.366-r2py3.11-pytorch-cuda-12.6: security update to 2.15.0-r1py3.11-ray: security update to 2.60.1-r2py3.12-airflow-3: security update to 3.4.0-r7request-1276: security update to 0.31.1-r3sentry: security update to 26.11.0-r1sentry-fips: security update to 26.11.0-r2multiple superset-6.1 packages: security update to 6.1.0-r29",
+      "severity": "Low",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/401442",
+      "cves": [
+        "CVE-2026-144392"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: datahub-ingestion: security update to 1.9.1-r2holmesgpt: security update to 0.49.0-r1keep-api-fips: security update to 0.55.0-r3multiple kserve-lgbserver packages: security update to 0.21.0-r7kserve-storage-controller: security update to 0.21.0-r18multiple nemo-rl-cuda-13.0 packages: security update to 0.7.0-r27nemo-skills: security update to 0.7.0_git20260911-r22multiple open-webui packages: security update to 0.13.5-r1openstack-rally-2025.2: security update to 4.1.0-r12openstack-rally-2026.1: security update to 4.1.0-r11openstack-rally-2026.2: security update to 4.1.0-r2openstack-rally-openstack: security update to 4.1.0-r1presidio-analyzer: security update to 2.2.366-r2py3.11-pytorch-cuda-12.6: security update to 2.15.0-r1py3.11-ray: security update to 2.60.1-r2py3.12-airflow-3: security update to 3.4.0-r7request-1276: security update to 0.31.1-r3sentry: security update to 26.11.0-r1sentry-fips: security update to 26.11.0-r2multiple superset-6.1 packages: security update to 6.1.0-r29",
+      "severity": "Low",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/401442",
+      "cves": [
+        "CVE-2026-144392"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: datahub-ingestion: security update to 1.9.1-r2holmesgpt: security update to 0.49.0-r1keep-api-fips: security update to 0.55.0-r3multiple kserve-lgbserver packages: security update to 0.21.0-r7kserve-storage-controller: security update to 0.21.0-r18multiple nemo-rl-cuda-13.0 packages: security update to 0.7.0-r27nemo-skills: security update to 0.7.0_git20260911-r22multiple open-webui packages: security update to 0.13.5-r1openstack-rally-2025.2: security update to 4.1.0-r12openstack-rally-2026.1: security update to 4.1.0-r11openstack-rally-2026.2: security update to 4.1.0-r2openstack-rally-openstack: security update to 4.1.0-r1presidio-analyzer: security update to 2.2.366-r2py3.11-pytorch-cuda-12.6: security update to 2.15.0-r1py3.11-ray: security update to 2.60.1-r2py3.12-airflow-3: security update to 3.4.0-r7request-1276: security update to 0.31.1-r3sentry: security update to 26.11.0-r1sentry-fips: security update to 26.11.0-r2multiple superset-6.1 packages: security update to 6.1.0-r29",
+      "severity": "Low",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/401441",
+      "cves": [
+        "CVE-2026-144388"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: datahub-ingestion: security update to 1.9.1-r2holmesgpt: security update to 0.49.0-r1keep-api-fips: security update to 0.55.0-r3multiple kserve-lgbserver packages: security update to 0.21.0-r7kserve-storage-controller: security update to 0.21.0-r18multiple nemo-rl-cuda-13.0 packages: security update to 0.7.0-r27nemo-skills: security update to 0.7.0_git20260911-r22multiple open-webui packages: security update to 0.13.5-r1openstack-rally-2025.2: security update to 4.1.0-r12openstack-rally-2026.1: security update to 4.1.0-r11openstack-rally-2026.2: security update to 4.1.0-r2openstack-rally-openstack: security update to 4.1.0-r1presidio-analyzer: security update to 2.2.366-r2py3.11-pytorch-cuda-12.6: security update to 2.15.0-r1py3.11-ray: security update to 2.60.1-r2py3.12-airflow-3: security update to 3.4.0-r7request-1276: security update to 0.31.1-r3sentry: security update to 26.11.0-r1sentry-fips: security update to 26.11.0-r2multiple superset-6.1 packages: security update to 6.1.0-r29",
+      "severity": "Low",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/401441",
+      "cves": [
+        "CVE-2026-144388"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: datahub-ingestion: security update to 1.9.1-r2holmesgpt: security update to 0.49.0-r1keep-api-fips: security update to 0.55.0-r3multiple kserve-lgbserver packages: security update to 0.21.0-r7kserve-storage-controller: security update to 0.21.0-r18multiple nemo-rl-cuda-13.0 packages: security update to 0.7.0-r27nemo-skills: security update to 0.7.0_git20260911-r22multiple open-webui packages: security update to 0.13.5-r1openstack-rally-2025.2: security update to 4.1.0-r12openstack-rally-2026.1: security update to 4.1.0-r11openstack-rally-2026.2: security update to 4.1.0-r2openstack-rally-openstack: security update to 4.1.0-r1presidio-analyzer: security update to 2.2.366-r2py3.11-pytorch-cuda-12.6: security update to 2.15.0-r1py3.11-ray: security update to 2.60.1-r2py3.12-airflow-3: security update to 3.4.0-r7request-1276: security update to 0.31.1-r3sentry: security update to 26.11.0-r1sentry-fips: security update to 26.11.0-r2multiple superset-6.1 packages: security update to 6.1.0-r29",
+      "severity": "Low",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/401440",
+      "cves": [
+        "CVE-2026-144384"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: datahub-ingestion: security update to 1.9.1-r2holmesgpt: security update to 0.49.0-r1keep-api-fips: security update to 0.55.0-r3multiple kserve-lgbserver packages: security update to 0.21.0-r7kserve-storage-controller: security update to 0.21.0-r18multiple nemo-rl-cuda-13.0 packages: security update to 0.7.0-r27nemo-skills: security update to 0.7.0_git20260911-r22multiple open-webui packages: security update to 0.13.5-r1openstack-rally-2025.2: security update to 4.1.0-r12openstack-rally-2026.1: security update to 4.1.0-r11openstack-rally-2026.2: security update to 4.1.0-r2openstack-rally-openstack: security update to 4.1.0-r1presidio-analyzer: security update to 2.2.366-r2py3.11-pytorch-cuda-12.6: security update to 2.15.0-r1py3.11-ray: security update to 2.60.1-r2py3.12-airflow-3: security update to 3.4.0-r7request-1276: security update to 0.31.1-r3sentry: security update to 26.11.0-r1sentry-fips: security update to 26.11.0-r2multiple superset-6.1 packages: security update to 6.1.0-r29",
+      "severity": "Low",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/401440",
+      "cves": [
+        "CVE-2026-144384"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: pact-standalone: security update to 2.6.4-r2",
+      "severity": "High",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/401439",
+      "cves": [
+        "CVE-2026-142592"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: pact-standalone: security update to 2.6.4-r2",
+      "severity": "High",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/401439",
+      "cves": [
+        "CVE-2026-142592"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: multiple eco-python-openssl-4 packages: security update to 4.1.1-r0",
+      "severity": "High",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/401438",
+      "cves": [
+        "CVE-2026-123780"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: multiple eco-python-openssl-4 packages: security update to 4.1.1-r0",
+      "severity": "High",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/401438",
+      "cves": [
+        "CVE-2026-123780"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: datahub-ingestion: security update to 1.9.1-r2holmesgpt: security update to 0.49.0-r1keep-api-fips: security update to 0.55.0-r3multiple kserve-lgbserver packages: security update to 0.21.0-r7kserve-storage-controller: security update to 0.21.0-r18multiple nemo-rl-cuda-13.0 packages: security update to 0.7.0-r27nemo-skills: security update to 0.7.0_git20260911-r22multiple open-webui packages: security update to 0.13.5-r1openstack-rally-2025.2: security update to 4.1.0-r12openstack-rally-2026.1: security update to 4.1.0-r11openstack-rally-2026.2: security update to 4.1.0-r2openstack-rally-openstack: security update to 4.1.0-r1presidio-analyzer: security update to 2.2.366-r2py3.11-pytorch-cuda-12.6: security update to 2.15.0-r1py3.11-ray: security update to 2.60.1-r2py3.12-airflow-3: security update to 3.4.0-r7request-1276: security update to 0.31.1-r3sentry: security update to 26.11.0-r1sentry-fips: security update to 26.11.0-r2multiple superset-6.1 packages: security update to 6.1.0-r29",
+      "severity": "Low",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/401437",
+      "cves": [
+        "CVE-2026-144333"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: datahub-ingestion: security update to 1.9.1-r2holmesgpt: security update to 0.49.0-r1keep-api-fips: security update to 0.55.0-r3multiple kserve-lgbserver packages: security update to 0.21.0-r7kserve-storage-controller: security update to 0.21.0-r18multiple nemo-rl-cuda-13.0 packages: security update to 0.7.0-r27nemo-skills: security update to 0.7.0_git20260911-r22multiple open-webui packages: security update to 0.13.5-r1openstack-rally-2025.2: security update to 4.1.0-r12openstack-rally-2026.1: security update to 4.1.0-r11openstack-rally-2026.2: security update to 4.1.0-r2openstack-rally-openstack: security update to 4.1.0-r1presidio-analyzer: security update to 2.2.366-r2py3.11-pytorch-cuda-12.6: security update to 2.15.0-r1py3.11-ray: security update to 2.60.1-r2py3.12-airflow-3: security update to 3.4.0-r7request-1276: security update to 0.31.1-r3sentry: security update to 26.11.0-r1sentry-fips: security update to 26.11.0-r2multiple superset-6.1 packages: security update to 6.1.0-r29",
+      "severity": "Low",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/401437",
+      "cves": [
+        "CVE-2026-144333"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: tileserver-gl-fips: security update to 5.7.0-r7",
+      "severity": "High",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/401436",
+      "cves": [
+        "CVE-2026-140229"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: tileserver-gl-fips: security update to 5.7.0-r7",
+      "severity": "High",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/401436",
+      "cves": [
+        "CVE-2026-140229"
       ]
     }
   ]
