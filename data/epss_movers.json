@@ -1,71 +1,29 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-10",
   "source": "FIRST EPSS",
-  "current_date": "2026-12-08",
-  "previous_date": "2026-12-01",
+  "current_date": "2026-12-09",
+  "previous_date": "2026-12-03",
   "risers": [
     {
-      "id": "CVE-2026-61500",
-      "now": 0.5532,
-      "prev": 0.05981,
-      "delta": 0.49339,
-      "name": "Rejetto HFS < 3.2.1 Session Forgery via Predictable Signing Key"
-    },
-    {
       "id": "CVE-2026-136716",
-      "now": 0.54725,
+      "now": 0.55343,
       "prev": 0.05559,
-      "delta": 0.49166,
+      "delta": 0.49784,
       "name": "Drupal core - Highly critical - Access bypass - SA-CORE-2026-019"
     },
     {
-      "id": "CVE-2026-119977",
-      "now": 0.57072,
-      "prev": 0.08054,
-      "delta": 0.49018,
-      "name": "WordPress Core 4.7.0 - 7.1.3 - Unauthenticated Upgrade-Window Staged-Installer Remote Code"
+      "id": "CVE-2026-125812",
+      "now": 0.50443,
+      "prev": 0.07323,
+      "delta": 0.4312,
+      "name": "WordPress WP Rocket plugin < 3.24.2 - Remote Code Execution (RCE) vulnerability"
     },
     {
-      "id": "CVE-2025-48927",
-      "now": 0.53363,
-      "prev": 0.12152,
-      "delta": 0.41211,
-      "name": "TeleMessage service"
-    },
-    {
-      "id": "CVE-2026-19490",
-      "now": 0.74238,
-      "prev": 0.33262,
-      "delta": 0.40976,
-      "name": "NetScaler ADC and NetScaler Gateway Security Bulletin for CVE-2026-19490"
-    },
-    {
-      "id": "CVE-2025-25181",
-      "now": 0.93667,
-      "prev": 0.54836,
-      "delta": 0.38831,
-      "name": "Advantive VeraCore"
-    },
-    {
-      "id": "CVE-2018-5430",
-      "now": 0.86502,
-      "prev": 0.48054,
-      "delta": 0.38448,
-      "name": "TIBCO JasperReports Server Information Disclosure Vulnerability"
-    },
-    {
-      "id": "CVE-2026-55255",
-      "now": 0.69162,
-      "prev": 0.3119,
-      "delta": 0.37972,
-      "name": "Langflow: IDOR Vulnerability in `/api/v1/responses` Endpoint Allows Authenticated Attacker"
-    },
-    {
-      "id": "CVE-2022-43548",
-      "now": 0.44822,
-      "prev": 0.14908,
-      "delta": 0.29914,
-      "name": "NodeJS Node"
+      "id": "CVE-2026-80325",
+      "now": 0.32436,
+      "prev": 0.00697,
+      "delta": 0.31739,
+      "name": "Incorrect Permission Assignment for Policy Objects"
     },
     {
       "id": "CVE-2024-39205",
@@ -75,18 +33,11 @@
       "name": "An issue in pyload-ng v0.5.0b3.dev85 running under python3.11 or below allows attackers to execute arbitrary c"
     },
     {
-      "id": "CVE-2018-14667",
-      "now": 0.9347,
-      "prev": 0.708,
-      "delta": 0.2267,
-      "name": "[UNKNOWN] RichFaces"
-    },
-    {
-      "id": "CVE-2026-76504",
-      "now": 0.63987,
-      "prev": 0.44067,
-      "delta": 0.1992,
-      "name": "Cisco Catalyst SD-WAN Manager System Account Authorization Bypass Vulnerability"
+      "id": "CVE-2022-31061",
+      "now": 0.75235,
+      "prev": 0.51403,
+      "delta": 0.23832,
+      "name": "SQL injection on login page in GLPI"
     },
     {
       "id": "CVE-2023-35042",
@@ -96,20 +47,6 @@
       "name": "GeoServer 2, in some configurations, allows remote attackers to execute arbitrary code via java.lang.Runtime.g"
     },
     {
-      "id": "CVE-2026-34909",
-      "now": 0.88319,
-      "prev": 0.69235,
-      "delta": 0.19084,
-      "name": "Ubiquiti Inc UniFi OS Server"
-    },
-    {
-      "id": "CVE-2026-120705",
-      "now": 0.40193,
-      "prev": 0.2124,
-      "delta": 0.18953,
-      "name": "GeoServer: Unauthenticated WFS GetFeatureById XML injection"
-    },
-    {
       "id": "CVE-2025-52876",
       "now": 0.57972,
       "prev": 0.39922,
@@ -117,18 +54,11 @@
       "name": "JetBrains TeamCity"
     },
     {
-      "id": "CVE-2008-5499",
-      "now": 0.96935,
-      "prev": 0.79426,
-      "delta": 0.17509,
-      "name": "Unspecified vulnerability in Adobe Flash Player for Linux 10.0.12.36, and 9.0.151.0 and earlier, allows remote"
-    },
-    {
-      "id": "CVE-2026-33309",
-      "now": 0.314,
-      "prev": 0.13939,
-      "delta": 0.17461,
-      "name": "Langflow has an Arbitrary File Write (RCE) via v2 API"
+      "id": "CVE-2026-120705",
+      "now": 0.40193,
+      "prev": 0.22743,
+      "delta": 0.1745,
+      "name": "GeoServer: Unauthenticated WFS GetFeatureById XML injection"
     },
     {
       "id": "CVE-2026-72529",
@@ -159,39 +89,11 @@
       "name": "The get_server_hello function in the SSLv2 client code in OpenSSL 0.9.7 before 0.9.7l, 0.9.8 before 0.9.8d, an"
     },
     {
-      "id": "CVE-2026-125812",
-      "now": 0.21548,
-      "prev": 0.07323,
-      "delta": 0.14225,
-      "name": "WordPress WP Rocket plugin < 3.24.2 - Remote Code Execution (RCE) vulnerability"
-    },
-    {
-      "id": "CVE-2024-53677",
-      "now": 0.8457,
-      "prev": 0.70387,
-      "delta": 0.14183,
-      "name": "Apache Struts: Mixing setters for uploaded files and normal fields can allow bypass file u"
-    },
-    {
-      "id": "CVE-2026-59822",
-      "now": 0.13541,
-      "prev": 0.0109,
-      "delta": 0.12451,
-      "name": "LiteLLM: MCP Authentication Bypass via OAuth2 Passthrough Fallback"
-    },
-    {
       "id": "CVE-2024-2123",
       "now": 0.39097,
       "prev": 0.26666,
       "delta": 0.12431,
       "name": "Ultimate Member <= 2.8.3 - Unauthenticated Stored Cross-Site Scripting"
-    },
-    {
-      "id": "CVE-2022-24834",
-      "now": 0.52468,
-      "prev": 0.41409,
-      "delta": 0.11059,
-      "name": "Heap overflow issue with the Lua cjson library used by Redis"
     },
     {
       "id": "CVE-2006-3738",
@@ -201,76 +103,132 @@
       "name": "Buffer overflow in the SSL_get_shared_ciphers function in OpenSSL 0.9.7 before 0.9.7l, 0.9.8 before 0.9.8d, an"
     },
     {
-      "id": "CVE-2024-42327",
-      "now": 0.87413,
-      "prev": 0.76628,
-      "delta": 0.10785,
-      "name": "SQL injection in user.get API"
-    },
-    {
       "id": "CVE-2025-50538",
       "now": 0.26314,
       "prev": 0.16055,
       "delta": 0.10259,
       "name": "FlowiseAI Flowise"
+    },
+    {
+      "id": "CVE-2026-3854",
+      "now": 0.51563,
+      "prev": 0.41936,
+      "delta": 0.09627,
+      "name": "Remote code execution via git push option injection in GitHub Enterprise Server"
+    },
+    {
+      "id": "CVE-2026-106023",
+      "now": 0.16526,
+      "prev": 0.07026,
+      "delta": 0.095,
+      "name": "Apache HTTP Server: mod_md NULL pointer dereference leads to child process crash"
+    },
+    {
+      "id": "CVE-2021-43798",
+      "now": 0.9723,
+      "prev": 0.88541,
+      "delta": 0.08689,
+      "name": "Grafana path traversal"
+    },
+    {
+      "id": "CVE-2017-7529",
+      "now": 0.70778,
+      "prev": 0.62597,
+      "delta": 0.08181,
+      "name": "nginx nginx"
+    },
+    {
+      "id": "CVE-2021-41081",
+      "now": 0.722,
+      "prev": 0.64066,
+      "delta": 0.08134,
+      "name": "Zoho ManageEngine Network Configuration Manager before \ufeff\ufeff125465 is vulnerable to SQL Injection in a configurat"
+    },
+    {
+      "id": "CVE-2023-43654",
+      "now": 0.49713,
+      "prev": 0.42495,
+      "delta": 0.07218,
+      "name": "TorchServe Server-Side Request Forgery"
+    },
+    {
+      "id": "CVE-2026-94127",
+      "now": 0.34676,
+      "prev": 0.28048,
+      "delta": 0.06628,
+      "name": "BIG-IP APM OAuth vulnerability"
+    },
+    {
+      "id": "CVE-2018-5743",
+      "now": 0.13008,
+      "prev": 0.06433,
+      "delta": 0.06575,
+      "name": "Limiting simultaneous TCP clients was ineffective"
+    },
+    {
+      "id": "CVE-2021-3064",
+      "now": 0.26623,
+      "prev": 0.20111,
+      "delta": 0.06512,
+      "name": "PAN-OS: Memory Corruption Vulnerability in GlobalProtect Portal and Gateway Interfaces"
+    },
+    {
+      "id": "CVE-2007-0167",
+      "now": 0.1701,
+      "prev": 0.10545,
+      "delta": 0.06465,
+      "name": "Multiple PHP file inclusion vulnerabilities in WGS-PPC (aka PPC Search Engine), as distributed with other alia"
+    },
+    {
+      "id": "CVE-2026-78006",
+      "now": 0.08884,
+      "prev": 0.02773,
+      "delta": 0.06111,
+      "name": "The Events Calendar <= 6.17.4 - Unauthenticated PHP Object Injection to Remote Code Execut"
+    },
+    {
+      "id": "CVE-2002-0207",
+      "now": 0.13079,
+      "prev": 0.07016,
+      "delta": 0.06063,
+      "name": "Buffer overflow in Real Networks RealPlayer 8.0 and earlier allows remote attackers to execute arbitrary code "
+    },
+    {
+      "id": "CVE-2019-6467",
+      "now": 0.11287,
+      "prev": 0.05564,
+      "delta": 0.05723,
+      "name": "An error in the nxdomain redirect feature can cause BIND to exit with an INSIST assertion "
+    },
+    {
+      "id": "CVE-2026-125615",
+      "now": 0.1016,
+      "prev": 0.04509,
+      "delta": 0.05651,
+      "name": "Six Apart Ltd. Movable Type"
+    },
+    {
+      "id": "CVE-2016-9332",
+      "now": 0.13868,
+      "prev": 0.08239,
+      "delta": 0.05629,
+      "name": "Moxa SoftCMS prior to Version 1.6"
     }
   ],
   "newly_high": [
     {
-      "id": "CVE-2026-61500",
-      "now": 0.5532,
-      "prev": 0.05981,
-      "delta": 0.49339,
-      "name": "Rejetto HFS < 3.2.1 Session Forgery via Predictable Signing Key"
-    },
-    {
       "id": "CVE-2026-136716",
-      "now": 0.54725,
+      "now": 0.55343,
       "prev": 0.05559,
-      "delta": 0.49166,
+      "delta": 0.49784,
       "name": "Drupal core - Highly critical - Access bypass - SA-CORE-2026-019"
     },
     {
-      "id": "CVE-2026-119977",
-      "now": 0.57072,
-      "prev": 0.08054,
-      "delta": 0.49018,
-      "name": "WordPress Core 4.7.0 - 7.1.3 - Unauthenticated Upgrade-Window Staged-Installer Remote Code"
-    },
-    {
-      "id": "CVE-2025-48927",
-      "now": 0.53363,
-      "prev": 0.12152,
-      "delta": 0.41211,
-      "name": "TeleMessage service"
-    },
-    {
-      "id": "CVE-2026-19490",
-      "now": 0.74238,
-      "prev": 0.33262,
-      "delta": 0.40976,
-      "name": "NetScaler ADC and NetScaler Gateway Security Bulletin for CVE-2026-19490"
-    },
-    {
-      "id": "CVE-2018-5430",
-      "now": 0.86502,
-      "prev": 0.48054,
-      "delta": 0.38448,
-      "name": "TIBCO JasperReports Server Information Disclosure Vulnerability"
-    },
-    {
-      "id": "CVE-2026-55255",
-      "now": 0.69162,
-      "prev": 0.3119,
-      "delta": 0.37972,
-      "name": "Langflow: IDOR Vulnerability in `/api/v1/responses` Endpoint Allows Authenticated Attacker"
-    },
-    {
-      "id": "CVE-2026-76504",
-      "now": 0.63987,
-      "prev": 0.44067,
-      "delta": 0.1992,
-      "name": "Cisco Catalyst SD-WAN Manager System Account Authorization Bypass Vulnerability"
+      "id": "CVE-2026-125812",
+      "now": 0.50443,
+      "prev": 0.07323,
+      "delta": 0.4312,
+      "name": "WordPress WP Rocket plugin < 3.24.2 - Remote Code Execution (RCE) vulnerability"
     },
     {
       "id": "CVE-2023-35042",
@@ -287,13 +245,6 @@
       "name": "JetBrains TeamCity"
     },
     {
-      "id": "CVE-2022-24834",
-      "now": 0.52468,
-      "prev": 0.41409,
-      "delta": 0.11059,
-      "name": "Heap overflow issue with the Lua cjson library used by Redis"
-    },
-    {
       "id": "CVE-2006-3738",
       "now": 0.60734,
       "prev": 0.49909,
@@ -306,34 +257,6 @@
       "prev": 0.41936,
       "delta": 0.09627,
       "name": "Remote code execution via git push option injection in GitHub Enterprise Server"
-    },
-    {
-      "id": "CVE-2024-28988",
-      "now": 0.50876,
-      "prev": 0.42419,
-      "delta": 0.08457,
-      "name": "SolarWinds Web Help Desk Java Deserialization Remote Code Execution Vulnerability"
-    },
-    {
-      "id": "CVE-2026-129289",
-      "now": 0.51133,
-      "prev": 0.44302,
-      "delta": 0.06831,
-      "name": "PHP-FPM request smuggling through an unread HTTP request body"
-    },
-    {
-      "id": "CVE-2023-6018",
-      "now": 0.50514,
-      "prev": 0.48757,
-      "delta": 0.01757,
-      "name": "MLflow Arbitrary File Write"
-    },
-    {
-      "id": "CVE-2000-1200",
-      "now": 0.50126,
-      "prev": 0.49844,
-      "delta": 0.00282,
-      "name": "Windows NT allows remote attackers to list all users in a domain by obtaining the domain SID with the LsaQuery"
     }
   ]
 }
