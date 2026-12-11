@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "source": "Tenable newest-plugins RSS",
   "source_url": "https://www.tenable.com/plugins",
   "attribution": "Plugin metadata (c) Tenable, Inc. Syndicated from the public RSS feed; see each link for full details.",
@@ -7,602 +7,602 @@
   "items": [
     {
       "id": null,
-      "title": "Google: sys-kernel/cchost-kernel-6_12, sys-kernel/csql-kernel-6_12, sys-kernel/lakitu-kernel-6_12, sys-kernel/lakitu-nc-kernel-6_12: security update to 19506.739.12",
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
       "severity": "Medium",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/402042",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/403546",
       "cves": [
-        "CVE-2026-143195"
+        "CVE-2026-139594"
       ]
     },
     {
       "id": null,
-      "title": "Google: sys-kernel/cchost-kernel-6_12, sys-kernel/csql-kernel-6_12, sys-kernel/lakitu-kernel-6_12, sys-kernel/lakitu-nc-kernel-6_12: security update to 19506.739.12",
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
       "severity": "Medium",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/402042",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/403546",
       "cves": [
-        "CVE-2026-143195"
+        "CVE-2026-139594"
       ]
     },
     {
       "id": null,
-      "title": "Google: app-admin/google-guest-agent: security update to 19216.903.17app-containers/cri-tools: security update to 19216.903.1",
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
       "severity": "Medium",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/402041",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/403545",
       "cves": [
-        "CVE-2026-84303"
+        "CVE-2026-139464"
       ]
     },
     {
       "id": null,
-      "title": "Google: app-admin/google-guest-agent: security update to 19216.903.17app-containers/cri-tools: security update to 19216.903.1",
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
       "severity": "Medium",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/402041",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/403545",
       "cves": [
-        "CVE-2026-84303"
+        "CVE-2026-139464"
       ]
     },
     {
       "id": null,
-      "title": "Google: sys-kernel/cchost-kernel-6_12, sys-kernel/csql-kernel-6_12, sys-kernel/csql-kernel-6_6, sys-kernel/lakitu-kernel-6_12, sys-kernel/lakitu-kernel-6_6, sys-kernel/lakitu-nc-kernel-6_12, sys-kernel/lakitu-nc-kernel-6_6, sys-kernel/lakitu-vgpu-kernel-6_6: security update to 19216.903.17",
-      "severity": "Medium",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/402040",
-      "cves": [
-        "CVE-2026-143106"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Google: sys-kernel/cchost-kernel-6_12, sys-kernel/csql-kernel-6_12, sys-kernel/csql-kernel-6_6, sys-kernel/lakitu-kernel-6_12, sys-kernel/lakitu-kernel-6_6, sys-kernel/lakitu-nc-kernel-6_12, sys-kernel/lakitu-nc-kernel-6_6, sys-kernel/lakitu-vgpu-kernel-6_6: security update to 19216.903.17",
-      "severity": "Medium",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/402040",
-      "cves": [
-        "CVE-2026-143106"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Google: sys-kernel/cchost-kernel-6_12, sys-kernel/csql-kernel-6_12, sys-kernel/lakitu-kernel-6_12, sys-kernel/lakitu-nc-kernel-6_12: security update to 19506.739.12",
-      "severity": "Medium",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/402039",
-      "cves": [
-        "CVE-2026-143036"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Google: sys-kernel/cchost-kernel-6_12, sys-kernel/csql-kernel-6_12, sys-kernel/lakitu-kernel-6_12, sys-kernel/lakitu-nc-kernel-6_12: security update to 19506.739.12",
-      "severity": "Medium",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/402039",
-      "cves": [
-        "CVE-2026-143036"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Google: sys-kernel/cchost-kernel-6_12, sys-kernel/csql-kernel-6_12, sys-kernel/csql-kernel-6_6, sys-kernel/lakitu-kernel-6_12, sys-kernel/lakitu-kernel-6_6, sys-kernel/lakitu-nc-kernel-6_12, sys-kernel/lakitu-nc-kernel-6_6, sys-kernel/lakitu-vgpu-kernel-6_6: security update to 19216.903.17",
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
       "severity": "High",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/402038",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/403544",
       "cves": [
-        "CVE-2026-143262"
+        "CVE-2026-139206"
       ]
     },
     {
       "id": null,
-      "title": "Google: sys-kernel/cchost-kernel-6_12, sys-kernel/csql-kernel-6_12, sys-kernel/csql-kernel-6_6, sys-kernel/lakitu-kernel-6_12, sys-kernel/lakitu-kernel-6_6, sys-kernel/lakitu-nc-kernel-6_12, sys-kernel/lakitu-nc-kernel-6_6, sys-kernel/lakitu-vgpu-kernel-6_6: security update to 19216.903.17",
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
       "severity": "High",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/402038",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/403544",
       "cves": [
-        "CVE-2026-143262"
+        "CVE-2026-139206"
       ]
     },
     {
       "id": null,
-      "title": "Google: sys-kernel/cchost-kernel-6_12, sys-kernel/csql-kernel-6_12, sys-kernel/lakitu-kernel-6_12, sys-kernel/lakitu-nc-kernel-6_12: security update to 19506.739.12",
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
       "severity": "High",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/402037",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/403543",
       "cves": [
-        "CVE-2026-143253"
+        "CVE-2026-139306"
       ]
     },
     {
       "id": null,
-      "title": "Google: sys-kernel/cchost-kernel-6_12, sys-kernel/csql-kernel-6_12, sys-kernel/lakitu-kernel-6_12, sys-kernel/lakitu-nc-kernel-6_12: security update to 19506.739.12",
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
       "severity": "High",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/402037",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/403543",
       "cves": [
-        "CVE-2026-143253"
+        "CVE-2026-139306"
       ]
     },
     {
       "id": null,
-      "title": "Google: sys-kernel/cchost-kernel-6_12, sys-kernel/csql-kernel-6_12, sys-kernel/csql-kernel-6_6, sys-kernel/lakitu-kernel-6_12, sys-kernel/lakitu-kernel-6_6, sys-kernel/lakitu-nc-kernel-6_12, sys-kernel/lakitu-nc-kernel-6_6, sys-kernel/lakitu-vgpu-kernel-6_6: security update to 19216.903.17",
-      "severity": "High",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/402036",
-      "cves": [
-        "CVE-2026-143014"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Google: sys-kernel/cchost-kernel-6_12, sys-kernel/csql-kernel-6_12, sys-kernel/csql-kernel-6_6, sys-kernel/lakitu-kernel-6_12, sys-kernel/lakitu-kernel-6_6, sys-kernel/lakitu-nc-kernel-6_12, sys-kernel/lakitu-nc-kernel-6_6, sys-kernel/lakitu-vgpu-kernel-6_6: security update to 19216.903.17",
-      "severity": "High",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/402036",
-      "cves": [
-        "CVE-2026-143014"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Google: sys-kernel/cchost-kernel-6_12, sys-kernel/csql-kernel-6_12, sys-kernel/csql-kernel-6_6, sys-kernel/lakitu-kernel-6_12, sys-kernel/lakitu-kernel-6_6, sys-kernel/lakitu-nc-kernel-6_12, sys-kernel/lakitu-nc-kernel-6_6, sys-kernel/lakitu-vgpu-kernel-6_6: security update to 19216.903.17",
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
       "severity": "Medium",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/402035",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/403542",
       "cves": [
-        "CVE-2026-143087"
+        "CVE-2026-139207"
       ]
     },
     {
       "id": null,
-      "title": "Google: sys-kernel/cchost-kernel-6_12, sys-kernel/csql-kernel-6_12, sys-kernel/csql-kernel-6_6, sys-kernel/lakitu-kernel-6_12, sys-kernel/lakitu-kernel-6_6, sys-kernel/lakitu-nc-kernel-6_12, sys-kernel/lakitu-nc-kernel-6_6, sys-kernel/lakitu-vgpu-kernel-6_6: security update to 19216.903.17",
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
       "severity": "Medium",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/402035",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/403542",
       "cves": [
-        "CVE-2026-143087"
+        "CVE-2026-139207"
       ]
     },
     {
       "id": null,
-      "title": "Google: sys-kernel/cchost-kernel-6_12, sys-kernel/csql-kernel-6_12, sys-kernel/csql-kernel-6_6, sys-kernel/lakitu-kernel-6_12, sys-kernel/lakitu-kernel-6_6, sys-kernel/lakitu-nc-kernel-6_12, sys-kernel/lakitu-nc-kernel-6_6, sys-kernel/lakitu-vgpu-kernel-6_6: security update to 19216.903.17",
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
       "severity": "Medium",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/402034",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/403541",
       "cves": [
-        "CVE-2026-143185"
+        "CVE-2026-139699"
       ]
     },
     {
       "id": null,
-      "title": "Google: sys-kernel/cchost-kernel-6_12, sys-kernel/csql-kernel-6_12, sys-kernel/csql-kernel-6_6, sys-kernel/lakitu-kernel-6_12, sys-kernel/lakitu-kernel-6_6, sys-kernel/lakitu-nc-kernel-6_12, sys-kernel/lakitu-nc-kernel-6_6, sys-kernel/lakitu-vgpu-kernel-6_6: security update to 19216.903.17",
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
       "severity": "Medium",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/402034",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/403541",
       "cves": [
-        "CVE-2026-143185"
+        "CVE-2026-139699"
       ]
     },
     {
       "id": null,
-      "title": "Google: sys-kernel/cchost-kernel-6_12, sys-kernel/csql-kernel-6_12, sys-kernel/lakitu-kernel-6_12, sys-kernel/lakitu-nc-kernel-6_12: security update to 19506.739.12",
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
       "severity": "Medium",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/402033",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/403540",
       "cves": [
-        "CVE-2026-143364"
+        "CVE-2026-139476"
       ]
     },
     {
       "id": null,
-      "title": "Google: sys-kernel/cchost-kernel-6_12, sys-kernel/csql-kernel-6_12, sys-kernel/lakitu-kernel-6_12, sys-kernel/lakitu-nc-kernel-6_12: security update to 19506.739.12",
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
       "severity": "Medium",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/402033",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/403540",
       "cves": [
-        "CVE-2026-143364"
+        "CVE-2026-139476"
       ]
     },
     {
       "id": null,
-      "title": "Google: sys-kernel/cchost-kernel-6_12, sys-kernel/csql-kernel-6_12, sys-kernel/csql-kernel-6_6, sys-kernel/lakitu-kernel-6_12, sys-kernel/lakitu-kernel-6_6, sys-kernel/lakitu-nc-kernel-6_12, sys-kernel/lakitu-nc-kernel-6_6, sys-kernel/lakitu-vgpu-kernel-6_6: security update to 19216.903.17",
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
+      "severity": "Medium",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/403539",
+      "cves": [
+        "CVE-2026-139083"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
+      "severity": "Medium",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/403539",
+      "cves": [
+        "CVE-2026-139083"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
       "severity": "High",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/402032",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/403538",
       "cves": [
-        "CVE-2026-143284"
+        "CVE-2026-139371"
       ]
     },
     {
       "id": null,
-      "title": "Google: sys-kernel/cchost-kernel-6_12, sys-kernel/csql-kernel-6_12, sys-kernel/csql-kernel-6_6, sys-kernel/lakitu-kernel-6_12, sys-kernel/lakitu-kernel-6_6, sys-kernel/lakitu-nc-kernel-6_12, sys-kernel/lakitu-nc-kernel-6_6, sys-kernel/lakitu-vgpu-kernel-6_6: security update to 19216.903.17",
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
       "severity": "High",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/402032",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/403538",
       "cves": [
-        "CVE-2026-143284"
+        "CVE-2026-139371"
       ]
     },
     {
       "id": null,
-      "title": "Google: sys-kernel/cchost-kernel-6_12, sys-kernel/csql-kernel-6_12, sys-kernel/csql-kernel-6_6, sys-kernel/lakitu-kernel-6_12, sys-kernel/lakitu-kernel-6_6, sys-kernel/lakitu-nc-kernel-6_12, sys-kernel/lakitu-nc-kernel-6_6, sys-kernel/lakitu-vgpu-kernel-6_6: security update to 19216.903.17",
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
       "severity": "High",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/402031",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/403537",
       "cves": [
-        "CVE-2026-143182"
+        "CVE-2026-99866"
       ]
     },
     {
       "id": null,
-      "title": "Google: sys-kernel/cchost-kernel-6_12, sys-kernel/csql-kernel-6_12, sys-kernel/csql-kernel-6_6, sys-kernel/lakitu-kernel-6_12, sys-kernel/lakitu-kernel-6_6, sys-kernel/lakitu-nc-kernel-6_12, sys-kernel/lakitu-nc-kernel-6_6, sys-kernel/lakitu-vgpu-kernel-6_6: security update to 19216.903.17",
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
       "severity": "High",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/402031",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/403537",
       "cves": [
-        "CVE-2026-143182"
+        "CVE-2026-99866"
       ]
     },
     {
       "id": null,
-      "title": "Google: sys-kernel/cchost-kernel-6_12, sys-kernel/csql-kernel-6_12, sys-kernel/csql-kernel-6_6, sys-kernel/lakitu-kernel-6_12, sys-kernel/lakitu-kernel-6_6, sys-kernel/lakitu-nc-kernel-6_12, sys-kernel/lakitu-nc-kernel-6_6, sys-kernel/lakitu-vgpu-kernel-6_6: security update to 19216.903.17",
-      "severity": "Low",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/402030",
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
+      "severity": "High",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/403535",
       "cves": [
-        "CVE-2026-143356"
+        "CVE-2026-99816"
       ]
     },
     {
       "id": null,
-      "title": "Google: sys-kernel/cchost-kernel-6_12, sys-kernel/csql-kernel-6_12, sys-kernel/csql-kernel-6_6, sys-kernel/lakitu-kernel-6_12, sys-kernel/lakitu-kernel-6_6, sys-kernel/lakitu-nc-kernel-6_12, sys-kernel/lakitu-nc-kernel-6_6, sys-kernel/lakitu-vgpu-kernel-6_6: security update to 19216.903.17",
-      "severity": "Low",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/402030",
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
+      "severity": "High",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/403535",
       "cves": [
-        "CVE-2026-143356"
+        "CVE-2026-99816"
       ]
     },
     {
       "id": null,
-      "title": "Google: sys-kernel/cchost-kernel-6_12, sys-kernel/csql-kernel-6_12, sys-kernel/lakitu-kernel-6_12, sys-kernel/lakitu-nc-kernel-6_12: security update to 19506.739.12",
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
       "severity": "Medium",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/402029",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/403530",
       "cves": [
-        "CVE-2026-143043"
+        "CVE-2026-139568"
       ]
     },
     {
       "id": null,
-      "title": "Google: sys-kernel/cchost-kernel-6_12, sys-kernel/csql-kernel-6_12, sys-kernel/lakitu-kernel-6_12, sys-kernel/lakitu-nc-kernel-6_12: security update to 19506.739.12",
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
       "severity": "Medium",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/402029",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/403530",
       "cves": [
-        "CVE-2026-143043"
+        "CVE-2026-139568"
       ]
     },
     {
       "id": null,
-      "title": "Google: sys-kernel/cchost-kernel-6_12, sys-kernel/csql-kernel-6_12, sys-kernel/csql-kernel-6_6, sys-kernel/lakitu-kernel-6_12, sys-kernel/lakitu-kernel-6_6, sys-kernel/lakitu-nc-kernel-6_12, sys-kernel/lakitu-nc-kernel-6_6, sys-kernel/lakitu-vgpu-kernel-6_6: security update to 19216.903.17",
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
+      "severity": "Medium",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/403510",
+      "cves": [
+        "CVE-2026-139410"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
+      "severity": "Medium",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/403510",
+      "cves": [
+        "CVE-2026-139410"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
+      "severity": "Medium",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/403478",
+      "cves": [
+        "CVE-2026-139201"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
+      "severity": "Medium",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/403478",
+      "cves": [
+        "CVE-2026-139201"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
       "severity": "High",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/402028",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/403477",
       "cves": [
-        "CVE-2026-143203"
+        "CVE-2026-139723"
       ]
     },
     {
       "id": null,
-      "title": "Google: sys-kernel/cchost-kernel-6_12, sys-kernel/csql-kernel-6_12, sys-kernel/csql-kernel-6_6, sys-kernel/lakitu-kernel-6_12, sys-kernel/lakitu-kernel-6_6, sys-kernel/lakitu-nc-kernel-6_12, sys-kernel/lakitu-nc-kernel-6_6, sys-kernel/lakitu-vgpu-kernel-6_6: security update to 19216.903.17",
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
       "severity": "High",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/402028",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/403477",
       "cves": [
-        "CVE-2026-143203"
+        "CVE-2026-139723"
       ]
     },
     {
       "id": null,
-      "title": "Google: sys-kernel/cchost-kernel-6_12, sys-kernel/csql-kernel-6_12, sys-kernel/csql-kernel-6_6, sys-kernel/lakitu-kernel-6_12, sys-kernel/lakitu-kernel-6_6, sys-kernel/lakitu-nc-kernel-6_12, sys-kernel/lakitu-nc-kernel-6_6, sys-kernel/lakitu-vgpu-kernel-6_6: security update to 19216.903.17",
+      "title": "Chainguard: libnode137, multiple nodejs-24 packages: security update to 24.24.0-r0libnode147, multiple nodejs-26 packages: security update to 26.15.0-r0multiple nodejs-22 packages: security update to 22.24.0-r0",
       "severity": "High",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/402027",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/403476",
       "cves": [
-        "CVE-2026-139323"
+        "CVE-2026-143948"
       ]
     },
     {
       "id": null,
-      "title": "Google: sys-kernel/cchost-kernel-6_12, sys-kernel/csql-kernel-6_12, sys-kernel/csql-kernel-6_6, sys-kernel/lakitu-kernel-6_12, sys-kernel/lakitu-kernel-6_6, sys-kernel/lakitu-nc-kernel-6_12, sys-kernel/lakitu-nc-kernel-6_6, sys-kernel/lakitu-vgpu-kernel-6_6: security update to 19216.903.17",
+      "title": "Chainguard: libnode137, multiple nodejs-24 packages: security update to 24.24.0-r0libnode147, multiple nodejs-26 packages: security update to 26.15.0-r0multiple nodejs-22 packages: security update to 22.24.0-r0",
       "severity": "High",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/402027",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/403476",
       "cves": [
-        "CVE-2026-139323"
+        "CVE-2026-143948"
       ]
     },
     {
       "id": null,
-      "title": "Google: sys-kernel/cchost-kernel-6_12, sys-kernel/csql-kernel-6_12, sys-kernel/lakitu-kernel-6_12, sys-kernel/lakitu-nc-kernel-6_12: security update to 19506.739.12",
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
       "severity": "Medium",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/402026",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/403475",
       "cves": [
-        "CVE-2026-139105"
+        "CVE-2026-139681"
       ]
     },
     {
       "id": null,
-      "title": "Google: sys-kernel/cchost-kernel-6_12, sys-kernel/csql-kernel-6_12, sys-kernel/lakitu-kernel-6_12, sys-kernel/lakitu-nc-kernel-6_12: security update to 19506.739.12",
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
       "severity": "Medium",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/402026",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/403475",
       "cves": [
-        "CVE-2026-139105"
+        "CVE-2026-139681"
       ]
     },
     {
       "id": null,
-      "title": "Google: sys-kernel/cchost-kernel-6_12, sys-kernel/csql-kernel-6_12, sys-kernel/csql-kernel-6_6, sys-kernel/lakitu-kernel-6_12, sys-kernel/lakitu-kernel-6_6, sys-kernel/lakitu-nc-kernel-6_12, sys-kernel/lakitu-nc-kernel-6_6, sys-kernel/lakitu-vgpu-kernel-6_6: security update to 19216.903.17",
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
+      "severity": "Medium",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/403474",
+      "cves": [
+        "CVE-2026-139196"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
+      "severity": "Medium",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/403474",
+      "cves": [
+        "CVE-2026-139196"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
       "severity": "High",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/402025",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/403473",
       "cves": [
-        "CVE-2026-139198"
+        "CVE-2026-139401"
       ]
     },
     {
       "id": null,
-      "title": "Google: sys-kernel/cchost-kernel-6_12, sys-kernel/csql-kernel-6_12, sys-kernel/csql-kernel-6_6, sys-kernel/lakitu-kernel-6_12, sys-kernel/lakitu-kernel-6_6, sys-kernel/lakitu-nc-kernel-6_12, sys-kernel/lakitu-nc-kernel-6_6, sys-kernel/lakitu-vgpu-kernel-6_6: security update to 19216.903.17",
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
       "severity": "High",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/402025",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/403473",
       "cves": [
-        "CVE-2026-139198"
+        "CVE-2026-139401"
       ]
     },
     {
       "id": null,
-      "title": "Google: sys-kernel/cchost-kernel-6_12, sys-kernel/csql-kernel-6_12, sys-kernel/csql-kernel-6_6, sys-kernel/lakitu-kernel-6_12, sys-kernel/lakitu-kernel-6_6, sys-kernel/lakitu-nc-kernel-6_12, sys-kernel/lakitu-nc-kernel-6_6, sys-kernel/lakitu-vgpu-kernel-6_6: security update to 19216.903.17",
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
       "severity": "Medium",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/402024",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/403472",
       "cves": [
-        "CVE-2026-143264"
+        "CVE-2026-139709"
       ]
     },
     {
       "id": null,
-      "title": "Google: sys-kernel/cchost-kernel-6_12, sys-kernel/csql-kernel-6_12, sys-kernel/csql-kernel-6_6, sys-kernel/lakitu-kernel-6_12, sys-kernel/lakitu-kernel-6_6, sys-kernel/lakitu-nc-kernel-6_12, sys-kernel/lakitu-nc-kernel-6_6, sys-kernel/lakitu-vgpu-kernel-6_6: security update to 19216.903.17",
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
       "severity": "Medium",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/402024",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/403472",
       "cves": [
-        "CVE-2026-143264"
+        "CVE-2026-139709"
       ]
     },
     {
       "id": null,
-      "title": "Google: sys-kernel/cchost-kernel-6_12, sys-kernel/csql-kernel-6_12, sys-kernel/csql-kernel-6_6, sys-kernel/lakitu-kernel-6_12, sys-kernel/lakitu-kernel-6_6, sys-kernel/lakitu-nc-kernel-6_12, sys-kernel/lakitu-nc-kernel-6_6, sys-kernel/lakitu-vgpu-kernel-6_6: security update to 19216.903.17",
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
       "severity": "Medium",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/402023",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/403471",
       "cves": [
-        "CVE-2026-143045"
+        "CVE-2026-139394"
       ]
     },
     {
       "id": null,
-      "title": "Google: sys-kernel/cchost-kernel-6_12, sys-kernel/csql-kernel-6_12, sys-kernel/csql-kernel-6_6, sys-kernel/lakitu-kernel-6_12, sys-kernel/lakitu-kernel-6_6, sys-kernel/lakitu-nc-kernel-6_12, sys-kernel/lakitu-nc-kernel-6_6, sys-kernel/lakitu-vgpu-kernel-6_6: security update to 19216.903.17",
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
       "severity": "Medium",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/402023",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/403471",
       "cves": [
-        "CVE-2026-143045"
+        "CVE-2026-139394"
       ]
     },
     {
       "id": null,
-      "title": "Google: sys-kernel/cchost-kernel-6_12, sys-kernel/csql-kernel-6_12, sys-kernel/csql-kernel-6_6, sys-kernel/lakitu-kernel-6_12, sys-kernel/lakitu-kernel-6_6, sys-kernel/lakitu-nc-kernel-6_12, sys-kernel/lakitu-nc-kernel-6_6, sys-kernel/lakitu-vgpu-kernel-6_6: security update to 19216.903.17",
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
       "severity": "Medium",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/402022",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/403470",
       "cves": [
-        "CVE-2026-143186"
+        "CVE-2026-139095"
       ]
     },
     {
       "id": null,
-      "title": "Google: sys-kernel/cchost-kernel-6_12, sys-kernel/csql-kernel-6_12, sys-kernel/csql-kernel-6_6, sys-kernel/lakitu-kernel-6_12, sys-kernel/lakitu-kernel-6_6, sys-kernel/lakitu-nc-kernel-6_12, sys-kernel/lakitu-nc-kernel-6_6, sys-kernel/lakitu-vgpu-kernel-6_6: security update to 19216.903.17",
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
       "severity": "Medium",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/402022",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/403470",
       "cves": [
-        "CVE-2026-143186"
+        "CVE-2026-139095"
       ]
     },
     {
       "id": null,
-      "title": "Google: sys-kernel/cchost-kernel-6_12, sys-kernel/csql-kernel-6_12, sys-kernel/csql-kernel-6_6, sys-kernel/lakitu-kernel-6_12, sys-kernel/lakitu-kernel-6_6, sys-kernel/lakitu-nc-kernel-6_12, sys-kernel/lakitu-nc-kernel-6_6, sys-kernel/lakitu-vgpu-kernel-6_6: security update to 19216.903.17",
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
       "severity": "High",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/402021",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/403469",
       "cves": [
-        "CVE-2026-143296"
+        "CVE-2026-99821"
       ]
     },
     {
       "id": null,
-      "title": "Google: sys-kernel/cchost-kernel-6_12, sys-kernel/csql-kernel-6_12, sys-kernel/csql-kernel-6_6, sys-kernel/lakitu-kernel-6_12, sys-kernel/lakitu-kernel-6_6, sys-kernel/lakitu-nc-kernel-6_12, sys-kernel/lakitu-nc-kernel-6_6, sys-kernel/lakitu-vgpu-kernel-6_6: security update to 19216.903.17",
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
       "severity": "High",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/402021",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/403469",
       "cves": [
-        "CVE-2026-143296"
+        "CVE-2026-99821"
       ]
     },
     {
       "id": null,
-      "title": "Google: sys-kernel/cchost-kernel-6_12, sys-kernel/csql-kernel-6_12, sys-kernel/csql-kernel-6_6, sys-kernel/lakitu-kernel-6_12, sys-kernel/lakitu-kernel-6_6, sys-kernel/lakitu-nc-kernel-6_12, sys-kernel/lakitu-nc-kernel-6_6, sys-kernel/lakitu-vgpu-kernel-6_6: security update to 19216.903.17",
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
       "severity": "High",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/402020",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/403468",
       "cves": [
-        "CVE-2026-143234"
+        "CVE-2026-139116"
       ]
     },
     {
       "id": null,
-      "title": "Google: sys-kernel/cchost-kernel-6_12, sys-kernel/csql-kernel-6_12, sys-kernel/csql-kernel-6_6, sys-kernel/lakitu-kernel-6_12, sys-kernel/lakitu-kernel-6_6, sys-kernel/lakitu-nc-kernel-6_12, sys-kernel/lakitu-nc-kernel-6_6, sys-kernel/lakitu-vgpu-kernel-6_6: security update to 19216.903.17",
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
       "severity": "High",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/402020",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/403468",
       "cves": [
-        "CVE-2026-143234"
+        "CVE-2026-139116"
       ]
     },
     {
       "id": null,
-      "title": "Google: sys-kernel/cchost-kernel-6_12, sys-kernel/csql-kernel-6_12, sys-kernel/csql-kernel-6_6, sys-kernel/lakitu-kernel-6_12, sys-kernel/lakitu-kernel-6_6, sys-kernel/lakitu-nc-kernel-6_12, sys-kernel/lakitu-nc-kernel-6_6, sys-kernel/lakitu-vgpu-kernel-6_6: security update to 19216.903.17",
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
       "severity": "Medium",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/402019",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/403467",
       "cves": [
-        "CVE-2026-142794"
+        "CVE-2026-139220"
       ]
     },
     {
       "id": null,
-      "title": "Google: sys-kernel/cchost-kernel-6_12, sys-kernel/csql-kernel-6_12, sys-kernel/csql-kernel-6_6, sys-kernel/lakitu-kernel-6_12, sys-kernel/lakitu-kernel-6_6, sys-kernel/lakitu-nc-kernel-6_12, sys-kernel/lakitu-nc-kernel-6_6, sys-kernel/lakitu-vgpu-kernel-6_6: security update to 19216.903.17",
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
       "severity": "Medium",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/402019",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/403467",
       "cves": [
-        "CVE-2026-142794"
+        "CVE-2026-139220"
       ]
     },
     {
       "id": null,
-      "title": "Chainguard: thingsboard-tb-mqtt-transport: security update to 4.4.2-r0",
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
+      "severity": "High",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/403466",
+      "cves": [
+        "CVE-2026-139378"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
+      "severity": "High",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/403466",
+      "cves": [
+        "CVE-2026-139378"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
+      "severity": "Medium",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/403465",
+      "cves": [
+        "CVE-2026-139542"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
+      "severity": "Medium",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/403465",
+      "cves": [
+        "CVE-2026-139542"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
       "severity": "Critical",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/402018",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/403464",
       "cves": [
-        "CVE-2026-118028"
+        "CVE-2026-139121"
       ]
     },
     {
       "id": null,
-      "title": "Chainguard: thingsboard-tb-mqtt-transport: security update to 4.4.2-r0",
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
       "severity": "Critical",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/402018",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/403464",
       "cves": [
-        "CVE-2026-118028"
+        "CVE-2026-139121"
       ]
     },
     {
       "id": null,
-      "title": "Google: sys-kernel/cchost-kernel-6_12, sys-kernel/csql-kernel-6_12, sys-kernel/csql-kernel-6_6, sys-kernel/lakitu-kernel-6_12, sys-kernel/lakitu-kernel-6_6, sys-kernel/lakitu-nc-kernel-6_12, sys-kernel/lakitu-nc-kernel-6_6, sys-kernel/lakitu-vgpu-kernel-6_6: security update to 19216.903.17",
-      "severity": "High",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/402017",
-      "cves": [
-        "CVE-2026-143218"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Google: sys-kernel/cchost-kernel-6_12, sys-kernel/csql-kernel-6_12, sys-kernel/csql-kernel-6_6, sys-kernel/lakitu-kernel-6_12, sys-kernel/lakitu-kernel-6_6, sys-kernel/lakitu-nc-kernel-6_12, sys-kernel/lakitu-nc-kernel-6_6, sys-kernel/lakitu-vgpu-kernel-6_6: security update to 19216.903.17",
-      "severity": "High",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/402017",
-      "cves": [
-        "CVE-2026-143218"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Chainguard: kayenta-2026.4: security update to 2026.4.12-r1",
-      "severity": "Critical",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/402016",
-      "cves": [
-        "CVE-2026-103119"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Chainguard: kayenta-2026.4: security update to 2026.4.12-r1",
-      "severity": "Critical",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/402016",
-      "cves": [
-        "CVE-2026-103119"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Google: sys-kernel/cchost-kernel-6_12, sys-kernel/csql-kernel-6_12, sys-kernel/csql-kernel-6_6, sys-kernel/lakitu-kernel-6_12, sys-kernel/lakitu-kernel-6_6, sys-kernel/lakitu-nc-kernel-6_12, sys-kernel/lakitu-nc-kernel-6_6, sys-kernel/lakitu-vgpu-kernel-6_6: security update to 19216.903.17",
-      "severity": "High",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/402015",
-      "cves": [
-        "CVE-2026-143254"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Google: sys-kernel/cchost-kernel-6_12, sys-kernel/csql-kernel-6_12, sys-kernel/csql-kernel-6_6, sys-kernel/lakitu-kernel-6_12, sys-kernel/lakitu-kernel-6_6, sys-kernel/lakitu-nc-kernel-6_12, sys-kernel/lakitu-nc-kernel-6_6, sys-kernel/lakitu-vgpu-kernel-6_6: security update to 19216.903.17",
-      "severity": "High",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/402015",
-      "cves": [
-        "CVE-2026-143254"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Google: sys-kernel/cchost-kernel-6_12, sys-kernel/csql-kernel-6_12, sys-kernel/csql-kernel-6_6, sys-kernel/lakitu-kernel-6_12, sys-kernel/lakitu-kernel-6_6, sys-kernel/lakitu-nc-kernel-6_12, sys-kernel/lakitu-nc-kernel-6_6, sys-kernel/lakitu-vgpu-kernel-6_6: security update to 19216.903.17",
-      "severity": "High",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/402014",
-      "cves": [
-        "CVE-2026-143146"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Google: sys-kernel/cchost-kernel-6_12, sys-kernel/csql-kernel-6_12, sys-kernel/csql-kernel-6_6, sys-kernel/lakitu-kernel-6_12, sys-kernel/lakitu-kernel-6_6, sys-kernel/lakitu-nc-kernel-6_12, sys-kernel/lakitu-nc-kernel-6_6, sys-kernel/lakitu-vgpu-kernel-6_6: security update to 19216.903.17",
-      "severity": "High",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/402014",
-      "cves": [
-        "CVE-2026-143146"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Google: sys-kernel/cchost-kernel-6_12, sys-kernel/csql-kernel-6_12, sys-kernel/csql-kernel-6_6, sys-kernel/lakitu-kernel-6_12, sys-kernel/lakitu-kernel-6_6, sys-kernel/lakitu-nc-kernel-6_12, sys-kernel/lakitu-nc-kernel-6_6, sys-kernel/lakitu-vgpu-kernel-6_6: security update to 19216.903.17",
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
       "severity": "Medium",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/402013",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/403463",
       "cves": [
-        "CVE-2026-143127"
+        "CVE-2026-139140"
       ]
     },
     {
       "id": null,
-      "title": "Google: sys-kernel/cchost-kernel-6_12, sys-kernel/csql-kernel-6_12, sys-kernel/csql-kernel-6_6, sys-kernel/lakitu-kernel-6_12, sys-kernel/lakitu-kernel-6_6, sys-kernel/lakitu-nc-kernel-6_12, sys-kernel/lakitu-nc-kernel-6_6, sys-kernel/lakitu-vgpu-kernel-6_6: security update to 19216.903.17",
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
       "severity": "Medium",
-      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/402013",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/403463",
       "cves": [
-        "CVE-2026-143127"
+        "CVE-2026-139140"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
+      "severity": "Medium",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/403462",
+      "cves": [
+        "CVE-2026-139753"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Chainguard: multiple linux-microvm-6.18 packages: security update to 6.18.67-r0",
+      "severity": "Medium",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/403462",
+      "cves": [
+        "CVE-2026-139753"
       ]
     }
   ]

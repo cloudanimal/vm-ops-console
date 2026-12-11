@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "source": "FIRST EPSS",
-  "current_date": "2026-12-09",
-  "previous_date": "2026-12-03",
+  "current_date": "2026-12-10",
+  "previous_date": "2026-12-04",
   "risers": [
     {
       "id": "CVE-2026-136716",
@@ -13,9 +13,9 @@
     },
     {
       "id": "CVE-2026-125812",
-      "now": 0.50443,
+      "now": 0.47223,
       "prev": 0.07323,
-      "delta": 0.4312,
+      "delta": 0.399,
       "name": "WordPress WP Rocket plugin < 3.24.2 - Remote Code Execution (RCE) vulnerability"
     },
     {
@@ -24,6 +24,20 @@
       "prev": 0.00697,
       "delta": 0.31739,
       "name": "Incorrect Permission Assignment for Policy Objects"
+    },
+    {
+      "id": "CVE-2023-25915",
+      "now": 0.28316,
+      "prev": 0.0294,
+      "delta": 0.25376,
+      "name": "Authenticated Remote Command Execution in Danfoss AK-SM800A"
+    },
+    {
+      "id": "CVE-2026-72530",
+      "now": 0.27466,
+      "prev": 0.02193,
+      "delta": 0.25273,
+      "name": "TrueConf TrueConf Server"
     },
     {
       "id": "CVE-2024-39205",
@@ -38,6 +52,13 @@
       "prev": 0.51403,
       "delta": 0.23832,
       "name": "SQL injection on login page in GLPI"
+    },
+    {
+      "id": "CVE-2023-25914",
+      "now": 0.22055,
+      "prev": 0.02184,
+      "delta": 0.19871,
+      "name": "Authneticated Path Traversal in Danfoss AK-SM800A"
     },
     {
       "id": "CVE-2023-35042",
@@ -82,18 +103,25 @@
       "name": "An issue was discovered in the 3CX Phone System Management Console prior to version 18 Update 3 FINAL. An unau"
     },
     {
+      "id": "CVE-2026-133968",
+      "now": 0.78206,
+      "prev": 0.62874,
+      "delta": 0.15332,
+      "name": "Project-MONIA MONAI Label"
+    },
+    {
+      "id": "CVE-2014-5266",
+      "now": 0.40214,
+      "prev": 0.25192,
+      "delta": 0.15022,
+      "name": "The Incutio XML-RPC (IXR) Library, as used in WordPress before 3.9.2 and Drupal 6.x before 6.33 and 7.x before"
+    },
+    {
       "id": "CVE-2006-4343",
       "now": 0.33696,
       "prev": 0.19405,
       "delta": 0.14291,
       "name": "The get_server_hello function in the SSLv2 client code in OpenSSL 0.9.7 before 0.9.7l, 0.9.8 before 0.9.8d, an"
-    },
-    {
-      "id": "CVE-2024-2123",
-      "now": 0.39097,
-      "prev": 0.26666,
-      "delta": 0.12431,
-      "name": "Ultimate Member <= 2.8.3 - Unauthenticated Stored Cross-Site Scripting"
     },
     {
       "id": "CVE-2006-3738",
@@ -103,18 +131,18 @@
       "name": "Buffer overflow in the SSL_get_shared_ciphers function in OpenSSL 0.9.7 before 0.9.7l, 0.9.8 before 0.9.8d, an"
     },
     {
-      "id": "CVE-2025-50538",
-      "now": 0.26314,
-      "prev": 0.16055,
-      "delta": 0.10259,
-      "name": "FlowiseAI Flowise"
-    },
-    {
       "id": "CVE-2026-3854",
       "now": 0.51563,
       "prev": 0.41936,
       "delta": 0.09627,
       "name": "Remote code execution via git push option injection in GitHub Enterprise Server"
+    },
+    {
+      "id": "CVE-2006-7067",
+      "now": 0.25783,
+      "prev": 0.16253,
+      "delta": 0.0953,
+      "name": "Oracle 10g R2 and possibly other versions allows remote attackers to trigger internal errors, and possibly hav"
     },
     {
       "id": "CVE-2026-106023",
@@ -129,6 +157,20 @@
       "prev": 0.88541,
       "delta": 0.08689,
       "name": "Grafana path traversal"
+    },
+    {
+      "id": "CVE-2026-139934",
+      "now": 0.09728,
+      "prev": 0.01499,
+      "delta": 0.08229,
+      "name": "Azure API Management Elevation of Privilege Vulnerability"
+    },
+    {
+      "id": "CVE-2022-38742",
+      "now": 0.3149,
+      "prev": 0.23269,
+      "delta": 0.08221,
+      "name": "Rockwell Automation ThinManager Software Vulnerable to Arbitrary Code Execution and Denial"
     },
     {
       "id": "CVE-2017-7529",
@@ -171,48 +213,6 @@
       "prev": 0.20111,
       "delta": 0.06512,
       "name": "PAN-OS: Memory Corruption Vulnerability in GlobalProtect Portal and Gateway Interfaces"
-    },
-    {
-      "id": "CVE-2007-0167",
-      "now": 0.1701,
-      "prev": 0.10545,
-      "delta": 0.06465,
-      "name": "Multiple PHP file inclusion vulnerabilities in WGS-PPC (aka PPC Search Engine), as distributed with other alia"
-    },
-    {
-      "id": "CVE-2026-78006",
-      "now": 0.08884,
-      "prev": 0.02773,
-      "delta": 0.06111,
-      "name": "The Events Calendar <= 6.17.4 - Unauthenticated PHP Object Injection to Remote Code Execut"
-    },
-    {
-      "id": "CVE-2002-0207",
-      "now": 0.13079,
-      "prev": 0.07016,
-      "delta": 0.06063,
-      "name": "Buffer overflow in Real Networks RealPlayer 8.0 and earlier allows remote attackers to execute arbitrary code "
-    },
-    {
-      "id": "CVE-2019-6467",
-      "now": 0.11287,
-      "prev": 0.05564,
-      "delta": 0.05723,
-      "name": "An error in the nxdomain redirect feature can cause BIND to exit with an INSIST assertion "
-    },
-    {
-      "id": "CVE-2026-125615",
-      "now": 0.1016,
-      "prev": 0.04509,
-      "delta": 0.05651,
-      "name": "Six Apart Ltd. Movable Type"
-    },
-    {
-      "id": "CVE-2016-9332",
-      "now": 0.13868,
-      "prev": 0.08239,
-      "delta": 0.05629,
-      "name": "Moxa SoftCMS prior to Version 1.6"
     }
   ],
   "newly_high": [
@@ -222,13 +222,6 @@
       "prev": 0.05559,
       "delta": 0.49784,
       "name": "Drupal core - Highly critical - Access bypass - SA-CORE-2026-019"
-    },
-    {
-      "id": "CVE-2026-125812",
-      "now": 0.50443,
-      "prev": 0.07323,
-      "delta": 0.4312,
-      "name": "WordPress WP Rocket plugin < 3.24.2 - Remote Code Execution (RCE) vulnerability"
     },
     {
       "id": "CVE-2023-35042",
@@ -257,6 +250,20 @@
       "prev": 0.41936,
       "delta": 0.09627,
       "name": "Remote code execution via git push option injection in GitHub Enterprise Server"
+    },
+    {
+      "id": "CVE-2007-2447",
+      "now": 0.50829,
+      "prev": 0.49759,
+      "delta": 0.0107,
+      "name": "The MS-RPC functionality in smbd in Samba 3.0.0 through 3.0.25rc3 allows remote attackers to execute arbitrary"
+    },
+    {
+      "id": "CVE-2016-3313",
+      "now": 0.50112,
+      "prev": 0.49831,
+      "delta": 0.00281,
+      "name": "Microsoft Office 2007 SP3, 2010 SP2, 2013 SP1, 2013 RT SP1, and 2016, Word 2016 for Mac, and Word Viewer allow"
     }
   ]
 }
