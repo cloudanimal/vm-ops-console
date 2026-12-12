@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "source": "FIRST EPSS",
-  "current_date": "2026-12-10",
-  "previous_date": "2026-12-04",
+  "current_date": "2026-12-11",
+  "previous_date": "2026-12-05",
   "risers": [
     {
       "id": "CVE-2026-136716",
@@ -19,10 +19,52 @@
       "name": "WordPress WP Rocket plugin < 3.24.2 - Remote Code Execution (RCE) vulnerability"
     },
     {
+      "id": "CVE-2015-2294",
+      "now": 0.61808,
+      "prev": 0.24009,
+      "delta": 0.37799,
+      "name": "Multiple cross-site scripting (XSS) vulnerabilities in the WebGUI in pfSense before 2.2.1 allow remote attacke"
+    },
+    {
+      "id": "CVE-2019-9848",
+      "now": 0.65998,
+      "prev": 0.2887,
+      "delta": 0.37128,
+      "name": "Document Foundation LibreOffice"
+    },
+    {
+      "id": "CVE-2019-1936",
+      "now": 0.75513,
+      "prev": 0.39475,
+      "delta": 0.36038,
+      "name": "Cisco Integrated Management Controller Supervisor, Cisco UCS Director, and Cisco UCS Direc"
+    },
+    {
+      "id": "CVE-2019-16123",
+      "now": 0.47984,
+      "prev": 0.16191,
+      "delta": 0.31793,
+      "name": "In Kartatopia PilusCart 1.4.1, the parameter filename in the file catalog.php is mishandled, leading to ../ Lo"
+    },
+    {
+      "id": "CVE-2019-7259",
+      "now": 0.44177,
+      "prev": 0.12945,
+      "delta": 0.31232,
+      "name": "Linear eMerge E3-Series devices allow Authorization Bypass with Information Disclosure."
+    },
+    {
+      "id": "CVE-2010-5330",
+      "now": 0.69354,
+      "prev": 0.38161,
+      "delta": 0.31193,
+      "name": "On certain Ubiquiti devices, Command Injection exists via a GET request to stainfo.cgi (aka Show AP info) beca"
+    },
+    {
       "id": "CVE-2026-80325",
       "now": 0.32436,
-      "prev": 0.00697,
-      "delta": 0.31739,
+      "prev": 0.02859,
+      "delta": 0.29577,
       "name": "Incorrect Permission Assignment for Policy Objects"
     },
     {
@@ -33,6 +75,20 @@
       "name": "Authenticated Remote Command Execution in Danfoss AK-SM800A"
     },
     {
+      "id": "CVE-2018-15153",
+      "now": 0.86484,
+      "prev": 0.61151,
+      "delta": 0.25333,
+      "name": "OS command injection occurring in versions of OpenEMR before 5.0.1.4 allows a remote authenticated attacker to"
+    },
+    {
+      "id": "CVE-2022-44384",
+      "now": 0.32525,
+      "prev": 0.07205,
+      "delta": 0.2532,
+      "name": "An arbitrary file upload vulnerability in rconfig v3.9.6 allows attackers to execute arbitrary code via a craf"
+    },
+    {
       "id": "CVE-2026-72530",
       "now": 0.27466,
       "prev": 0.02193,
@@ -40,11 +96,11 @@
       "name": "TrueConf TrueConf Server"
     },
     {
-      "id": "CVE-2024-39205",
-      "now": 0.42327,
-      "prev": 0.18428,
-      "delta": 0.23899,
-      "name": "An issue in pyload-ng v0.5.0b3.dev85 running under python3.11 or below allows attackers to execute arbitrary c"
+      "id": "CVE-2017-9757",
+      "now": 0.61761,
+      "prev": 0.37419,
+      "delta": 0.24342,
+      "name": "IPFire 2.19 has a Remote Command Injection vulnerability in ids.cgi via the OINKCODE parameter, which is misha"
     },
     {
       "id": "CVE-2022-31061",
@@ -54,6 +110,48 @@
       "name": "SQL injection on login page in GLPI"
     },
     {
+      "id": "CVE-2015-9263",
+      "now": 0.36399,
+      "prev": 0.13157,
+      "delta": 0.23242,
+      "name": "An issue was discovered in post2file.php in Up.Time Monitoring Station 7.5.0 (build 16) and 7.4.0 (build 13). "
+    },
+    {
+      "id": "CVE-2018-13818",
+      "now": 0.29097,
+      "prev": 0.06659,
+      "delta": 0.22438,
+      "name": "Twig before 2.4.4 allows Server-Side Template Injection (SSTI) via the search search_key parameter. NOTE: the "
+    },
+    {
+      "id": "CVE-2026-67279",
+      "now": 0.35599,
+      "prev": 0.13542,
+      "delta": 0.22057,
+      "name": "SSH Pre-Authentication Rekey State Bypass in MikroTik RouterOS"
+    },
+    {
+      "id": "CVE-2019-7268",
+      "now": 0.27997,
+      "prev": 0.06477,
+      "delta": 0.2152,
+      "name": "Linear eMerge 50P/5000P devices allow Unauthenticated File Upload."
+    },
+    {
+      "id": "CVE-2021-26598",
+      "now": 0.31687,
+      "prev": 0.10528,
+      "delta": 0.21159,
+      "name": "ImpressCMS before 1.4.3 has Incorrect Access Control because include/findusers.php allows access by unauthenti"
+    },
+    {
+      "id": "CVE-2019-19492",
+      "now": 0.85921,
+      "prev": 0.65181,
+      "delta": 0.2074,
+      "name": "FreeSWITCH 1.6.10 through 1.10.1 has a default password in event_socket.conf.xml."
+    },
+    {
       "id": "CVE-2023-25914",
       "now": 0.22055,
       "prev": 0.02184,
@@ -61,11 +159,25 @@
       "name": "Authneticated Path Traversal in Danfoss AK-SM800A"
     },
     {
-      "id": "CVE-2023-35042",
-      "now": 0.64371,
-      "prev": 0.44825,
-      "delta": 0.19546,
-      "name": "GeoServer 2, in some configurations, allows remote attackers to execute arbitrary code via java.lang.Runtime.g"
+      "id": "CVE-2020-23069",
+      "now": 0.20705,
+      "prev": 0.01598,
+      "delta": 0.19107,
+      "name": "Path Traversal vulneraility exists in webTareas 2.0 via the extpath parameter in general_serv.php, which could"
+    },
+    {
+      "id": "CVE-2017-6416",
+      "now": 0.29726,
+      "prev": 0.1077,
+      "delta": 0.18956,
+      "name": "An issue was discovered in SysGauge 1.5.18. A buffer overflow vulnerability in SMTP connection verification le"
+    },
+    {
+      "id": "CVE-2017-17405",
+      "now": 0.92601,
+      "prev": 0.73829,
+      "delta": 0.18772,
+      "name": "Ruby before 2.4.3 allows Net::FTP command injection. Net::FTP#get, getbinaryfile, gettextfile, put, putbinaryf"
     },
     {
       "id": "CVE-2025-52876",
@@ -75,13 +187,6 @@
       "name": "JetBrains TeamCity"
     },
     {
-      "id": "CVE-2026-120705",
-      "now": 0.40193,
-      "prev": 0.22743,
-      "delta": 0.1745,
-      "name": "GeoServer: Unauthenticated WFS GetFeatureById XML injection"
-    },
-    {
       "id": "CVE-2026-72529",
       "now": 0.18788,
       "prev": 0.01419,
@@ -89,130 +194,25 @@
       "name": "TrueConf TrueConf Server"
     },
     {
-      "id": "CVE-2025-57773",
-      "now": 0.29097,
-      "prev": 0.12417,
-      "delta": 0.1668,
-      "name": "Dataease DB2 Aspectweaver Deserialization Arbitrary File Write Vulnerability"
+      "id": "CVE-2019-1010268",
+      "now": 0.23148,
+      "prev": 0.05955,
+      "delta": 0.17193,
+      "name": "Ladon Ladon"
     },
     {
-      "id": "CVE-2022-28005",
-      "now": 0.24892,
-      "prev": 0.08346,
-      "delta": 0.16546,
-      "name": "An issue was discovered in the 3CX Phone System Management Console prior to version 18 Update 3 FINAL. An unau"
+      "id": "CVE-2013-3317",
+      "now": 0.21825,
+      "prev": 0.04808,
+      "delta": 0.17017,
+      "name": "Netgear WNR1000v3 with firmware before 1.0.2.60 contains an Authentication Bypass via the NtgrBak key."
     },
     {
-      "id": "CVE-2026-133968",
-      "now": 0.78206,
-      "prev": 0.62874,
-      "delta": 0.15332,
-      "name": "Project-MONIA MONAI Label"
-    },
-    {
-      "id": "CVE-2014-5266",
-      "now": 0.40214,
-      "prev": 0.25192,
-      "delta": 0.15022,
-      "name": "The Incutio XML-RPC (IXR) Library, as used in WordPress before 3.9.2 and Drupal 6.x before 6.33 and 7.x before"
-    },
-    {
-      "id": "CVE-2006-4343",
-      "now": 0.33696,
-      "prev": 0.19405,
-      "delta": 0.14291,
-      "name": "The get_server_hello function in the SSLv2 client code in OpenSSL 0.9.7 before 0.9.7l, 0.9.8 before 0.9.8d, an"
-    },
-    {
-      "id": "CVE-2006-3738",
-      "now": 0.60734,
-      "prev": 0.49909,
-      "delta": 0.10825,
-      "name": "Buffer overflow in the SSL_get_shared_ciphers function in OpenSSL 0.9.7 before 0.9.7l, 0.9.8 before 0.9.8d, an"
-    },
-    {
-      "id": "CVE-2026-3854",
-      "now": 0.51563,
-      "prev": 0.41936,
-      "delta": 0.09627,
-      "name": "Remote code execution via git push option injection in GitHub Enterprise Server"
-    },
-    {
-      "id": "CVE-2006-7067",
-      "now": 0.25783,
-      "prev": 0.16253,
-      "delta": 0.0953,
-      "name": "Oracle 10g R2 and possibly other versions allows remote attackers to trigger internal errors, and possibly hav"
-    },
-    {
-      "id": "CVE-2026-106023",
-      "now": 0.16526,
-      "prev": 0.07026,
-      "delta": 0.095,
-      "name": "Apache HTTP Server: mod_md NULL pointer dereference leads to child process crash"
-    },
-    {
-      "id": "CVE-2021-43798",
-      "now": 0.9723,
-      "prev": 0.88541,
-      "delta": 0.08689,
-      "name": "Grafana path traversal"
-    },
-    {
-      "id": "CVE-2026-139934",
-      "now": 0.09728,
-      "prev": 0.01499,
-      "delta": 0.08229,
-      "name": "Azure API Management Elevation of Privilege Vulnerability"
-    },
-    {
-      "id": "CVE-2022-38742",
-      "now": 0.3149,
-      "prev": 0.23269,
-      "delta": 0.08221,
-      "name": "Rockwell Automation ThinManager Software Vulnerable to Arbitrary Code Execution and Denial"
-    },
-    {
-      "id": "CVE-2017-7529",
-      "now": 0.70778,
-      "prev": 0.62597,
-      "delta": 0.08181,
-      "name": "nginx nginx"
-    },
-    {
-      "id": "CVE-2021-41081",
-      "now": 0.722,
-      "prev": 0.64066,
-      "delta": 0.08134,
-      "name": "Zoho ManageEngine Network Configuration Manager before \ufeff\ufeff125465 is vulnerable to SQL Injection in a configurat"
-    },
-    {
-      "id": "CVE-2023-43654",
-      "now": 0.49713,
-      "prev": 0.42495,
-      "delta": 0.07218,
-      "name": "TorchServe Server-Side Request Forgery"
-    },
-    {
-      "id": "CVE-2026-94127",
-      "now": 0.34676,
-      "prev": 0.28048,
-      "delta": 0.06628,
-      "name": "BIG-IP APM OAuth vulnerability"
-    },
-    {
-      "id": "CVE-2018-5743",
-      "now": 0.13008,
-      "prev": 0.06433,
-      "delta": 0.06575,
-      "name": "Limiting simultaneous TCP clients was ineffective"
-    },
-    {
-      "id": "CVE-2021-3064",
-      "now": 0.26623,
-      "prev": 0.20111,
-      "delta": 0.06512,
-      "name": "PAN-OS: Memory Corruption Vulnerability in GlobalProtect Portal and Gateway Interfaces"
+      "id": "CVE-2013-3316",
+      "now": 0.21658,
+      "prev": 0.04769,
+      "delta": 0.16889,
+      "name": "Netgear WNR1000v3 with firmware before 1.0.2.60 contains an Authentication Bypass due to the server skipping c"
     }
   ],
   "newly_high": [
@@ -224,11 +224,39 @@
       "name": "Drupal core - Highly critical - Access bypass - SA-CORE-2026-019"
     },
     {
-      "id": "CVE-2023-35042",
-      "now": 0.64371,
-      "prev": 0.44825,
-      "delta": 0.19546,
-      "name": "GeoServer 2, in some configurations, allows remote attackers to execute arbitrary code via java.lang.Runtime.g"
+      "id": "CVE-2015-2294",
+      "now": 0.61808,
+      "prev": 0.24009,
+      "delta": 0.37799,
+      "name": "Multiple cross-site scripting (XSS) vulnerabilities in the WebGUI in pfSense before 2.2.1 allow remote attacke"
+    },
+    {
+      "id": "CVE-2019-9848",
+      "now": 0.65998,
+      "prev": 0.2887,
+      "delta": 0.37128,
+      "name": "Document Foundation LibreOffice"
+    },
+    {
+      "id": "CVE-2019-1936",
+      "now": 0.75513,
+      "prev": 0.39475,
+      "delta": 0.36038,
+      "name": "Cisco Integrated Management Controller Supervisor, Cisco UCS Director, and Cisco UCS Direc"
+    },
+    {
+      "id": "CVE-2010-5330",
+      "now": 0.69354,
+      "prev": 0.38161,
+      "delta": 0.31193,
+      "name": "On certain Ubiquiti devices, Command Injection exists via a GET request to stainfo.cgi (aka Show AP info) beca"
+    },
+    {
+      "id": "CVE-2017-9757",
+      "now": 0.61761,
+      "prev": 0.37419,
+      "delta": 0.24342,
+      "name": "IPFire 2.19 has a Remote Command Injection vulnerability in ids.cgi via the OINKCODE parameter, which is misha"
     },
     {
       "id": "CVE-2025-52876",
@@ -238,18 +266,25 @@
       "name": "JetBrains TeamCity"
     },
     {
-      "id": "CVE-2006-3738",
-      "now": 0.60734,
-      "prev": 0.49909,
-      "delta": 0.10825,
-      "name": "Buffer overflow in the SSL_get_shared_ciphers function in OpenSSL 0.9.7 before 0.9.7l, 0.9.8 before 0.9.8d, an"
+      "id": "CVE-2018-20841",
+      "now": 0.59927,
+      "prev": 0.48182,
+      "delta": 0.11745,
+      "name": "HooToo TripMate Titan HT-TM05 and HT-05 routers with firmware 2.000.022 and 2.000.082 allow remote command exe"
     },
     {
-      "id": "CVE-2026-3854",
-      "now": 0.51563,
-      "prev": 0.41936,
-      "delta": 0.09627,
-      "name": "Remote code execution via git push option injection in GitHub Enterprise Server"
+      "id": "CVE-2019-18952",
+      "now": 0.53613,
+      "prev": 0.43454,
+      "delta": 0.10159,
+      "name": "SibSoft Xfilesharing through 2.5.1 allows cgi-bin/up.cgi arbitrary file upload. This can be combined with CVE-"
+    },
+    {
+      "id": "CVE-2006-5051",
+      "now": 0.53118,
+      "prev": 0.45588,
+      "delta": 0.0753,
+      "name": "Signal handler race condition in OpenSSH before 4.4 allows remote attackers to cause a denial of service (cras"
     },
     {
       "id": "CVE-2007-2447",
@@ -257,6 +292,13 @@
       "prev": 0.49759,
       "delta": 0.0107,
       "name": "The MS-RPC functionality in smbd in Samba 3.0.0 through 3.0.25rc3 allows remote attackers to execute arbitrary"
+    },
+    {
+      "id": "CVE-2006-3738",
+      "now": 0.5019,
+      "prev": 0.49909,
+      "delta": 0.00281,
+      "name": "Buffer overflow in the SSL_get_shared_ciphers function in OpenSSL 0.9.7 before 0.9.7l, 0.9.8 before 0.9.8d, an"
     },
     {
       "id": "CVE-2016-3313",
