@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "source": "FIRST EPSS",
-  "current_date": "2026-12-11",
-  "previous_date": "2026-12-05",
+  "current_date": "2026-12-12",
+  "previous_date": "2026-12-06",
   "risers": [
     {
       "id": "CVE-2026-136716",
@@ -34,9 +34,9 @@
     },
     {
       "id": "CVE-2019-1936",
-      "now": 0.75513,
+      "now": 0.75139,
       "prev": 0.39475,
-      "delta": 0.36038,
+      "delta": 0.35664,
       "name": "Cisco Integrated Management Controller Supervisor, Cisco UCS Director, and Cisco UCS Direc"
     },
     {
@@ -63,15 +63,15 @@
     {
       "id": "CVE-2026-80325",
       "now": 0.32436,
-      "prev": 0.02859,
-      "delta": 0.29577,
+      "prev": 0.03063,
+      "delta": 0.29373,
       "name": "Incorrect Permission Assignment for Policy Objects"
     },
     {
       "id": "CVE-2023-25915",
       "now": 0.28316,
-      "prev": 0.0294,
-      "delta": 0.25376,
+      "prev": 0.02964,
+      "delta": 0.25352,
       "name": "Authenticated Remote Command Execution in Danfoss AK-SM800A"
     },
     {
@@ -239,9 +239,9 @@
     },
     {
       "id": "CVE-2019-1936",
-      "now": 0.75513,
+      "now": 0.75139,
       "prev": 0.39475,
-      "delta": 0.36038,
+      "delta": 0.35664,
       "name": "Cisco Integrated Management Controller Supervisor, Cisco UCS Director, and Cisco UCS Direc"
     },
     {
@@ -287,18 +287,18 @@
       "name": "Signal handler race condition in OpenSSH before 4.4 allows remote attackers to cause a denial of service (cras"
     },
     {
+      "id": "CVE-2022-46689",
+      "now": 0.53018,
+      "prev": 0.49435,
+      "delta": 0.03583,
+      "name": "Apple macOS"
+    },
+    {
       "id": "CVE-2007-2447",
       "now": 0.50829,
       "prev": 0.49759,
       "delta": 0.0107,
       "name": "The MS-RPC functionality in smbd in Samba 3.0.0 through 3.0.25rc3 allows remote attackers to execute arbitrary"
-    },
-    {
-      "id": "CVE-2006-3738",
-      "now": 0.5019,
-      "prev": 0.49909,
-      "delta": 0.00281,
-      "name": "Buffer overflow in the SSL_get_shared_ciphers function in OpenSSL 0.9.7 before 0.9.7l, 0.9.8 before 0.9.8d, an"
     },
     {
       "id": "CVE-2016-3313",
