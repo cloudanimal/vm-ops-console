@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "source": "FIRST EPSS",
-  "current_date": "2026-12-12",
-  "previous_date": "2026-12-06",
+  "current_date": "2026-12-13",
+  "previous_date": "2026-12-07",
   "risers": [
     {
       "id": "CVE-2026-136716",
@@ -96,6 +96,13 @@
       "name": "TrueConf TrueConf Server"
     },
     {
+      "id": "CVE-2023-28434",
+      "now": 0.3265,
+      "prev": 0.07917,
+      "delta": 0.24733,
+      "name": "MinIO is vulnerable to privilege escalation on Linux/MacOS"
+    },
+    {
       "id": "CVE-2017-9757",
       "now": 0.61761,
       "prev": 0.37419,
@@ -154,9 +161,16 @@
     {
       "id": "CVE-2023-25914",
       "now": 0.22055,
-      "prev": 0.02184,
-      "delta": 0.19871,
+      "prev": 0.02202,
+      "delta": 0.19853,
       "name": "Authneticated Path Traversal in Danfoss AK-SM800A"
+    },
+    {
+      "id": "CVE-2023-29492",
+      "now": 0.218,
+      "prev": 0.0269,
+      "delta": 0.1911,
+      "name": "Novi Survey before 8.9.43676 allows remote attackers to execute arbitrary code on the server in the context of"
     },
     {
       "id": "CVE-2020-23069",
@@ -199,20 +213,6 @@
       "prev": 0.05955,
       "delta": 0.17193,
       "name": "Ladon Ladon"
-    },
-    {
-      "id": "CVE-2013-3317",
-      "now": 0.21825,
-      "prev": 0.04808,
-      "delta": 0.17017,
-      "name": "Netgear WNR1000v3 with firmware before 1.0.2.60 contains an Authentication Bypass via the NtgrBak key."
-    },
-    {
-      "id": "CVE-2013-3316",
-      "now": 0.21658,
-      "prev": 0.04769,
-      "delta": 0.16889,
-      "name": "Netgear WNR1000v3 with firmware before 1.0.2.60 contains an Authentication Bypass due to the server skipping c"
     }
   ],
   "newly_high": [
@@ -266,6 +266,13 @@
       "name": "JetBrains TeamCity"
     },
     {
+      "id": "CVE-2009-1551",
+      "now": 0.52766,
+      "prev": 0.36598,
+      "delta": 0.16168,
+      "name": "Multiple PHP remote file inclusion vulnerabilities in Qt quickteam 2 allow remote attackers to execute arbitra"
+    },
+    {
       "id": "CVE-2018-20841",
       "now": 0.59927,
       "prev": 0.48182,
@@ -292,6 +299,20 @@
       "prev": 0.49435,
       "delta": 0.03583,
       "name": "Apple macOS"
+    },
+    {
+      "id": "CVE-2023-31546",
+      "now": 0.52893,
+      "prev": 0.49362,
+      "delta": 0.03531,
+      "name": "Cross Site Scripting (XSS) vulnerability in DedeBIZ v6.0.3 allows attackers to run arbitrary code via the sear"
+    },
+    {
+      "id": "CVE-2025-7083",
+      "now": 0.51571,
+      "prev": 0.49029,
+      "delta": 0.02542,
+      "name": "Belkin F9K1122 webs mp os command injection"
     },
     {
       "id": "CVE-2007-2447",
