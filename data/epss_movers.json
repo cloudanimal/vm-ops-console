@@ -1,23 +1,9 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "source": "FIRST EPSS",
-  "current_date": "2026-12-13",
-  "previous_date": "2026-12-07",
+  "current_date": "2026-12-14",
+  "previous_date": "2026-12-08",
   "risers": [
-    {
-      "id": "CVE-2026-136716",
-      "now": 0.55343,
-      "prev": 0.05559,
-      "delta": 0.49784,
-      "name": "Drupal core - Highly critical - Access bypass - SA-CORE-2026-019"
-    },
-    {
-      "id": "CVE-2026-125812",
-      "now": 0.47223,
-      "prev": 0.07323,
-      "delta": 0.399,
-      "name": "WordPress WP Rocket plugin < 3.24.2 - Remote Code Execution (RCE) vulnerability"
-    },
     {
       "id": "CVE-2015-2294",
       "now": 0.61808,
@@ -61,11 +47,11 @@
       "name": "On certain Ubiquiti devices, Command Injection exists via a GET request to stainfo.cgi (aka Show AP info) beca"
     },
     {
-      "id": "CVE-2026-80325",
-      "now": 0.32436,
-      "prev": 0.03063,
-      "delta": 0.29373,
-      "name": "Incorrect Permission Assignment for Policy Objects"
+      "id": "CVE-2026-125812",
+      "now": 0.47223,
+      "prev": 0.21548,
+      "delta": 0.25675,
+      "name": "WordPress WP Rocket plugin < 3.24.2 - Remote Code Execution (RCE) vulnerability"
     },
     {
       "id": "CVE-2023-25915",
@@ -159,6 +145,13 @@
       "name": "FreeSWITCH 1.6.10 through 1.10.1 has a default password in event_socket.conf.xml."
     },
     {
+      "id": "CVE-2026-145693",
+      "now": 0.23785,
+      "prev": 0.03058,
+      "delta": 0.20727,
+      "name": "Microsoft Exchange Server Spoofing Vulnerability"
+    },
+    {
       "id": "CVE-2023-25914",
       "now": 0.22055,
       "prev": 0.02202,
@@ -194,35 +187,35 @@
       "name": "Ruby before 2.4.3 allows Net::FTP command injection. Net::FTP#get, getbinaryfile, gettextfile, put, putbinaryf"
     },
     {
-      "id": "CVE-2025-52876",
-      "now": 0.57972,
-      "prev": 0.39922,
-      "delta": 0.1805,
-      "name": "JetBrains TeamCity"
-    },
-    {
-      "id": "CVE-2026-72529",
-      "now": 0.18788,
-      "prev": 0.01419,
-      "delta": 0.17369,
-      "name": "TrueConf TrueConf Server"
-    },
-    {
       "id": "CVE-2019-1010268",
       "now": 0.23148,
       "prev": 0.05955,
       "delta": 0.17193,
       "name": "Ladon Ladon"
+    },
+    {
+      "id": "CVE-2013-3317",
+      "now": 0.21825,
+      "prev": 0.04808,
+      "delta": 0.17017,
+      "name": "Netgear WNR1000v3 with firmware before 1.0.2.60 contains an Authentication Bypass via the NtgrBak key."
+    },
+    {
+      "id": "CVE-2013-3316",
+      "now": 0.21658,
+      "prev": 0.04769,
+      "delta": 0.16889,
+      "name": "Netgear WNR1000v3 with firmware before 1.0.2.60 contains an Authentication Bypass due to the server skipping c"
+    },
+    {
+      "id": "CVE-2019-7667",
+      "now": 0.21344,
+      "prev": 0.04497,
+      "delta": 0.16847,
+      "name": "Prima Systems FlexAir, Versions 2.3.38 and prior. The application generates database backup files with a predi"
     }
   ],
   "newly_high": [
-    {
-      "id": "CVE-2026-136716",
-      "now": 0.55343,
-      "prev": 0.05559,
-      "delta": 0.49784,
-      "name": "Drupal core - Highly critical - Access bypass - SA-CORE-2026-019"
-    },
     {
       "id": "CVE-2015-2294",
       "now": 0.61808,
@@ -257,13 +250,6 @@
       "prev": 0.37419,
       "delta": 0.24342,
       "name": "IPFire 2.19 has a Remote Command Injection vulnerability in ids.cgi via the OINKCODE parameter, which is misha"
-    },
-    {
-      "id": "CVE-2025-52876",
-      "now": 0.57972,
-      "prev": 0.39922,
-      "delta": 0.1805,
-      "name": "JetBrains TeamCity"
     },
     {
       "id": "CVE-2009-1551",
