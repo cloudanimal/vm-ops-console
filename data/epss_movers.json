@@ -1,9 +1,30 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "source": "FIRST EPSS",
-  "current_date": "2026-12-14",
-  "previous_date": "2026-12-08",
+  "current_date": "2026-12-15",
+  "previous_date": "2026-12-09",
   "risers": [
+    {
+      "id": "CVE-2026-142748",
+      "now": 0.99992,
+      "prev": 0.09176,
+      "delta": 0.90816,
+      "name": ".NET Framework Remote Code Execution Vulnerability"
+    },
+    {
+      "id": "CVE-2026-145705",
+      "now": 0.72903,
+      "prev": 0.01317,
+      "delta": 0.71586,
+      "name": "HTTP.sys Information Disclosure Vulnerability"
+    },
+    {
+      "id": "CVE-2026-136858",
+      "now": 0.685,
+      "prev": 0.01662,
+      "delta": 0.66838,
+      "name": "JetBrains TeamCity"
+    },
     {
       "id": "CVE-2015-2294",
       "now": 0.61808,
@@ -47,11 +68,11 @@
       "name": "On certain Ubiquiti devices, Command Injection exists via a GET request to stainfo.cgi (aka Show AP info) beca"
     },
     {
-      "id": "CVE-2026-125812",
-      "now": 0.47223,
-      "prev": 0.21548,
-      "delta": 0.25675,
-      "name": "WordPress WP Rocket plugin < 3.24.2 - Remote Code Execution (RCE) vulnerability"
+      "id": "CVE-2023-28434",
+      "now": 0.38482,
+      "prev": 0.07917,
+      "delta": 0.30565,
+      "name": "MinIO is vulnerable to privilege escalation on Linux/MacOS"
     },
     {
       "id": "CVE-2023-25915",
@@ -82,11 +103,11 @@
       "name": "TrueConf TrueConf Server"
     },
     {
-      "id": "CVE-2023-28434",
-      "now": 0.3265,
-      "prev": 0.07917,
-      "delta": 0.24733,
-      "name": "MinIO is vulnerable to privilege escalation on Linux/MacOS"
+      "id": "CVE-2018-10054",
+      "now": 0.81714,
+      "prev": 0.56652,
+      "delta": 0.25062,
+      "name": "H2 1.4.197, as used in Datomic before 0.9.5697 and other products, allows remote code execution because CREATE"
     },
     {
       "id": "CVE-2017-9757",
@@ -94,13 +115,6 @@
       "prev": 0.37419,
       "delta": 0.24342,
       "name": "IPFire 2.19 has a Remote Command Injection vulnerability in ids.cgi via the OINKCODE parameter, which is misha"
-    },
-    {
-      "id": "CVE-2022-31061",
-      "now": 0.75235,
-      "prev": 0.51403,
-      "delta": 0.23832,
-      "name": "SQL injection on login page in GLPI"
     },
     {
       "id": "CVE-2015-9263",
@@ -122,6 +136,13 @@
       "prev": 0.13542,
       "delta": 0.22057,
       "name": "SSH Pre-Authentication Rekey State Bypass in MikroTik RouterOS"
+    },
+    {
+      "id": "CVE-2025-64459",
+      "now": 0.41486,
+      "prev": 0.19496,
+      "delta": 0.2199,
+      "name": "Potential SQL injection via _connector keyword argument in QuerySet and Q objects"
     },
     {
       "id": "CVE-2019-7268",
@@ -152,6 +173,13 @@
       "name": "Microsoft Exchange Server Spoofing Vulnerability"
     },
     {
+      "id": "CVE-2014-3515",
+      "now": 0.50051,
+      "prev": 0.30128,
+      "delta": 0.19923,
+      "name": "The SPL component in PHP before 5.4.30 and 5.5.x before 5.5.14 incorrectly anticipates that certain data struc"
+    },
+    {
       "id": "CVE-2023-25914",
       "now": 0.22055,
       "prev": 0.02202,
@@ -180,42 +208,35 @@
       "name": "An issue was discovered in SysGauge 1.5.18. A buffer overflow vulnerability in SMTP connection verification le"
     },
     {
-      "id": "CVE-2017-17405",
-      "now": 0.92601,
-      "prev": 0.73829,
-      "delta": 0.18772,
-      "name": "Ruby before 2.4.3 allows Net::FTP command injection. Net::FTP#get, getbinaryfile, gettextfile, put, putbinaryf"
-    },
-    {
       "id": "CVE-2019-1010268",
       "now": 0.23148,
       "prev": 0.05955,
       "delta": 0.17193,
       "name": "Ladon Ladon"
-    },
-    {
-      "id": "CVE-2013-3317",
-      "now": 0.21825,
-      "prev": 0.04808,
-      "delta": 0.17017,
-      "name": "Netgear WNR1000v3 with firmware before 1.0.2.60 contains an Authentication Bypass via the NtgrBak key."
-    },
-    {
-      "id": "CVE-2013-3316",
-      "now": 0.21658,
-      "prev": 0.04769,
-      "delta": 0.16889,
-      "name": "Netgear WNR1000v3 with firmware before 1.0.2.60 contains an Authentication Bypass due to the server skipping c"
-    },
-    {
-      "id": "CVE-2019-7667",
-      "now": 0.21344,
-      "prev": 0.04497,
-      "delta": 0.16847,
-      "name": "Prima Systems FlexAir, Versions 2.3.38 and prior. The application generates database backup files with a predi"
     }
   ],
   "newly_high": [
+    {
+      "id": "CVE-2026-142748",
+      "now": 0.99992,
+      "prev": 0.09176,
+      "delta": 0.90816,
+      "name": ".NET Framework Remote Code Execution Vulnerability"
+    },
+    {
+      "id": "CVE-2026-145705",
+      "now": 0.72903,
+      "prev": 0.01317,
+      "delta": 0.71586,
+      "name": "HTTP.sys Information Disclosure Vulnerability"
+    },
+    {
+      "id": "CVE-2026-136858",
+      "now": 0.685,
+      "prev": 0.01662,
+      "delta": 0.66838,
+      "name": "JetBrains TeamCity"
+    },
     {
       "id": "CVE-2015-2294",
       "now": 0.61808,
@@ -252,6 +273,13 @@
       "name": "IPFire 2.19 has a Remote Command Injection vulnerability in ids.cgi via the OINKCODE parameter, which is misha"
     },
     {
+      "id": "CVE-2014-3515",
+      "now": 0.50051,
+      "prev": 0.30128,
+      "delta": 0.19923,
+      "name": "The SPL component in PHP before 5.4.30 and 5.5.x before 5.5.14 incorrectly anticipates that certain data struc"
+    },
+    {
       "id": "CVE-2009-1551",
       "now": 0.52766,
       "prev": 0.36598,
@@ -273,11 +301,11 @@
       "name": "SibSoft Xfilesharing through 2.5.1 allows cgi-bin/up.cgi arbitrary file upload. This can be combined with CVE-"
     },
     {
-      "id": "CVE-2006-5051",
-      "now": 0.53118,
-      "prev": 0.45588,
-      "delta": 0.0753,
-      "name": "Signal handler race condition in OpenSSH before 4.4 allows remote attackers to cause a denial of service (cras"
+      "id": "CVE-2023-31546",
+      "now": 0.53635,
+      "prev": 0.49362,
+      "delta": 0.04273,
+      "name": "Cross Site Scripting (XSS) vulnerability in DedeBIZ v6.0.3 allows attackers to run arbitrary code via the sear"
     },
     {
       "id": "CVE-2022-46689",
@@ -287,13 +315,6 @@
       "name": "Apple macOS"
     },
     {
-      "id": "CVE-2023-31546",
-      "now": 0.52893,
-      "prev": 0.49362,
-      "delta": 0.03531,
-      "name": "Cross Site Scripting (XSS) vulnerability in DedeBIZ v6.0.3 allows attackers to run arbitrary code via the sear"
-    },
-    {
       "id": "CVE-2025-7083",
       "now": 0.51571,
       "prev": 0.49029,
@@ -301,11 +322,25 @@
       "name": "Belkin F9K1122 webs mp os command injection"
     },
     {
+      "id": "CVE-2022-31629",
+      "now": 0.51138,
+      "prev": 0.49569,
+      "delta": 0.01569,
+      "name": "$_COOKIE names string replacement (. -> _): cookie integrity vulnerabilities"
+    },
+    {
       "id": "CVE-2007-2447",
       "now": 0.50829,
       "prev": 0.49759,
       "delta": 0.0107,
       "name": "The MS-RPC functionality in smbd in Samba 3.0.0 through 3.0.25rc3 allows remote attackers to execute arbitrary"
+    },
+    {
+      "id": "CVE-2021-21342",
+      "now": 0.50403,
+      "prev": 0.4999,
+      "delta": 0.00413,
+      "name": "A Server-Side Forgery Request can be activated unmarshalling with XStream to access data s"
     },
     {
       "id": "CVE-2016-3313",
