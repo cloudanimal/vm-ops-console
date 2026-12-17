@@ -1,23 +1,9 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "source": "FIRST EPSS",
-  "current_date": "2026-12-16",
-  "previous_date": "2026-12-09",
+  "current_date": "2026-12-17",
+  "previous_date": "2026-12-10",
   "risers": [
-    {
-      "id": "CVE-2026-142748",
-      "now": 0.99986,
-      "prev": 0.09176,
-      "delta": 0.9081,
-      "name": ".NET Framework Remote Code Execution Vulnerability"
-    },
-    {
-      "id": "CVE-2026-145705",
-      "now": 0.76908,
-      "prev": 0.01317,
-      "delta": 0.75591,
-      "name": "HTTP.sys Information Disclosure Vulnerability"
-    },
     {
       "id": "CVE-2026-136858",
       "now": 0.685,
@@ -27,16 +13,30 @@
     },
     {
       "id": "CVE-2026-123903",
-      "now": 0.8524,
+      "now": 0.85561,
       "prev": 0.20709,
-      "delta": 0.64531,
+      "delta": 0.64852,
       "name": "vCenter authentication-bypass vulnerability"
     },
     {
+      "id": "CVE-2026-145705",
+      "now": 0.74583,
+      "prev": 0.10903,
+      "delta": 0.6368,
+      "name": "Windows HTTP.sys Information Disclosure Vulnerability"
+    },
+    {
+      "id": "CVE-2026-132165",
+      "now": 0.77298,
+      "prev": 0.16849,
+      "delta": 0.60449,
+      "name": "Drupal core - Highly critical - Remote code execution - SA-CORE-2026-017"
+    },
+    {
       "id": "CVE-2026-140097",
-      "now": 0.56382,
-      "prev": 0.01834,
-      "delta": 0.54548,
+      "now": 0.59478,
+      "prev": 0.0233,
+      "delta": 0.57148,
       "name": "Vite: Remote code execution using `__vite-browser-external` virtual module"
     },
     {
@@ -49,8 +49,8 @@
     {
       "id": "CVE-2019-9848",
       "now": 0.65998,
-      "prev": 0.2887,
-      "delta": 0.37128,
+      "prev": 0.2866,
+      "delta": 0.37338,
       "name": "Document Foundation LibreOffice"
     },
     {
@@ -59,6 +59,13 @@
       "prev": 0.39475,
       "delta": 0.35664,
       "name": "Cisco Integrated Management Controller Supervisor, Cisco UCS Director, and Cisco UCS Direc"
+    },
+    {
+      "id": "CVE-2026-94127",
+      "now": 0.66638,
+      "prev": 0.34676,
+      "delta": 0.31962,
+      "name": "BIG-IP APM OAuth vulnerability"
     },
     {
       "id": "CVE-2019-16123",
@@ -96,11 +103,11 @@
       "name": "Microsoft Exchange Server Spoofing Vulnerability"
     },
     {
-      "id": "CVE-2023-25915",
-      "now": 0.28316,
-      "prev": 0.02964,
-      "delta": 0.25352,
-      "name": "Authenticated Remote Command Execution in Danfoss AK-SM800A"
+      "id": "CVE-2026-142119",
+      "now": 0.28413,
+      "prev": 0.01264,
+      "delta": 0.27149,
+      "name": "Unauthenticated Remote Code Execution Through ASP.NET ViewState"
     },
     {
       "id": "CVE-2018-15153",
@@ -115,20 +122,6 @@
       "prev": 0.07205,
       "delta": 0.2532,
       "name": "An arbitrary file upload vulnerability in rconfig v3.9.6 allows attackers to execute arbitrary code via a craf"
-    },
-    {
-      "id": "CVE-2026-72530",
-      "now": 0.27466,
-      "prev": 0.02193,
-      "delta": 0.25273,
-      "name": "TrueConf TrueConf Server"
-    },
-    {
-      "id": "CVE-2026-142119",
-      "now": 0.26456,
-      "prev": 0.01264,
-      "delta": 0.25192,
-      "name": "Unauthenticated Remote Code Execution Through ASP.NET ViewState"
     },
     {
       "id": "CVE-2018-10054",
@@ -150,6 +143,13 @@
       "prev": 0.13157,
       "delta": 0.23242,
       "name": "An issue was discovered in post2file.php in Up.Time Monitoring Station 7.5.0 (build 16) and 7.4.0 (build 13). "
+    },
+    {
+      "id": "CVE-2025-54249",
+      "now": 0.24631,
+      "prev": 0.0215,
+      "delta": 0.22481,
+      "name": "Adobe Experience Manager | Server-Side Request Forgery (SSRF) (CWE-918)"
     },
     {
       "id": "CVE-2018-13818",
@@ -180,6 +180,13 @@
       "name": "Linear eMerge 50P/5000P devices allow Unauthenticated File Upload."
     },
     {
+      "id": "CVE-2017-8541",
+      "now": 0.69589,
+      "prev": 0.4812,
+      "delta": 0.21469,
+      "name": "Microsoft Corporation Malware Protection Engine"
+    },
+    {
       "id": "CVE-2021-26598",
       "now": 0.31687,
       "prev": 0.10528,
@@ -194,42 +201,21 @@
       "name": "Asterisk Path Traversal vulnerability"
     },
     {
+      "id": "CVE-2017-8538",
+      "now": 0.70971,
+      "prev": 0.5,
+      "delta": 0.20971,
+      "name": "Microsoft Corporation Malware Protection Engine"
+    },
+    {
       "id": "CVE-2019-19492",
       "now": 0.85921,
       "prev": 0.65181,
       "delta": 0.2074,
       "name": "FreeSWITCH 1.6.10 through 1.10.1 has a default password in event_socket.conf.xml."
-    },
-    {
-      "id": "CVE-2026-42897",
-      "now": 0.77892,
-      "prev": 0.57963,
-      "delta": 0.19929,
-      "name": "Microsoft Exchange Server Spoofing Vulnerability"
-    },
-    {
-      "id": "CVE-2014-3515",
-      "now": 0.50051,
-      "prev": 0.30128,
-      "delta": 0.19923,
-      "name": "The SPL component in PHP before 5.4.30 and 5.5.x before 5.5.14 incorrectly anticipates that certain data struc"
     }
   ],
   "newly_high": [
-    {
-      "id": "CVE-2026-142748",
-      "now": 0.99986,
-      "prev": 0.09176,
-      "delta": 0.9081,
-      "name": ".NET Framework Remote Code Execution Vulnerability"
-    },
-    {
-      "id": "CVE-2026-145705",
-      "now": 0.76908,
-      "prev": 0.01317,
-      "delta": 0.75591,
-      "name": "HTTP.sys Information Disclosure Vulnerability"
-    },
     {
       "id": "CVE-2026-136858",
       "now": 0.685,
@@ -239,16 +225,30 @@
     },
     {
       "id": "CVE-2026-123903",
-      "now": 0.8524,
+      "now": 0.85561,
       "prev": 0.20709,
-      "delta": 0.64531,
+      "delta": 0.64852,
       "name": "vCenter authentication-bypass vulnerability"
     },
     {
+      "id": "CVE-2026-145705",
+      "now": 0.74583,
+      "prev": 0.10903,
+      "delta": 0.6368,
+      "name": "Windows HTTP.sys Information Disclosure Vulnerability"
+    },
+    {
+      "id": "CVE-2026-132165",
+      "now": 0.77298,
+      "prev": 0.16849,
+      "delta": 0.60449,
+      "name": "Drupal core - Highly critical - Remote code execution - SA-CORE-2026-017"
+    },
+    {
       "id": "CVE-2026-140097",
-      "now": 0.56382,
-      "prev": 0.01834,
-      "delta": 0.54548,
+      "now": 0.59478,
+      "prev": 0.0233,
+      "delta": 0.57148,
       "name": "Vite: Remote code execution using `__vite-browser-external` virtual module"
     },
     {
@@ -261,8 +261,8 @@
     {
       "id": "CVE-2019-9848",
       "now": 0.65998,
-      "prev": 0.2887,
-      "delta": 0.37128,
+      "prev": 0.2866,
+      "delta": 0.37338,
       "name": "Document Foundation LibreOffice"
     },
     {
@@ -271,6 +271,13 @@
       "prev": 0.39475,
       "delta": 0.35664,
       "name": "Cisco Integrated Management Controller Supervisor, Cisco UCS Director, and Cisco UCS Direc"
+    },
+    {
+      "id": "CVE-2026-94127",
+      "now": 0.66638,
+      "prev": 0.34676,
+      "delta": 0.31962,
+      "name": "BIG-IP APM OAuth vulnerability"
     },
     {
       "id": "CVE-2010-5330",
@@ -285,6 +292,13 @@
       "prev": 0.37419,
       "delta": 0.24342,
       "name": "IPFire 2.19 has a Remote Command Injection vulnerability in ids.cgi via the OINKCODE parameter, which is misha"
+    },
+    {
+      "id": "CVE-2017-8541",
+      "now": 0.69589,
+      "prev": 0.4812,
+      "delta": 0.21469,
+      "name": "Microsoft Corporation Malware Protection Engine"
     },
     {
       "id": "CVE-2014-3515",
@@ -336,13 +350,6 @@
       "name": "Apple macOS"
     },
     {
-      "id": "CVE-2017-8541",
-      "now": 0.50955,
-      "prev": 0.4812,
-      "delta": 0.02835,
-      "name": "Microsoft Corporation Malware Protection Engine"
-    },
-    {
       "id": "CVE-2025-7083",
       "now": 0.51571,
       "prev": 0.49029,
@@ -358,17 +365,10 @@
     },
     {
       "id": "CVE-2023-36756",
-      "now": 0.5027,
+      "now": 0.5014,
       "prev": 0.49192,
-      "delta": 0.01078,
+      "delta": 0.00948,
       "name": "Microsoft Exchange Server Remote Code Execution Vulnerability"
-    },
-    {
-      "id": "CVE-2007-2447",
-      "now": 0.50829,
-      "prev": 0.49759,
-      "delta": 0.0107,
-      "name": "The MS-RPC functionality in smbd in Samba 3.0.0 through 3.0.25rc3 allows remote attackers to execute arbitrary"
     },
     {
       "id": "CVE-2021-21342",
@@ -376,13 +376,6 @@
       "prev": 0.4999,
       "delta": 0.00413,
       "name": "A Server-Side Forgery Request can be activated unmarshalling with XStream to access data s"
-    },
-    {
-      "id": "CVE-2016-3313",
-      "now": 0.50112,
-      "prev": 0.49831,
-      "delta": 0.00281,
-      "name": "Microsoft Office 2007 SP3, 2010 SP2, 2013 SP1, 2013 RT SP1, and 2016, Word 2016 for Mac, and Word Viewer allow"
     }
   ]
 }
