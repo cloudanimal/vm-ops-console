@@ -1,15 +1,22 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "source": "FIRST EPSS",
-  "current_date": "2026-12-17",
-  "previous_date": "2026-12-10",
+  "current_date": "2026-12-18",
+  "previous_date": "2026-12-11",
   "risers": [
     {
-      "id": "CVE-2026-136858",
-      "now": 0.685,
-      "prev": 0.01662,
-      "delta": 0.66838,
-      "name": "JetBrains TeamCity"
+      "id": "CVE-2026-105519",
+      "now": 0.9918,
+      "prev": 0.09476,
+      "delta": 0.89704,
+      "name": "Microsoft Internet Information Services Remote Code Execution Vulnerability"
+    },
+    {
+      "id": "CVE-2026-145705",
+      "now": 0.79043,
+      "prev": 0.12928,
+      "delta": 0.66115,
+      "name": "Windows HTTP.sys Information Disclosure Vulnerability"
     },
     {
       "id": "CVE-2026-123903",
@@ -19,11 +26,11 @@
       "name": "vCenter authentication-bypass vulnerability"
     },
     {
-      "id": "CVE-2026-145705",
-      "now": 0.74583,
-      "prev": 0.10903,
-      "delta": 0.6368,
-      "name": "Windows HTTP.sys Information Disclosure Vulnerability"
+      "id": "CVE-2019-14241",
+      "now": 0.7024,
+      "prev": 0.07397,
+      "delta": 0.62843,
+      "name": "HAProxy through 2.0.2 allows attackers to cause a denial of service (ha_panic) via vectors related to htx_mana"
     },
     {
       "id": "CVE-2026-132165",
@@ -33,6 +40,13 @@
       "name": "Drupal core - Highly critical - Remote code execution - SA-CORE-2026-017"
     },
     {
+      "id": "CVE-2026-136858",
+      "now": 0.685,
+      "prev": 0.10789,
+      "delta": 0.57711,
+      "name": "JetBrains TeamCity"
+    },
+    {
       "id": "CVE-2026-140097",
       "now": 0.59478,
       "prev": 0.0233,
@@ -40,188 +54,181 @@
       "name": "Vite: Remote code execution using `__vite-browser-external` virtual module"
     },
     {
-      "id": "CVE-2015-2294",
-      "now": 0.61808,
-      "prev": 0.24009,
-      "delta": 0.37799,
-      "name": "Multiple cross-site scripting (XSS) vulnerabilities in the WebGUI in pfSense before 2.2.1 allow remote attacke"
+      "id": "CVE-2026-142383",
+      "now": 0.58129,
+      "prev": 0.02273,
+      "delta": 0.55856,
+      "name": "Fortinet FortiWeb"
     },
     {
-      "id": "CVE-2019-9848",
-      "now": 0.65998,
-      "prev": 0.2866,
-      "delta": 0.37338,
-      "name": "Document Foundation LibreOffice"
+      "id": "CVE-2018-14773",
+      "now": 0.55631,
+      "prev": 0.0622,
+      "delta": 0.49411,
+      "name": "An issue was discovered in Http Foundation in Symfony 2.7.0 through 2.7.48, 2.8.0 through 2.8.43, 3.3.0 throug"
     },
     {
-      "id": "CVE-2019-1936",
-      "now": 0.75139,
-      "prev": 0.39475,
-      "delta": 0.35664,
-      "name": "Cisco Integrated Management Controller Supervisor, Cisco UCS Director, and Cisco UCS Direc"
+      "id": "CVE-2020-11100",
+      "now": 0.61593,
+      "prev": 0.12967,
+      "delta": 0.48626,
+      "name": "In hpack_dht_insert in hpack-tbl.c in the HPACK decoder in HAProxy 1.8 through 2.x before 2.1.4, a remote atta"
+    },
+    {
+      "id": "CVE-2015-5311",
+      "now": 0.67456,
+      "prev": 0.20788,
+      "delta": 0.46668,
+      "name": "PowerDNS (aka pdns) Authoritative Server 3.4.4 before 3.4.7 allows remote attackers to cause a denial of servi"
+    },
+    {
+      "id": "CVE-2017-13089",
+      "now": 0.79855,
+      "prev": 0.33271,
+      "delta": 0.46584,
+      "name": "GNU Wget: stack overflow in HTTP protocol handling"
+    },
+    {
+      "id": "CVE-2019-11542",
+      "now": 0.6559,
+      "prev": 0.2578,
+      "delta": 0.3981,
+      "name": "In Pulse Secure Pulse Connect Secure version 9.0RX before 9.0R3.4, 8.3RX before 8.3R7.1, 8.2RX before 8.2R12.1"
+    },
+    {
+      "id": "CVE-2021-22901",
+      "now": 0.63477,
+      "prev": 0.2429,
+      "delta": 0.39187,
+      "name": "https://github.com/curl/curl"
+    },
+    {
+      "id": "CVE-2002-1623",
+      "now": 0.48573,
+      "prev": 0.09483,
+      "delta": 0.3909,
+      "name": "The design of the Internet Key Exchange (IKE) protocol, when using Aggressive Mode for shared secret authentic"
+    },
+    {
+      "id": "CVE-2021-33037",
+      "now": 0.73849,
+      "prev": 0.34774,
+      "delta": 0.39075,
+      "name": "Incorrect Transfer-Encoding handling with HTTP/1.0"
+    },
+    {
+      "id": "CVE-2017-7546",
+      "now": 0.61566,
+      "prev": 0.22557,
+      "delta": 0.39009,
+      "name": "PostgreSQL postgresql"
+    },
+    {
+      "id": "CVE-2021-28966",
+      "now": 0.58039,
+      "prev": 0.19372,
+      "delta": 0.38667,
+      "name": "In Ruby through 3.0 on Windows, a remote attacker can submit a crafted path when a Web application handles a p"
+    },
+    {
+      "id": "CVE-2017-15120",
+      "now": 0.50118,
+      "prev": 0.12954,
+      "delta": 0.37164,
+      "name": "PowerDNS pdns-recursor"
     },
     {
       "id": "CVE-2026-94127",
       "now": 0.66638,
-      "prev": 0.34676,
-      "delta": 0.31962,
+      "prev": 0.32917,
+      "delta": 0.33721,
       "name": "BIG-IP APM OAuth vulnerability"
     },
     {
-      "id": "CVE-2019-16123",
-      "now": 0.47984,
-      "prev": 0.16191,
-      "delta": 0.31793,
-      "name": "In Kartatopia PilusCart 1.4.1, the parameter filename in the file catalog.php is mishandled, leading to ../ Lo"
-    },
-    {
-      "id": "CVE-2019-7259",
-      "now": 0.44177,
-      "prev": 0.12945,
-      "delta": 0.31232,
-      "name": "Linear eMerge E3-Series devices allow Authorization Bypass with Information Disclosure."
-    },
-    {
-      "id": "CVE-2010-5330",
-      "now": 0.69354,
-      "prev": 0.38161,
-      "delta": 0.31193,
-      "name": "On certain Ubiquiti devices, Command Injection exists via a GET request to stainfo.cgi (aka Show AP info) beca"
+      "id": "CVE-2019-8442",
+      "now": 0.59832,
+      "prev": 0.2734,
+      "delta": 0.32492,
+      "name": "Atlassian Jira"
     },
     {
       "id": "CVE-2023-28434",
       "now": 0.38482,
-      "prev": 0.07917,
-      "delta": 0.30565,
+      "prev": 0.06521,
+      "delta": 0.31961,
       "name": "MinIO is vulnerable to privilege escalation on Linux/MacOS"
     },
     {
-      "id": "CVE-2026-145693",
-      "now": 0.30282,
-      "prev": 0.03058,
-      "delta": 0.27224,
-      "name": "Microsoft Exchange Server Spoofing Vulnerability"
+      "id": "CVE-2017-7529",
+      "now": 0.70778,
+      "prev": 0.39128,
+      "delta": 0.3165,
+      "name": "nginx nginx"
     },
     {
-      "id": "CVE-2026-142119",
-      "now": 0.28413,
-      "prev": 0.01264,
-      "delta": 0.27149,
-      "name": "Unauthenticated Remote Code Execution Through ASP.NET ViewState"
+      "id": "CVE-2019-13132",
+      "now": 0.42464,
+      "prev": 0.11063,
+      "delta": 0.31401,
+      "name": "In ZeroMQ libzmq before 4.0.9, 4.1.x before 4.1.7, and 4.2.x before 4.3.2, a remote, unauthenticated client co"
     },
     {
-      "id": "CVE-2018-15153",
-      "now": 0.86484,
-      "prev": 0.61151,
-      "delta": 0.25333,
-      "name": "OS command injection occurring in versions of OpenEMR before 5.0.1.4 allows a remote authenticated attacker to"
+      "id": "CVE-2020-13954",
+      "now": 0.40873,
+      "prev": 0.09812,
+      "delta": 0.31061,
+      "name": "Apache CXF Reflected XSS in the services listing page via the styleSheetPath"
     },
     {
-      "id": "CVE-2022-44384",
-      "now": 0.32525,
-      "prev": 0.07205,
-      "delta": 0.2532,
-      "name": "An arbitrary file upload vulnerability in rconfig v3.9.6 allows attackers to execute arbitrary code via a craf"
+      "id": "CVE-2018-25031",
+      "now": 0.65579,
+      "prev": 0.35653,
+      "delta": 0.29926,
+      "name": "Swagger UI 4.1.2 and earlier could allow a remote attacker to conduct spoofing attacks. By persuading a victim"
     },
     {
-      "id": "CVE-2018-10054",
-      "now": 0.81714,
-      "prev": 0.56652,
-      "delta": 0.25062,
-      "name": "H2 1.4.197, as used in Datomic before 0.9.5697 and other products, allows remote code execution because CREATE"
+      "id": "CVE-2019-18889",
+      "now": 0.33247,
+      "prev": 0.03752,
+      "delta": 0.29495,
+      "name": "An issue was discovered in Symfony 3.4.0 through 3.4.34, 4.2.0 through 4.2.11, and 4.3.0 through 4.3.7. Serial"
     },
     {
-      "id": "CVE-2017-9757",
-      "now": 0.61761,
-      "prev": 0.37419,
-      "delta": 0.24342,
-      "name": "IPFire 2.19 has a Remote Command Injection vulnerability in ids.cgi via the OINKCODE parameter, which is misha"
+      "id": "CVE-2007-6388",
+      "now": 0.75891,
+      "prev": 0.4644,
+      "delta": 0.29451,
+      "name": "Cross-site scripting (XSS) vulnerability in mod_status in the Apache HTTP Server 2.2.0 through 2.2.6, 2.0.35 t"
     },
     {
-      "id": "CVE-2015-9263",
-      "now": 0.36399,
-      "prev": 0.13157,
-      "delta": 0.23242,
-      "name": "An issue was discovered in post2file.php in Up.Time Monitoring Station 7.5.0 (build 16) and 7.4.0 (build 13). "
+      "id": "CVE-2019-3403",
+      "now": 0.53593,
+      "prev": 0.24928,
+      "delta": 0.28665,
+      "name": "Atlassian Jira"
     },
     {
-      "id": "CVE-2025-54249",
-      "now": 0.24631,
-      "prev": 0.0215,
-      "delta": 0.22481,
-      "name": "Adobe Experience Manager | Server-Side Request Forgery (SSRF) (CWE-918)"
-    },
-    {
-      "id": "CVE-2018-13818",
-      "now": 0.29097,
-      "prev": 0.06659,
-      "delta": 0.22438,
-      "name": "Twig before 2.4.4 allows Server-Side Template Injection (SSTI) via the search search_key parameter. NOTE: the "
-    },
-    {
-      "id": "CVE-2026-67279",
-      "now": 0.35599,
-      "prev": 0.13542,
-      "delta": 0.22057,
-      "name": "SSH Pre-Authentication Rekey State Bypass in MikroTik RouterOS"
-    },
-    {
-      "id": "CVE-2025-64459",
-      "now": 0.41486,
-      "prev": 0.19496,
-      "delta": 0.2199,
-      "name": "Potential SQL injection via _connector keyword argument in QuerySet and Q objects"
-    },
-    {
-      "id": "CVE-2019-7268",
-      "now": 0.27997,
-      "prev": 0.06477,
-      "delta": 0.2152,
-      "name": "Linear eMerge 50P/5000P devices allow Unauthenticated File Upload."
-    },
-    {
-      "id": "CVE-2017-8541",
-      "now": 0.69589,
-      "prev": 0.4812,
-      "delta": 0.21469,
-      "name": "Microsoft Corporation Malware Protection Engine"
-    },
-    {
-      "id": "CVE-2021-26598",
-      "now": 0.31687,
-      "prev": 0.10528,
-      "delta": 0.21159,
-      "name": "ImpressCMS before 1.4.3 has Incorrect Access Control because include/findusers.php allows access by unauthenti"
-    },
-    {
-      "id": "CVE-2023-49294",
-      "now": 0.94587,
-      "prev": 0.73468,
-      "delta": 0.21119,
-      "name": "Asterisk Path Traversal vulnerability"
-    },
-    {
-      "id": "CVE-2017-8538",
-      "now": 0.70971,
-      "prev": 0.5,
-      "delta": 0.20971,
-      "name": "Microsoft Corporation Malware Protection Engine"
-    },
-    {
-      "id": "CVE-2019-19492",
-      "now": 0.85921,
-      "prev": 0.65181,
-      "delta": 0.2074,
-      "name": "FreeSWITCH 1.6.10 through 1.10.1 has a default password in event_socket.conf.xml."
+      "id": "CVE-2019-11248",
+      "now": 0.7506,
+      "prev": 0.46581,
+      "delta": 0.28479,
+      "name": "Kubernetes kubelet exposes /debug/pprof info on healthz port"
     }
   ],
   "newly_high": [
     {
-      "id": "CVE-2026-136858",
-      "now": 0.685,
-      "prev": 0.01662,
-      "delta": 0.66838,
-      "name": "JetBrains TeamCity"
+      "id": "CVE-2026-105519",
+      "now": 0.9918,
+      "prev": 0.09476,
+      "delta": 0.89704,
+      "name": "Microsoft Internet Information Services Remote Code Execution Vulnerability"
+    },
+    {
+      "id": "CVE-2026-145705",
+      "now": 0.79043,
+      "prev": 0.12928,
+      "delta": 0.66115,
+      "name": "Windows HTTP.sys Information Disclosure Vulnerability"
     },
     {
       "id": "CVE-2026-123903",
@@ -231,11 +238,11 @@
       "name": "vCenter authentication-bypass vulnerability"
     },
     {
-      "id": "CVE-2026-145705",
-      "now": 0.74583,
-      "prev": 0.10903,
-      "delta": 0.6368,
-      "name": "Windows HTTP.sys Information Disclosure Vulnerability"
+      "id": "CVE-2019-14241",
+      "now": 0.7024,
+      "prev": 0.07397,
+      "delta": 0.62843,
+      "name": "HAProxy through 2.0.2 allows attackers to cause a denial of service (ha_panic) via vectors related to htx_mana"
     },
     {
       "id": "CVE-2026-132165",
@@ -245,6 +252,13 @@
       "name": "Drupal core - Highly critical - Remote code execution - SA-CORE-2026-017"
     },
     {
+      "id": "CVE-2026-136858",
+      "now": 0.685,
+      "prev": 0.10789,
+      "delta": 0.57711,
+      "name": "JetBrains TeamCity"
+    },
+    {
       "id": "CVE-2026-140097",
       "now": 0.59478,
       "prev": 0.0233,
@@ -252,130 +266,165 @@
       "name": "Vite: Remote code execution using `__vite-browser-external` virtual module"
     },
     {
-      "id": "CVE-2015-2294",
-      "now": 0.61808,
-      "prev": 0.24009,
-      "delta": 0.37799,
-      "name": "Multiple cross-site scripting (XSS) vulnerabilities in the WebGUI in pfSense before 2.2.1 allow remote attacke"
+      "id": "CVE-2026-142383",
+      "now": 0.58129,
+      "prev": 0.02273,
+      "delta": 0.55856,
+      "name": "Fortinet FortiWeb"
     },
     {
-      "id": "CVE-2019-9848",
-      "now": 0.65998,
-      "prev": 0.2866,
-      "delta": 0.37338,
-      "name": "Document Foundation LibreOffice"
+      "id": "CVE-2018-14773",
+      "now": 0.55631,
+      "prev": 0.0622,
+      "delta": 0.49411,
+      "name": "An issue was discovered in Http Foundation in Symfony 2.7.0 through 2.7.48, 2.8.0 through 2.8.43, 3.3.0 throug"
     },
     {
-      "id": "CVE-2019-1936",
-      "now": 0.75139,
-      "prev": 0.39475,
-      "delta": 0.35664,
-      "name": "Cisco Integrated Management Controller Supervisor, Cisco UCS Director, and Cisco UCS Direc"
+      "id": "CVE-2020-11100",
+      "now": 0.61593,
+      "prev": 0.12967,
+      "delta": 0.48626,
+      "name": "In hpack_dht_insert in hpack-tbl.c in the HPACK decoder in HAProxy 1.8 through 2.x before 2.1.4, a remote atta"
+    },
+    {
+      "id": "CVE-2015-5311",
+      "now": 0.67456,
+      "prev": 0.20788,
+      "delta": 0.46668,
+      "name": "PowerDNS (aka pdns) Authoritative Server 3.4.4 before 3.4.7 allows remote attackers to cause a denial of servi"
+    },
+    {
+      "id": "CVE-2017-13089",
+      "now": 0.79855,
+      "prev": 0.33271,
+      "delta": 0.46584,
+      "name": "GNU Wget: stack overflow in HTTP protocol handling"
+    },
+    {
+      "id": "CVE-2019-11542",
+      "now": 0.6559,
+      "prev": 0.2578,
+      "delta": 0.3981,
+      "name": "In Pulse Secure Pulse Connect Secure version 9.0RX before 9.0R3.4, 8.3RX before 8.3R7.1, 8.2RX before 8.2R12.1"
+    },
+    {
+      "id": "CVE-2021-22901",
+      "now": 0.63477,
+      "prev": 0.2429,
+      "delta": 0.39187,
+      "name": "https://github.com/curl/curl"
+    },
+    {
+      "id": "CVE-2021-33037",
+      "now": 0.73849,
+      "prev": 0.34774,
+      "delta": 0.39075,
+      "name": "Incorrect Transfer-Encoding handling with HTTP/1.0"
+    },
+    {
+      "id": "CVE-2017-7546",
+      "now": 0.61566,
+      "prev": 0.22557,
+      "delta": 0.39009,
+      "name": "PostgreSQL postgresql"
+    },
+    {
+      "id": "CVE-2021-28966",
+      "now": 0.58039,
+      "prev": 0.19372,
+      "delta": 0.38667,
+      "name": "In Ruby through 3.0 on Windows, a remote attacker can submit a crafted path when a Web application handles a p"
+    },
+    {
+      "id": "CVE-2017-15120",
+      "now": 0.50118,
+      "prev": 0.12954,
+      "delta": 0.37164,
+      "name": "PowerDNS pdns-recursor"
     },
     {
       "id": "CVE-2026-94127",
       "now": 0.66638,
-      "prev": 0.34676,
-      "delta": 0.31962,
+      "prev": 0.32917,
+      "delta": 0.33721,
       "name": "BIG-IP APM OAuth vulnerability"
     },
     {
-      "id": "CVE-2010-5330",
-      "now": 0.69354,
-      "prev": 0.38161,
-      "delta": 0.31193,
-      "name": "On certain Ubiquiti devices, Command Injection exists via a GET request to stainfo.cgi (aka Show AP info) beca"
+      "id": "CVE-2019-8442",
+      "now": 0.59832,
+      "prev": 0.2734,
+      "delta": 0.32492,
+      "name": "Atlassian Jira"
     },
     {
-      "id": "CVE-2017-9757",
-      "now": 0.61761,
-      "prev": 0.37419,
-      "delta": 0.24342,
-      "name": "IPFire 2.19 has a Remote Command Injection vulnerability in ids.cgi via the OINKCODE parameter, which is misha"
+      "id": "CVE-2017-7529",
+      "now": 0.70778,
+      "prev": 0.39128,
+      "delta": 0.3165,
+      "name": "nginx nginx"
     },
     {
-      "id": "CVE-2017-8541",
-      "now": 0.69589,
-      "prev": 0.4812,
-      "delta": 0.21469,
-      "name": "Microsoft Corporation Malware Protection Engine"
+      "id": "CVE-2018-25031",
+      "now": 0.65579,
+      "prev": 0.35653,
+      "delta": 0.29926,
+      "name": "Swagger UI 4.1.2 and earlier could allow a remote attacker to conduct spoofing attacks. By persuading a victim"
     },
     {
-      "id": "CVE-2014-3515",
-      "now": 0.50051,
-      "prev": 0.30128,
-      "delta": 0.19923,
-      "name": "The SPL component in PHP before 5.4.30 and 5.5.x before 5.5.14 incorrectly anticipates that certain data struc"
+      "id": "CVE-2007-6388",
+      "now": 0.75891,
+      "prev": 0.4644,
+      "delta": 0.29451,
+      "name": "Cross-site scripting (XSS) vulnerability in mod_status in the Apache HTTP Server 2.2.0 through 2.2.6, 2.0.35 t"
     },
     {
-      "id": "CVE-2009-1551",
-      "now": 0.52766,
-      "prev": 0.36598,
-      "delta": 0.16168,
-      "name": "Multiple PHP remote file inclusion vulnerabilities in Qt quickteam 2 allow remote attackers to execute arbitra"
+      "id": "CVE-2019-3403",
+      "now": 0.53593,
+      "prev": 0.24928,
+      "delta": 0.28665,
+      "name": "Atlassian Jira"
     },
     {
-      "id": "CVE-2018-20841",
-      "now": 0.59927,
-      "prev": 0.48182,
-      "delta": 0.11745,
-      "name": "HooToo TripMate Titan HT-TM05 and HT-05 routers with firmware 2.000.022 and 2.000.082 allow remote command exe"
+      "id": "CVE-2019-11248",
+      "now": 0.7506,
+      "prev": 0.46581,
+      "delta": 0.28479,
+      "name": "Kubernetes kubelet exposes /debug/pprof info on healthz port"
     },
     {
-      "id": "CVE-2019-18952",
-      "now": 0.53613,
-      "prev": 0.43454,
-      "delta": 0.10159,
-      "name": "SibSoft Xfilesharing through 2.5.1 allows cgi-bin/up.cgi arbitrary file upload. This can be combined with CVE-"
+      "id": "CVE-2016-0957",
+      "now": 0.51054,
+      "prev": 0.22837,
+      "delta": 0.28217,
+      "name": "Dispatcher before 4.1.5 in Adobe Experience Manager 5.6.1, 6.0.0, and 6.1.0 does not properly implement a URL "
     },
     {
-      "id": "CVE-2026-4408",
-      "now": 0.56401,
-      "prev": 0.46926,
-      "delta": 0.09475,
-      "name": "Samba: remote code execution in samr"
+      "id": "CVE-2021-44703",
+      "now": 0.5837,
+      "prev": 0.30397,
+      "delta": 0.27973,
+      "name": "Adobe Acrobat Pro DC Stack Overflow Vulnerability Arbitrary code execution"
     },
     {
-      "id": "CVE-2023-31546",
-      "now": 0.53635,
-      "prev": 0.49362,
-      "delta": 0.04273,
-      "name": "Cross Site Scripting (XSS) vulnerability in DedeBIZ v6.0.3 allows attackers to run arbitrary code via the sear"
+      "id": "CVE-2011-3389",
+      "now": 0.73327,
+      "prev": 0.45666,
+      "delta": 0.27661,
+      "name": "The SSL protocol, as used in certain configurations in Microsoft Windows and Microsoft Internet Explorer, Mozi"
     },
     {
-      "id": "CVE-2022-46689",
-      "now": 0.53018,
-      "prev": 0.49435,
-      "delta": 0.03583,
-      "name": "Apple macOS"
+      "id": "CVE-2019-17571",
+      "now": 0.6906,
+      "prev": 0.41832,
+      "delta": 0.27228,
+      "name": "Apache Software Foundation Log4j"
     },
     {
-      "id": "CVE-2025-7083",
-      "now": 0.51571,
-      "prev": 0.49029,
-      "delta": 0.02542,
-      "name": "Belkin F9K1122 webs mp os command injection"
-    },
-    {
-      "id": "CVE-2022-31629",
-      "now": 0.51138,
-      "prev": 0.49569,
-      "delta": 0.01569,
-      "name": "$_COOKIE names string replacement (. -> _): cookie integrity vulnerabilities"
-    },
-    {
-      "id": "CVE-2023-36756",
-      "now": 0.5014,
-      "prev": 0.49192,
-      "delta": 0.00948,
-      "name": "Microsoft Exchange Server Remote Code Execution Vulnerability"
-    },
-    {
-      "id": "CVE-2021-21342",
-      "now": 0.50403,
-      "prev": 0.4999,
-      "delta": 0.00413,
-      "name": "A Server-Side Forgery Request can be activated unmarshalling with XStream to access data s"
+      "id": "CVE-2020-14179",
+      "now": 0.76042,
+      "prev": 0.49761,
+      "delta": 0.26281,
+      "name": "Atlassian Jira Server"
     }
   ]
 }
