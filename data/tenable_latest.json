@@ -1,784 +1,665 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "source": "Tenable newest-plugins RSS",
   "source_url": "https://www.tenable.com/plugins",
   "attribution": "Plugin metadata (c) Tenable, Inc. Syndicated from the public RSS feed; see each link for full details.",
   "count": 60,
   "items": [
     {
-      "id": "609239",
-      "title": "AlmaLinux 8 : php:7.4 (ALSA-2026:118125)",
-      "severity": "Critical",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609239",
-      "cves": [
-        "CVE-2024-8928",
-        "CVE-2026-128988",
-        "CVE-2026-150387",
-        "CVE-2026-150630",
-        "CVE-2026-150690",
-        "CVE-2026-150728",
-        "CVE-2026-151055",
-        "CVE-2026-151056",
-        "CVE-2026-151070",
-        "CVE-2026-151083",
-        "CVE-2026-151113"
-      ]
-    },
-    {
-      "id": "609238",
-      "title": "AlmaLinux 8 : nodejs:22 (ALSA-2026:117818)",
+      "id": "609718",
+      "title": "Debian dla-4995 : expat - security update",
       "severity": "High",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609238",
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609718",
       "cves": [
-        "CVE-2026-143941",
-        "CVE-2026-143942",
-        "CVE-2026-143943",
-        "CVE-2026-143948"
+        "CVE-2026-113351",
+        "CVE-2026-115506",
+        "CVE-2026-117610",
+        "CVE-2026-118370",
+        "CVE-2026-124317",
+        "CVE-2026-128241",
+        "CVE-2026-134703",
+        "CVE-2026-137992",
+        "CVE-2026-141595",
+        "CVE-2026-141596",
+        "CVE-2026-41080",
+        "CVE-2026-7210"
       ]
     },
     {
-      "id": "609237",
-      "title": "AlmaLinux 9 : php:8.3 (ALSA-2026:118121)",
+      "id": "609717",
+      "title": "Rocky Linux 9.2 [CIQ] Security Update: ghostscript / ghostscript-doc / ghostscript-gtk / etc Multiple Vulnerabilities (ciqsa-2026_2174)",
       "severity": "Critical",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609237",
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609717",
       "cves": [
-        "CVE-2024-8928",
-        "CVE-2026-128988",
-        "CVE-2026-150387",
-        "CVE-2026-150690",
-        "CVE-2026-150691",
-        "CVE-2026-150728",
-        "CVE-2026-150739",
-        "CVE-2026-151055",
-        "CVE-2026-151056",
-        "CVE-2026-151070",
-        "CVE-2026-151083"
+        "CVE-2026-101258",
+        "CVE-2026-103226",
+        "CVE-2026-125396",
+        "CVE-2026-39919"
       ]
     },
     {
-      "id": "609236",
-      "title": "AlmaLinux 8 : perl-libwww-perl:6.34 (ALSA-2026:117816)",
+      "id": "609716",
+      "title": "Rocky Linux 10.2 [CIQ] Security Update: cockpit / cockpit-bridge / cockpit-doc / cockpit-packagekit / etc (ciqsa-2026_2170)",
       "severity": "High",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609236",
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609716",
       "cves": [
-        "CVE-2026-14741"
+        "CVE-2026-91150"
       ]
     },
     {
-      "id": "609235",
-      "title": "AlmaLinux 10 : php (ALSA-2026:118123)",
+      "id": "609715",
+      "title": "Rocky Linux 9.6 [CIQ] Security Update: python3-unbound / unbound / unbound-devel / unbound-dracut / etc Multiple Vulnerabilities (ciqsa-2026_2171)",
       "severity": "Critical",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609235",
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609715",
       "cves": [
-        "CVE-2024-8928",
-        "CVE-2026-128988",
-        "CVE-2026-150387",
-        "CVE-2026-150690",
-        "CVE-2026-150691",
-        "CVE-2026-150728",
-        "CVE-2026-150739",
-        "CVE-2026-151055",
-        "CVE-2026-151056",
-        "CVE-2026-151070",
-        "CVE-2026-151083"
+        "CVE-2026-129515",
+        "CVE-2026-82717"
       ]
     },
     {
-      "id": "609234",
-      "title": "AlmaLinux 10 : kernel (ALSA-2026:117766)",
-      "severity": "Critical",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609234",
+      "id": "609714",
+      "title": "Rocky Linux 9.6 [CIQ] Security Update: qemu-guest-agent / qemu-img / qemu-kvm / qemu-kvm-audio-pa / etc (ciqsa-2026_2175)",
+      "severity": "High",
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609714",
       "cves": [
-        "CVE-2026-138814",
-        "CVE-2026-139361",
-        "CVE-2026-139388",
-        "CVE-2026-139400",
-        "CVE-2026-139479",
-        "CVE-2026-142836",
-        "CVE-2026-142903",
-        "CVE-2026-142910",
-        "CVE-2026-142913",
-        "CVE-2026-143204",
-        "CVE-2026-143273",
-        "CVE-2026-143332",
-        "CVE-2026-143335",
-        "CVE-2026-143450",
-        "CVE-2026-143483",
-        "CVE-2026-143511",
-        "CVE-2026-143514",
-        "CVE-2026-143528",
-        "CVE-2026-143533",
-        "CVE-2026-143638",
-        "CVE-2026-143732",
-        "CVE-2026-145913",
-        "CVE-2026-72095",
-        "CVE-2026-72449",
-        "CVE-2026-74394",
-        "CVE-2026-74440",
-        "CVE-2026-74481",
-        "CVE-2026-74503",
-        "CVE-2026-74611",
-        "CVE-2026-80700",
-        "CVE-2026-80702",
-        "CVE-2026-80716",
-        "CVE-2026-80852",
-        "CVE-2026-80909",
-        "CVE-2026-89532",
-        "CVE-2026-89548",
-        "CVE-2026-89660",
-        "CVE-2026-89662",
-        "CVE-2026-89664",
-        "CVE-2026-89703",
-        "CVE-2026-89705",
-        "CVE-2026-89801",
-        "CVE-2026-89803",
-        "CVE-2026-90037",
-        "CVE-2026-90104",
-        "CVE-2026-90151",
-        "CVE-2026-90240",
-        "CVE-2026-90244",
-        "CVE-2026-90294",
-        "CVE-2026-90413",
-        "CVE-2026-90414",
-        "CVE-2026-99013",
-        "CVE-2026-99148",
-        "CVE-2026-99568",
-        "CVE-2026-99586",
-        "CVE-2026-99591"
+        "CVE-2026-5763"
       ]
     },
     {
-      "id": "609233",
-      "title": "AlmaLinux 8 : cockpit-appstream (ALSA-2026:116485)",
+      "id": "609713",
+      "title": "Rocky Linux 9.6 [CIQ] Security Update: rsyslog / rsyslog-crypto / rsyslog-doc / rsyslog-elasticsearch / etc (ciqsa-2026_2173)",
+      "severity": "High",
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609713",
+      "cves": [
+        "CVE-2026-92709"
+      ]
+    },
+    {
+      "id": "609712",
+      "title": "Rocky Linux 9.2 [CIQ] Security Update: mod_auth_openidc (ciqsa-2026_2172)",
+      "severity": "High",
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609712",
+      "cves": [
+        "CVE-2025-31492"
+      ]
+    },
+    {
+      "id": "609711",
+      "title": "Rocky Linux 10.2 [CIQ] Security Update: curl / libcurl / libcurl-devel / libcurl-minimal Multiple Vulnerabilities (ciqsa-2026_2165)",
       "severity": "Medium",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609233",
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609711",
       "cves": [
-        "CVE-2026-113495"
+        "CVE-2026-10536",
+        "CVE-2026-6253",
+        "CVE-2026-6429",
+        "CVE-2026-7168",
+        "CVE-2026-8924"
       ]
     },
     {
-      "id": "609232",
-      "title": "AlmaLinux 8 : kernel (ALSA-2026:117012)",
-      "severity": "Critical",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609232",
+      "id": "609710",
+      "title": "Rocky Linux 8.6 [CIQ] Security Update: bpftool / kernel / kernel-abi-stablelists / kernel-core / etc Multiple Vulnerabilities (ciqsa-2026_2166)",
+      "severity": "High",
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609710",
       "cves": [
-        "CVE-2023-52935",
-        "CVE-2026-139388",
-        "CVE-2026-139788",
-        "CVE-2026-142836",
-        "CVE-2026-142903",
-        "CVE-2026-142910",
-        "CVE-2026-142913",
-        "CVE-2026-143254",
-        "CVE-2026-143273",
-        "CVE-2026-143483",
-        "CVE-2026-143514",
-        "CVE-2026-143528",
         "CVE-2026-143532",
-        "CVE-2026-143533",
-        "CVE-2026-72301",
-        "CVE-2026-72449",
-        "CVE-2026-80702",
-        "CVE-2026-80716",
-        "CVE-2026-80909",
-        "CVE-2026-89532",
-        "CVE-2026-89548",
-        "CVE-2026-89580",
-        "CVE-2026-89636",
-        "CVE-2026-89662",
-        "CVE-2026-89803",
-        "CVE-2026-90037",
-        "CVE-2026-90104",
-        "CVE-2026-90151",
-        "CVE-2026-97991",
-        "CVE-2026-98174",
-        "CVE-2026-98175"
+        "CVE-2026-43020",
+        "CVE-2026-52910",
+        "CVE-2026-53254",
+        "CVE-2026-72083"
       ]
     },
     {
-      "id": "609231",
-      "title": "AlmaLinux 8 : freerdp (ALSA-2026:116917)",
+      "id": "609709",
+      "title": "Rocky Linux 9.6 [CIQ] Security Update: aspnetcore-runtime-9.0 / aspnetcore-runtime-dbg-9.0 / etc Multiple Vulnerabilities (ciqsa-2026_2164)",
       "severity": "High",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609231",
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609709",
       "cves": [
-        "CVE-2026-137459"
+        "CVE-2026-69806",
+        "CVE-2026-70159",
+        "CVE-2026-70186",
+        "CVE-2026-84008",
+        "CVE-2026-96958"
       ]
     },
     {
-      "id": "609230",
-      "title": "Ubuntu 14.04 LTS / 16.04 LTS / 18.04 LTS / 20.04 LTS / 22.04 LTS / 24.04 LTS / 26.04 LTS : samba vulnerabilities (USN-9885-1)",
+      "id": "609708",
+      "title": "Amazon Linux 2023 : aws-nitro-enclaves-cli, aws-nitro-enclaves-cli-devel, aws-nitro-enclaves-cli-integration-tests (ALAS2023-2026-3651)",
       "severity": "High",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609230",
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609708",
       "cves": [
-        "CVE-2016-2124",
-        "CVE-2018-14628",
-        "CVE-2019-14902",
-        "CVE-2019-14907",
-        "CVE-2020-25722",
-        "CVE-2021-3670",
-        "CVE-2021-3671",
-        "CVE-2021-43566",
-        "CVE-2022-1615",
-        "CVE-2022-2127",
-        "CVE-2022-32742",
-        "CVE-2022-32744",
-        "CVE-2023-0922",
-        "CVE-2023-4091",
-        "CVE-2023-4154",
-        "CVE-2023-42669",
-        "CVE-2026-110538",
-        "CVE-2026-120375",
-        "CVE-2026-120378",
-        "CVE-2026-120972",
-        "CVE-2026-125627",
-        "CVE-2026-125628",
-        "CVE-2026-125632",
-        "CVE-2026-125636",
-        "CVE-2026-126983",
-        "CVE-2026-135111",
-        "CVE-2026-135112",
-        "CVE-2026-135113",
-        "CVE-2026-135115",
-        "CVE-2026-142144",
-        "CVE-2026-142145",
-        "CVE-2026-142146",
-        "CVE-2026-142147",
-        "CVE-2026-142149",
-        "CVE-2026-151236",
-        "CVE-2026-154252",
-        "CVE-2026-154253",
-        "CVE-2026-154254",
-        "CVE-2026-15779",
-        "CVE-2026-58216",
-        "CVE-2026-58218",
-        "CVE-2026-58221",
-        "CVE-2026-58222",
-        "CVE-2026-58224",
-        "CVE-2026-6949"
+        "CVE-2026-123570",
+        "CVE-2026-123608"
       ]
     },
     {
-      "id": "609229",
-      "title": "Ubuntu 14.04 LTS / 16.04 LTS / 18.04 LTS / 20.04 LTS / 22.04 LTS / 24.04 LTS / 26.04 LTS / 26.10 : perl vulnerabilities (USN-9884-1)",
+      "id": "609707",
+      "title": "Amazon Linux 2023 : tomcat10, tomcat10-admin-webapps, tomcat10-el-5.0-api (ALAS2023-2026-3663)",
       "severity": "Critical",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609229",
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609707",
       "cves": [
-        "CVE-2017-20230",
-        "CVE-2025-40909",
-        "CVE-2026-139841",
-        "CVE-2026-139842",
-        "CVE-2026-139843",
-        "CVE-2026-139845",
-        "CVE-2026-148636",
-        "CVE-2026-151128",
-        "CVE-2026-151129",
-        "CVE-2026-15534",
-        "CVE-2026-40558"
+        "CVE-2026-118580",
+        "CVE-2026-133325",
+        "CVE-2026-135902"
       ]
     },
     {
-      "id": "609228",
-      "title": "Ubuntu 14.04 LTS / 16.04 LTS / 18.04 LTS / 20.04 LTS / 22.04 LTS / 24.04 LTS : talloc vulnerability (USN-9881-1)",
+      "id": "609706",
+      "title": "Amazon Linux 2023 : skopeo, skopeo-tests (ALAS2023-2026-3665)",
+      "severity": "Low",
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609706",
+      "cves": [
+        "CVE-2026-111361"
+      ]
+    },
+    {
+      "id": "609705",
+      "title": "Amazon Linux 2023 : postgresql-odbc, postgresql-odbc-tests (ALAS2023-2026-3654)",
+      "severity": "High",
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609705",
+      "cves": [
+        "CVE-2026-136500",
+        "CVE-2026-136501",
+        "CVE-2026-136502",
+        "CVE-2026-136506",
+        "CVE-2026-136507",
+        "CVE-2026-136514",
+        "CVE-2026-149018",
+        "CVE-2026-149019",
+        "CVE-2026-149020"
+      ]
+    },
+    {
+      "id": "609704",
+      "title": "Amazon Linux 2023 : kernel, kernel-devel, kernel-headers (ALAS2023-2026-3658)",
+      "severity": "High",
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609704",
+      "cves": [
+        "CVE-2026-145930"
+      ]
+    },
+    {
+      "id": "609703",
+      "title": "Amazon Linux 2023 : aspnetcore-runtime-10.0, aspnetcore-runtime-dbg-10.0, aspnetcore-targeting-pack-10.0 (ALAS2023-2026-3652)",
+      "severity": "High",
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609703",
+      "cves": [
+        "CVE-2026-128145",
+        "CVE-2026-133284",
+        "CVE-2026-133285",
+        "CVE-2026-133289",
+        "CVE-2026-133290",
+        "CVE-2026-133291",
+        "CVE-2026-133296",
+        "CVE-2026-133297",
+        "CVE-2026-133298",
+        "CVE-2026-133299",
+        "CVE-2026-133301",
+        "CVE-2026-136567",
+        "CVE-2026-136568",
+        "CVE-2026-136570",
+        "CVE-2026-136581"
+      ]
+    },
+    {
+      "id": "609702",
+      "title": "Amazon Linux 2023 : kernel6.18, kernel6.18-devel, kernel6.18-headers (ALAS2023-2026-3661)",
+      "severity": "High",
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609702",
+      "cves": [
+        "CVE-2026-145930"
+      ]
+    },
+    {
+      "id": "609701",
+      "title": "Amazon Linux 2023 : buildah (ALAS2023-2026-3664)",
+      "severity": "Low",
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609701",
+      "cves": [
+        "CVE-2026-111361"
+      ]
+    },
+    {
+      "id": "609700",
+      "title": "Amazon Linux 2023 : tomcat9, tomcat9-admin-webapps, tomcat9-el-3.0-api (ALAS2023-2026-3662)",
       "severity": "Critical",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609228",
-      "cves": []
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609700",
+      "cves": [
+        "CVE-2026-118580",
+        "CVE-2026-133325",
+        "CVE-2026-135902"
+      ]
     },
     {
-      "id": "609227",
-      "title": "Ubuntu 24.04 LTS / 26.04 LTS / 26.10 : dotnet10, dotnet11 vulnerabilities (USN-9786-1)",
+      "id": "609699",
+      "title": "Amazon Linux 2023 : expat, expat-devel, expat-static (ALAS2023-2026-3657)",
       "severity": "High",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609227",
-      "cves": []
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609699",
+      "cves": [
+        "CVE-2026-141596"
+      ]
     },
     {
-      "id": "609226",
-      "title": "Ubuntu 14.04 LTS / 16.04 LTS / 18.04 LTS : ldb vulnerability (USN-9882-1)",
-      "severity": "Medium",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609226",
-      "cves": []
-    },
-    {
-      "id": "609225",
-      "title": "Ubuntu 22.04 LTS / 24.04 LTS : openexr vulnerability (USN-9883-1)",
+      "id": "609698",
+      "title": "Amazon Linux 2023 : freerdp, freerdp-devel, freerdp-libs (ALAS2023-2026-3655)",
       "severity": "Low",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609225",
-      "cves": []
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609698",
+      "cves": [
+        "CVE-2026-146593",
+        "CVE-2026-146594"
+      ]
     },
     {
-      "id": "609224",
-      "title": "Ubuntu 14.04 LTS / 16.04 LTS / 18.04 LTS / 20.04 LTS / 22.04 LTS / 24.04 LTS / 26.04 LTS / 26.10 : curl vulnerabilities (USN-9886-1)",
+      "id": "609697",
+      "title": "Amazon Linux 2023 : crit, criu, criu-devel (ALAS2023-2026-3659)",
+      "severity": "High",
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609697",
+      "cves": [
+        "CVE-2026-119614"
+      ]
+    },
+    {
+      "id": "609696",
+      "title": "Amazon Linux 2023 : nodejs26, nodejs26-devel, nodejs26-full-i18n (ALAS2023-2026-3666)",
       "severity": "Critical",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609224",
-      "cves": [
-        "CVE-2026-111480",
-        "CVE-2026-111481",
-        "CVE-2026-111482",
-        "CVE-2026-111878",
-        "CVE-2026-111950",
-        "CVE-2026-111951",
-        "CVE-2026-111952",
-        "CVE-2026-111954",
-        "CVE-2026-124333",
-        "CVE-2026-124334",
-        "CVE-2026-125700",
-        "CVE-2026-8926"
-      ]
-    },
-    {
-      "id": "609221",
-      "title": "Wireshark 5.0.x < 5.0.1 / 4.6.x < 4.6.11 Multiple Vulnerabilities (macOS)",
-      "severity": "High",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609221",
-      "cves": [
-        "CVE-2026-152831",
-        "CVE-2026-152832"
-      ]
-    },
-    {
-      "id": "609220",
-      "title": "Wireshark 5.0.x < 5.0.1 / 4.6.x < 4.6.11 Multiple Vulnerabilities",
-      "severity": "High",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609220",
-      "cves": [
-        "CVE-2026-152831",
-        "CVE-2026-152832",
-        "CVE-2026-153957"
-      ]
-    },
-    {
-      "id": "609218",
-      "title": "ONLYOFFICE Document Server < 5.6.3 Path Traversal / RCE (CVE-2021-3199)",
-      "severity": "Critical",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609218",
-      "cves": [
-        "CVE-2021-3199"
-      ]
-    },
-    {
-      "id": "609217",
-      "title": "Azure Linux 3.0 Security Update: dbus (CVE-2026-143951)",
-      "severity": "High",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609217",
-      "cves": [
-        "CVE-2026-143951"
-      ]
-    },
-    {
-      "id": "609216",
-      "title": "Azure Linux 3.0 Security Update: nginx (CVE-2026-141138)",
-      "severity": "Medium",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609216",
-      "cves": [
-        "CVE-2026-141138"
-      ]
-    },
-    {
-      "id": "609215",
-      "title": "Azure Linux 3.0 Security Update: rubygem-addressable (CVE-2026-141536)",
-      "severity": "Low",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609215",
-      "cves": [
-        "CVE-2026-141536"
-      ]
-    },
-    {
-      "id": "609214",
-      "title": "Azure Linux 3.0 Security Update: rubygem-addressable (CVE-2026-141528)",
-      "severity": "Medium",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609214",
-      "cves": [
-        "CVE-2026-141528"
-      ]
-    },
-    {
-      "id": "609213",
-      "title": "Azure Linux 3.0 Security Update: nginx (CVE-2026-141128)",
-      "severity": "Medium",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609213",
-      "cves": [
-        "CVE-2026-141128"
-      ]
-    },
-    {
-      "id": "609212",
-      "title": "Azure Linux 3.0 Security Update: syslinux (CVE-2026-147166)",
-      "severity": "High",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609212",
-      "cves": [
-        "CVE-2026-147166"
-      ]
-    },
-    {
-      "id": "609211",
-      "title": "Azure Linux 3.0 Security Update: cloud-provider-kubevirt / containerized-data-importer / coredns / cri-tools / docker-cli / docker-compose / flannel / influxdb / jx / kube-vip-cloud-provider / kubernetes / kubevirt / kubevirt-openvmm / moby-containerd-cc / multus / packer / prometheus-node-exporter / vitess (CVE-2026-97044)",
-      "severity": "High",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609211",
-      "cves": [
-        "CVE-2026-97044"
-      ]
-    },
-    {
-      "id": "609210",
-      "title": "Azure Linux 3.0 Security Update: rubygem-addressable (CVE-2026-141535)",
-      "severity": "Low",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609210",
-      "cves": [
-        "CVE-2026-141535"
-      ]
-    },
-    {
-      "id": "609209",
-      "title": "Azure Linux 3.0 Security Update: nginx (CVE-2026-137663)",
-      "severity": "Medium",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609209",
-      "cves": [
-        "CVE-2026-137663"
-      ]
-    },
-    {
-      "id": "609208",
-      "title": "Azure Linux 3.0 Security Update: rubygem-addressable (CVE-2026-141537)",
-      "severity": "Low",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609208",
-      "cves": [
-        "CVE-2026-141537"
-      ]
-    },
-    {
-      "id": "609207",
-      "title": "Azure Linux 3.0 Security Update: rubygem-addressable (CVE-2026-141530)",
-      "severity": "Low",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609207",
-      "cves": [
-        "CVE-2026-141530"
-      ]
-    },
-    {
-      "id": "609206",
-      "title": "Azure Linux 3.0 Security Update: rubygem-addressable (CVE-2026-141539)",
-      "severity": "Medium",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609206",
-      "cves": [
-        "CVE-2026-141539"
-      ]
-    },
-    {
-      "id": "609205",
-      "title": "Azure Linux 3.0 Security Update: rubygem-addressable (CVE-2026-141529)",
-      "severity": "Low",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609205",
-      "cves": [
-        "CVE-2026-141529"
-      ]
-    },
-    {
-      "id": "609204",
-      "title": "Azure Linux 3.0 Security Update: rubygem-addressable (CVE-2026-141532)",
-      "severity": "Low",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609204",
-      "cves": [
-        "CVE-2026-141532"
-      ]
-    },
-    {
-      "id": "609203",
-      "title": "Azure Linux 3.0 Security Update: rubygem-addressable (CVE-2026-141538)",
-      "severity": "Medium",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609203",
-      "cves": [
-        "CVE-2026-141538"
-      ]
-    },
-    {
-      "id": "609202",
-      "title": "Azure Linux 3.0 Security Update: rubygem-addressable (CVE-2026-141527)",
-      "severity": "Medium",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609202",
-      "cves": [
-        "CVE-2026-141527"
-      ]
-    },
-    {
-      "id": "609201",
-      "title": "Azure Linux 3.0 Security Update: rubygem-addressable (CVE-2026-141525)",
-      "severity": "Medium",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609201",
-      "cves": [
-        "CVE-2026-141525"
-      ]
-    },
-    {
-      "id": "609200",
-      "title": "Azure Linux 3.0 Security Update: dbus (CVE-2026-143952)",
-      "severity": "Medium",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609200",
-      "cves": [
-        "CVE-2026-143952"
-      ]
-    },
-    {
-      "id": "609199",
-      "title": "Azure Linux 3.0 Security Update: rubygem-addressable (CVE-2026-141526)",
-      "severity": "Medium",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609199",
-      "cves": [
-        "CVE-2026-141526"
-      ]
-    },
-    {
-      "id": "609198",
-      "title": "Azure Linux 3.0 Security Update: nginx (CVE-2026-141135)",
-      "severity": "Medium",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609198",
-      "cves": [
-        "CVE-2026-141135"
-      ]
-    },
-    {
-      "id": "609197",
-      "title": "Azure Linux 3.0 Security Update: cloud-provider-kubevirt / containerized-data-importer / coredns / cri-tools / docker-cli / docker-compose / flannel / influxdb / jx / kube-vip-cloud-provider / kubernetes / kubevirt / kubevirt-openvmm / moby-containerd-cc / multus / packer / prometheus-node-exporter / vitess (CVE-2026-97047)",
-      "severity": "High",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609197",
-      "cves": [
-        "CVE-2026-97047"
-      ]
-    },
-    {
-      "id": "609196",
-      "title": "Azure Linux 3.0 Security Update: rubygem-addressable (CVE-2026-141524)",
-      "severity": "Low",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609196",
-      "cves": [
-        "CVE-2026-141524"
-      ]
-    },
-    {
-      "id": "609195",
-      "title": "Azure Linux 3.0 Security Update: rubygem-addressable (CVE-2026-141531)",
-      "severity": "Low",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609195",
-      "cves": [
-        "CVE-2026-141531"
-      ]
-    },
-    {
-      "id": "609194",
-      "title": "Azure Linux 3.0 Security Update: nginx (CVE-2026-141132)",
-      "severity": "Medium",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609194",
-      "cves": [
-        "CVE-2026-141132"
-      ]
-    },
-    {
-      "id": "609193",
-      "title": "Citrix Secure Access < 26.12.1.5 Privilege Escalation (CTX697414)",
-      "severity": "High",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609193",
-      "cves": []
-    },
-    {
-      "id": "609192",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-134926",
-      "severity": "High",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609192",
-      "cves": [
-        "CVE-2026-134926"
-      ]
-    },
-    {
-      "id": "609191",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-153311",
-      "severity": "Medium",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609191",
-      "cves": [
-        "CVE-2026-153311"
-      ]
-    },
-    {
-      "id": "609190",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-155039",
-      "severity": "Medium",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609190",
-      "cves": [
-        "CVE-2026-155039"
-      ]
-    },
-    {
-      "id": "609189",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-118473",
-      "severity": "High",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609189",
-      "cves": [
-        "CVE-2026-118473"
-      ]
-    },
-    {
-      "id": "609188",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-150530",
-      "severity": "Medium",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609188",
-      "cves": [
-        "CVE-2026-150530"
-      ]
-    },
-    {
-      "id": "609187",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-120396",
-      "severity": "Medium",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609187",
-      "cves": [
-        "CVE-2026-120396"
-      ]
-    },
-    {
-      "id": "609186",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-150529",
-      "severity": "High",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609186",
-      "cves": [
-        "CVE-2026-150529"
-      ]
-    },
-    {
-      "id": "609185",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-143945",
-      "severity": "Critical",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609185",
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609696",
       "cves": [
         "CVE-2026-143945"
       ]
     },
     {
-      "id": "609184",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-150523",
-      "severity": "Critical",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609184",
-      "cves": [
-        "CVE-2026-150523"
-      ]
-    },
-    {
-      "id": "609183",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-138587",
+      "id": "609695",
+      "title": "Amazon Linux 2023 : ecs-init (ALAS2023-2026-3653)",
       "severity": "High",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609183",
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609695",
       "cves": [
-        "CVE-2026-138587"
+        "CVE-2026-116591",
+        "CVE-2026-128086",
+        "CVE-2026-135844",
+        "CVE-2026-61801",
+        "CVE-2026-97054"
       ]
     },
     {
-      "id": "609182",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-133529",
+      "id": "609694",
+      "title": "Amazon Linux 2023 : kernel6.12, kernel6.12-devel, kernel6.12-headers (ALAS2023-2026-3660)",
+      "severity": "High",
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609694",
+      "cves": [
+        "CVE-2026-145930"
+      ]
+    },
+    {
+      "id": "609693",
+      "title": "Amazon Linux 2023 : tomcat11, tomcat11-admin-webapps, tomcat11-el-6.0-api (ALAS2023-2026-3656)",
       "severity": "Critical",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609182",
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609693",
       "cves": [
-        "CVE-2026-133529"
+        "CVE-2026-118580",
+        "CVE-2026-135902"
       ]
     },
     {
-      "id": "609181",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-120193",
+      "id": "609692",
+      "title": "Fedora 44 : gosec (2026-a2e1030312)",
+      "severity": "Low",
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609692",
+      "cves": []
+    },
+    {
+      "id": "609690",
+      "title": "Fedora 44 : NetworkManager (2026-d88b9b5b87)",
       "severity": "Medium",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609181",
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609690",
       "cves": [
-        "CVE-2026-120193"
+        "CVE-2026-132787",
+        "CVE-2026-135229"
       ]
     },
     {
-      "id": "609180",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-155041",
-      "severity": "Critical",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609180",
-      "cves": [
-        "CVE-2026-155041"
-      ]
-    },
-    {
-      "id": "609179",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-120393",
+      "id": "609689",
+      "title": "Fedora 44 : shadow-utils (2026-6b1e6c7c9e)",
       "severity": "High",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609179",
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609689",
       "cves": [
-        "CVE-2026-120393"
+        "CVE-2026-150246"
       ]
     },
     {
-      "id": "609178",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-150547",
+      "id": "609685",
+      "title": "Fedora 44 : libcdio (2026-780371af44)",
+      "severity": "Medium",
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609685",
+      "cves": [
+        "CVE-2026-146825"
+      ]
+    },
+    {
+      "id": "609684",
+      "title": "Fedora 44 : rclone (2026-a753e67949)",
       "severity": "High",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609178",
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609684",
+      "cves": []
+    },
+    {
+      "id": "609683",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-92292",
+      "severity": "Critical",
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609683",
       "cves": [
-        "CVE-2026-150547"
+        "CVE-2026-92292"
       ]
     },
     {
-      "id": "609177",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-116373",
-      "severity": "Critical",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/609177",
+      "id": "609682",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-153052",
+      "severity": "High",
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609682",
       "cves": [
-        "CVE-2026-116373"
+        "CVE-2026-153052"
+      ]
+    },
+    {
+      "id": "609681",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-153053",
+      "severity": "Critical",
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609681",
+      "cves": [
+        "CVE-2026-153053"
+      ]
+    },
+    {
+      "id": "609680",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-155335",
+      "severity": "Medium",
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609680",
+      "cves": [
+        "CVE-2026-155335"
+      ]
+    },
+    {
+      "id": "609679",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-153034",
+      "severity": "Critical",
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609679",
+      "cves": [
+        "CVE-2026-153034"
+      ]
+    },
+    {
+      "id": "609678",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-155675",
+      "severity": "Low",
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609678",
+      "cves": [
+        "CVE-2026-155675"
+      ]
+    },
+    {
+      "id": "609677",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-153039",
+      "severity": "High",
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609677",
+      "cves": [
+        "CVE-2026-153039"
+      ]
+    },
+    {
+      "id": "609676",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-153056",
+      "severity": "Critical",
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609676",
+      "cves": [
+        "CVE-2026-153056"
+      ]
+    },
+    {
+      "id": "609675",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-153042",
+      "severity": "Medium",
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609675",
+      "cves": [
+        "CVE-2026-153042"
+      ]
+    },
+    {
+      "id": "609674",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-153030",
+      "severity": "Medium",
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609674",
+      "cves": [
+        "CVE-2026-153030"
+      ]
+    },
+    {
+      "id": "609673",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-153048",
+      "severity": "High",
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609673",
+      "cves": [
+        "CVE-2026-153048"
+      ]
+    },
+    {
+      "id": "609672",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-94555",
+      "severity": "High",
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609672",
+      "cves": [
+        "CVE-2026-94555"
+      ]
+    },
+    {
+      "id": "609671",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-150738",
+      "severity": "High",
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609671",
+      "cves": [
+        "CVE-2026-150738"
+      ]
+    },
+    {
+      "id": "609670",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-153055",
+      "severity": "High",
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609670",
+      "cves": [
+        "CVE-2026-153055"
+      ]
+    },
+    {
+      "id": "609669",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-94556",
+      "severity": "Medium",
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609669",
+      "cves": [
+        "CVE-2026-94556"
+      ]
+    },
+    {
+      "id": "609668",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-153043",
+      "severity": "Medium",
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609668",
+      "cves": [
+        "CVE-2026-153043"
+      ]
+    },
+    {
+      "id": "609667",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-153047",
+      "severity": "Critical",
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609667",
+      "cves": [
+        "CVE-2026-153047"
+      ]
+    },
+    {
+      "id": "609666",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-155794",
+      "severity": "High",
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609666",
+      "cves": [
+        "CVE-2026-155794"
+      ]
+    },
+    {
+      "id": "609665",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-94554",
+      "severity": "High",
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609665",
+      "cves": [
+        "CVE-2026-94554"
+      ]
+    },
+    {
+      "id": "609664",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-150752",
+      "severity": "Critical",
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609664",
+      "cves": [
+        "CVE-2026-150752"
+      ]
+    },
+    {
+      "id": "609663",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-155333",
+      "severity": "Medium",
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609663",
+      "cves": [
+        "CVE-2026-155333"
+      ]
+    },
+    {
+      "id": "609662",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-153033",
+      "severity": "Critical",
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609662",
+      "cves": [
+        "CVE-2026-153033"
+      ]
+    },
+    {
+      "id": "609661",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-153057",
+      "severity": "High",
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609661",
+      "cves": [
+        "CVE-2026-153057"
+      ]
+    },
+    {
+      "id": "609660",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-153054",
+      "severity": "Critical",
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609660",
+      "cves": [
+        "CVE-2026-153054"
+      ]
+    },
+    {
+      "id": "609659",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-153051",
+      "severity": "Critical",
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609659",
+      "cves": [
+        "CVE-2026-153051"
+      ]
+    },
+    {
+      "id": "609658",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-155336",
+      "severity": "Medium",
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609658",
+      "cves": [
+        "CVE-2026-155336"
+      ]
+    },
+    {
+      "id": "609657",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-153049",
+      "severity": "High",
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609657",
+      "cves": [
+        "CVE-2026-153049"
+      ]
+    },
+    {
+      "id": "609656",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-153050",
+      "severity": "Critical",
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609656",
+      "cves": [
+        "CVE-2026-153050"
+      ]
+    },
+    {
+      "id": "609655",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-155337",
+      "severity": "Medium",
+      "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/609655",
+      "cves": [
+        "CVE-2026-155337"
       ]
     }
   ]

@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "source": "FIRST EPSS",
-  "current_date": "2026-12-18",
-  "previous_date": "2026-12-11",
+  "current_date": "2026-12-19",
+  "previous_date": "2026-12-12",
   "risers": [
     {
-      "id": "CVE-2026-105519",
-      "now": 0.9918,
-      "prev": 0.09476,
-      "delta": 0.89704,
-      "name": "Microsoft Internet Information Services Remote Code Execution Vulnerability"
+      "id": "CVE-2026-142383",
+      "now": 0.75921,
+      "prev": 0.02273,
+      "delta": 0.73648,
+      "name": "Fortinet FortiWeb"
     },
     {
       "id": "CVE-2026-145705",
-      "now": 0.79043,
+      "now": 0.80786,
       "prev": 0.12928,
-      "delta": 0.66115,
+      "delta": 0.67858,
       "name": "Windows HTTP.sys Information Disclosure Vulnerability"
     },
     {
@@ -49,16 +49,9 @@
     {
       "id": "CVE-2026-140097",
       "now": 0.59478,
-      "prev": 0.0233,
-      "delta": 0.57148,
+      "prev": 0.04621,
+      "delta": 0.54857,
       "name": "Vite: Remote code execution using `__vite-browser-external` virtual module"
-    },
-    {
-      "id": "CVE-2026-142383",
-      "now": 0.58129,
-      "prev": 0.02273,
-      "delta": 0.55856,
-      "name": "Fortinet FortiWeb"
     },
     {
       "id": "CVE-2018-14773",
@@ -87,6 +80,20 @@
       "prev": 0.33271,
       "delta": 0.46584,
       "name": "GNU Wget: stack overflow in HTTP protocol handling"
+    },
+    {
+      "id": "CVE-2026-105519",
+      "now": 0.9918,
+      "prev": 0.55467,
+      "delta": 0.43713,
+      "name": "Microsoft Internet Information Services Remote Code Execution Vulnerability"
+    },
+    {
+      "id": "CVE-2017-16651",
+      "now": 0.79515,
+      "prev": 0.39322,
+      "delta": 0.40193,
+      "name": "Roundcube Webmail before 1.1.10, 1.2.x before 1.2.7, and 1.3.x before 1.3.3 allows unauthorized access to arbi"
     },
     {
       "id": "CVE-2019-11542",
@@ -145,6 +152,13 @@
       "name": "BIG-IP APM OAuth vulnerability"
     },
     {
+      "id": "CVE-2019-1003005",
+      "now": 0.48922,
+      "prev": 0.16026,
+      "delta": 0.32896,
+      "name": "Jenkins project Jenkins Script Security Plugin"
+    },
+    {
       "id": "CVE-2019-8442",
       "now": 0.59832,
       "prev": 0.2734,
@@ -173,6 +187,13 @@
       "name": "In ZeroMQ libzmq before 4.0.9, 4.1.x before 4.1.7, and 4.2.x before 4.3.2, a remote, unauthenticated client co"
     },
     {
+      "id": "CVE-2026-142119",
+      "now": 0.32436,
+      "prev": 0.01264,
+      "delta": 0.31172,
+      "name": "Unauthenticated Remote Code Execution Through ASP.NET ViewState"
+    },
+    {
       "id": "CVE-2020-13954",
       "now": 0.40873,
       "prev": 0.09812,
@@ -192,42 +213,21 @@
       "prev": 0.03752,
       "delta": 0.29495,
       "name": "An issue was discovered in Symfony 3.4.0 through 3.4.34, 4.2.0 through 4.2.11, and 4.3.0 through 4.3.7. Serial"
-    },
-    {
-      "id": "CVE-2007-6388",
-      "now": 0.75891,
-      "prev": 0.4644,
-      "delta": 0.29451,
-      "name": "Cross-site scripting (XSS) vulnerability in mod_status in the Apache HTTP Server 2.2.0 through 2.2.6, 2.0.35 t"
-    },
-    {
-      "id": "CVE-2019-3403",
-      "now": 0.53593,
-      "prev": 0.24928,
-      "delta": 0.28665,
-      "name": "Atlassian Jira"
-    },
-    {
-      "id": "CVE-2019-11248",
-      "now": 0.7506,
-      "prev": 0.46581,
-      "delta": 0.28479,
-      "name": "Kubernetes kubelet exposes /debug/pprof info on healthz port"
     }
   ],
   "newly_high": [
     {
-      "id": "CVE-2026-105519",
-      "now": 0.9918,
-      "prev": 0.09476,
-      "delta": 0.89704,
-      "name": "Microsoft Internet Information Services Remote Code Execution Vulnerability"
+      "id": "CVE-2026-142383",
+      "now": 0.75921,
+      "prev": 0.02273,
+      "delta": 0.73648,
+      "name": "Fortinet FortiWeb"
     },
     {
       "id": "CVE-2026-145705",
-      "now": 0.79043,
+      "now": 0.80786,
       "prev": 0.12928,
-      "delta": 0.66115,
+      "delta": 0.67858,
       "name": "Windows HTTP.sys Information Disclosure Vulnerability"
     },
     {
@@ -261,16 +261,9 @@
     {
       "id": "CVE-2026-140097",
       "now": 0.59478,
-      "prev": 0.0233,
-      "delta": 0.57148,
+      "prev": 0.04621,
+      "delta": 0.54857,
       "name": "Vite: Remote code execution using `__vite-browser-external` virtual module"
-    },
-    {
-      "id": "CVE-2026-142383",
-      "now": 0.58129,
-      "prev": 0.02273,
-      "delta": 0.55856,
-      "name": "Fortinet FortiWeb"
     },
     {
       "id": "CVE-2018-14773",
@@ -299,6 +292,13 @@
       "prev": 0.33271,
       "delta": 0.46584,
       "name": "GNU Wget: stack overflow in HTTP protocol handling"
+    },
+    {
+      "id": "CVE-2017-16651",
+      "now": 0.79515,
+      "prev": 0.39322,
+      "delta": 0.40193,
+      "name": "Roundcube Webmail before 1.1.10, 1.2.x before 1.2.7, and 1.3.x before 1.3.3 allows unauthorized access to arbi"
     },
     {
       "id": "CVE-2019-11542",
@@ -420,11 +420,11 @@
       "name": "Apache Software Foundation Log4j"
     },
     {
-      "id": "CVE-2020-14179",
-      "now": 0.76042,
-      "prev": 0.49761,
-      "delta": 0.26281,
-      "name": "Atlassian Jira Server"
+      "id": "CVE-2019-10097",
+      "now": 0.52873,
+      "prev": 0.26624,
+      "delta": 0.26249,
+      "name": "Apache HTTP Server"
     }
   ]
 }
