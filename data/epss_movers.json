@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "source": "FIRST EPSS",
-  "current_date": "2026-12-19",
-  "previous_date": "2026-12-12",
+  "current_date": "2026-12-20",
+  "previous_date": "2026-12-13",
   "risers": [
     {
       "id": "CVE-2026-142383",
@@ -10,13 +10,6 @@
       "prev": 0.02273,
       "delta": 0.73648,
       "name": "Fortinet FortiWeb"
-    },
-    {
-      "id": "CVE-2026-145705",
-      "now": 0.80786,
-      "prev": 0.12928,
-      "delta": 0.67858,
-      "name": "Windows HTTP.sys Information Disclosure Vulnerability"
     },
     {
       "id": "CVE-2026-123903",
@@ -49,8 +42,8 @@
     {
       "id": "CVE-2026-140097",
       "now": 0.59478,
-      "prev": 0.04621,
-      "delta": 0.54857,
+      "prev": 0.04264,
+      "delta": 0.55214,
       "name": "Vite: Remote code execution using `__vite-browser-external` virtual module"
     },
     {
@@ -145,13 +138,6 @@
       "name": "PowerDNS pdns-recursor"
     },
     {
-      "id": "CVE-2026-94127",
-      "now": 0.66638,
-      "prev": 0.32917,
-      "delta": 0.33721,
-      "name": "BIG-IP APM OAuth vulnerability"
-    },
-    {
       "id": "CVE-2019-1003005",
       "now": 0.48922,
       "prev": 0.16026,
@@ -166,11 +152,11 @@
       "name": "Atlassian Jira"
     },
     {
-      "id": "CVE-2023-28434",
-      "now": 0.38482,
-      "prev": 0.06521,
-      "delta": 0.31961,
-      "name": "MinIO is vulnerable to privilege escalation on Linux/MacOS"
+      "id": "CVE-2026-94127",
+      "now": 0.66638,
+      "prev": 0.34909,
+      "delta": 0.31729,
+      "name": "BIG-IP APM OAuth vulnerability"
     },
     {
       "id": "CVE-2017-7529",
@@ -213,6 +199,20 @@
       "prev": 0.03752,
       "delta": 0.29495,
       "name": "An issue was discovered in Symfony 3.4.0 through 3.4.34, 4.2.0 through 4.2.11, and 4.3.0 through 4.3.7. Serial"
+    },
+    {
+      "id": "CVE-2007-6388",
+      "now": 0.75891,
+      "prev": 0.4644,
+      "delta": 0.29451,
+      "name": "Cross-site scripting (XSS) vulnerability in mod_status in the Apache HTTP Server 2.2.0 through 2.2.6, 2.0.35 t"
+    },
+    {
+      "id": "CVE-2019-3403",
+      "now": 0.53593,
+      "prev": 0.24928,
+      "delta": 0.28665,
+      "name": "Atlassian Jira"
     }
   ],
   "newly_high": [
@@ -222,13 +222,6 @@
       "prev": 0.02273,
       "delta": 0.73648,
       "name": "Fortinet FortiWeb"
-    },
-    {
-      "id": "CVE-2026-145705",
-      "now": 0.80786,
-      "prev": 0.12928,
-      "delta": 0.67858,
-      "name": "Windows HTTP.sys Information Disclosure Vulnerability"
     },
     {
       "id": "CVE-2026-123903",
@@ -261,8 +254,8 @@
     {
       "id": "CVE-2026-140097",
       "now": 0.59478,
-      "prev": 0.04621,
-      "delta": 0.54857,
+      "prev": 0.04264,
+      "delta": 0.55214,
       "name": "Vite: Remote code execution using `__vite-browser-external` virtual module"
     },
     {
@@ -343,18 +336,18 @@
       "name": "PowerDNS pdns-recursor"
     },
     {
-      "id": "CVE-2026-94127",
-      "now": 0.66638,
-      "prev": 0.32917,
-      "delta": 0.33721,
-      "name": "BIG-IP APM OAuth vulnerability"
-    },
-    {
       "id": "CVE-2019-8442",
       "now": 0.59832,
       "prev": 0.2734,
       "delta": 0.32492,
       "name": "Atlassian Jira"
+    },
+    {
+      "id": "CVE-2026-94127",
+      "now": 0.66638,
+      "prev": 0.34909,
+      "delta": 0.31729,
+      "name": "BIG-IP APM OAuth vulnerability"
     },
     {
       "id": "CVE-2017-7529",
@@ -425,6 +418,13 @@
       "prev": 0.26624,
       "delta": 0.26249,
       "name": "Apache HTTP Server"
+    },
+    {
+      "id": "CVE-2019-0190",
+      "now": 0.597,
+      "prev": 0.34627,
+      "delta": 0.25073,
+      "name": "Apache Software Foundation Apache HTTP Server"
     }
   ]
 }
