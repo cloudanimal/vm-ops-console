@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "source": "FIRST EPSS",
-  "current_date": "2026-12-20",
-  "previous_date": "2026-12-13",
+  "current_date": "2026-12-21",
+  "previous_date": "2026-12-14",
   "risers": [
     {
       "id": "CVE-2026-142383",
@@ -13,9 +13,9 @@
     },
     {
       "id": "CVE-2026-123903",
-      "now": 0.85561,
+      "now": 0.86046,
       "prev": 0.20709,
-      "delta": 0.64852,
+      "delta": 0.65337,
       "name": "vCenter authentication-bypass vulnerability"
     },
     {
@@ -31,6 +31,13 @@
       "prev": 0.16849,
       "delta": 0.60449,
       "name": "Drupal core - Highly critical - Remote code execution - SA-CORE-2026-017"
+    },
+    {
+      "id": "CVE-2026-123007",
+      "now": 0.9065,
+      "prev": 0.31089,
+      "delta": 0.59561,
+      "name": "NGINX ngx_http_v2_module vulnerability"
     },
     {
       "id": "CVE-2026-136858",
@@ -49,8 +56,8 @@
     {
       "id": "CVE-2018-14773",
       "now": 0.55631,
-      "prev": 0.0622,
-      "delta": 0.49411,
+      "prev": 0.05978,
+      "delta": 0.49653,
       "name": "An issue was discovered in Http Foundation in Symfony 2.7.0 through 2.7.48, 2.8.0 through 2.8.43, 3.3.0 throug"
     },
     {
@@ -145,6 +152,13 @@
       "name": "Jenkins project Jenkins Script Security Plugin"
     },
     {
+      "id": "CVE-2026-142119",
+      "now": 0.34091,
+      "prev": 0.01264,
+      "delta": 0.32827,
+      "name": "Unauthenticated Remote Code Execution Through ASP.NET ViewState"
+    },
+    {
       "id": "CVE-2019-8442",
       "now": 0.59832,
       "prev": 0.2734,
@@ -173,13 +187,6 @@
       "name": "In ZeroMQ libzmq before 4.0.9, 4.1.x before 4.1.7, and 4.2.x before 4.3.2, a remote, unauthenticated client co"
     },
     {
-      "id": "CVE-2026-142119",
-      "now": 0.32436,
-      "prev": 0.01264,
-      "delta": 0.31172,
-      "name": "Unauthenticated Remote Code Execution Through ASP.NET ViewState"
-    },
-    {
       "id": "CVE-2020-13954",
       "now": 0.40873,
       "prev": 0.09812,
@@ -206,13 +213,6 @@
       "prev": 0.4644,
       "delta": 0.29451,
       "name": "Cross-site scripting (XSS) vulnerability in mod_status in the Apache HTTP Server 2.2.0 through 2.2.6, 2.0.35 t"
-    },
-    {
-      "id": "CVE-2019-3403",
-      "now": 0.53593,
-      "prev": 0.24928,
-      "delta": 0.28665,
-      "name": "Atlassian Jira"
     }
   ],
   "newly_high": [
@@ -225,9 +225,9 @@
     },
     {
       "id": "CVE-2026-123903",
-      "now": 0.85561,
+      "now": 0.86046,
       "prev": 0.20709,
-      "delta": 0.64852,
+      "delta": 0.65337,
       "name": "vCenter authentication-bypass vulnerability"
     },
     {
@@ -243,6 +243,13 @@
       "prev": 0.16849,
       "delta": 0.60449,
       "name": "Drupal core - Highly critical - Remote code execution - SA-CORE-2026-017"
+    },
+    {
+      "id": "CVE-2026-123007",
+      "now": 0.9065,
+      "prev": 0.31089,
+      "delta": 0.59561,
+      "name": "NGINX ngx_http_v2_module vulnerability"
     },
     {
       "id": "CVE-2026-136858",
@@ -261,8 +268,8 @@
     {
       "id": "CVE-2018-14773",
       "now": 0.55631,
-      "prev": 0.0622,
-      "delta": 0.49411,
+      "prev": 0.05978,
+      "delta": 0.49653,
       "name": "An issue was discovered in Http Foundation in Symfony 2.7.0 through 2.7.48, 2.8.0 through 2.8.43, 3.3.0 throug"
     },
     {
@@ -418,13 +425,6 @@
       "prev": 0.26624,
       "delta": 0.26249,
       "name": "Apache HTTP Server"
-    },
-    {
-      "id": "CVE-2019-0190",
-      "now": 0.597,
-      "prev": 0.34627,
-      "delta": 0.25073,
-      "name": "Apache Software Foundation Apache HTTP Server"
     }
   ]
 }
