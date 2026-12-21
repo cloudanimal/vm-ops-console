@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "source": "fkie-cad NVD mirror (counted locally)",
   "note": "NVD data via the fkie-cad GitHub mirror; no NVD API key. CVEs are bucketed by publication year. Severity buckets use the primary CVSS v3 base severity (CVEs without a v3 score are absent from the split). KEV counts use the CISA KEV enrichment (cisaExploitAdd) carried in the NVD record.",
   "dimensions": [
@@ -10,7 +10,7 @@
     "LOW",
     "kev"
   ],
-  "grand_total": 445131,
+  "grand_total": 450028,
   "by_year": {
     "1999": {
       "total": 923,
@@ -198,7 +198,7 @@
     },
     "2022": {
       "total": 26431,
-      "kev": 131,
+      "kev": 134,
       "CRITICAL": 4153,
       "HIGH": 9195,
       "MEDIUM": 9381,
@@ -206,15 +206,15 @@
     },
     "2023": {
       "total": 30949,
-      "kev": 168,
-      "CRITICAL": 4396,
+      "kev": 169,
+      "CRITICAL": 4397,
       "HIGH": 9897,
       "MEDIUM": 11861,
       "LOW": 370
     },
     "2024": {
       "total": 40704,
-      "kev": 161,
+      "kev": 165,
       "CRITICAL": 3037,
       "HIGH": 8257,
       "MEDIUM": 11490,
@@ -222,30 +222,30 @@
     },
     "2025": {
       "total": 49972,
-      "kev": 200,
+      "kev": 206,
       "CRITICAL": 3365,
       "HIGH": 4994,
       "MEDIUM": 8081,
       "LOW": 227
     },
     "2026": {
-      "total": 120538,
-      "kev": 259,
-      "CRITICAL": 2312,
-      "HIGH": 6076,
-      "MEDIUM": 7562,
-      "LOW": 338
+      "total": 125435,
+      "kev": 282,
+      "CRITICAL": 2350,
+      "HIGH": 6152,
+      "MEDIUM": 7669,
+      "LOW": 343
     }
   },
   "severity_totals": {
-    "CRITICAL": 30915,
-    "HIGH": 77799,
-    "MEDIUM": 84919,
-    "LOW": 3393
+    "CRITICAL": 30954,
+    "HIGH": 77875,
+    "MEDIUM": 85026,
+    "LOW": 3398
   },
   "profile": {
-    "network": 140982,
-    "wormable": 58174,
-    "kev_total": 1826
+    "network": 141139,
+    "wormable": 58210,
+    "kev_total": 1863
   }
 }

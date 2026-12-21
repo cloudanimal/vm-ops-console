@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "source": "fkie-cad NVD mirror (counted locally, by cweId)",
   "weaknesses": [
     {
       "cwe": "CWE-79",
       "name": "Cross-site Scripting",
-      "count": 24447
+      "count": 24532
     },
     {
       "cwe": "CWE-787",
       "name": "Out-of-bounds Write",
-      "count": 11919
+      "count": 11934
     },
     {
       "cwe": "CWE-89",
       "name": "SQL Injection",
-      "count": 11553
+      "count": 11549
     },
     {
       "cwe": "CWE-119",
       "name": "Improper Restriction of Memory Buffer",
-      "count": 11344
+      "count": 11343
     },
     {
       "cwe": "CWE-20",
       "name": "Improper Input Validation",
-      "count": 8904
+      "count": 8896
     },
     {
       "cwe": "CWE-200",
       "name": "Information Exposure",
-      "count": 6616
+      "count": 6623
     },
     {
       "cwe": "CWE-125",
       "name": "Out-of-bounds Read",
-      "count": 6226
+      "count": 6204
     },
     {
       "cwe": "CWE-22",
       "name": "Path Traversal",
-      "count": 5797
+      "count": 5775
     },
     {
       "cwe": "CWE-416",
       "name": "Use After Free",
-      "count": 5405
+      "count": 5408
     },
     {
       "cwe": "CWE-352",
       "name": "Cross-Site Request Forgery",
-      "count": 4644
+      "count": 4626
     },
     {
       "cwe": "CWE-476",
@@ -60,27 +60,27 @@
     {
       "cwe": "CWE-78",
       "name": "OS Command Injection",
-      "count": 3409
+      "count": 3399
     },
     {
       "cwe": "CWE-94",
       "name": "Code Injection",
-      "count": 3232
+      "count": 3215
     },
     {
       "cwe": "CWE-287",
       "name": "Improper Authentication",
-      "count": 3055
+      "count": 3054
     },
     {
       "cwe": "CWE-190",
       "name": "Integer Overflow",
-      "count": 2429
+      "count": 2432
     },
     {
       "cwe": "CWE-862",
       "name": "Missing Authorization",
-      "count": 2378
+      "count": 2366
     },
     {
       "cwe": "CWE-434",
@@ -90,7 +90,7 @@
     {
       "cwe": "CWE-863",
       "name": "Incorrect Authorization",
-      "count": 1609
+      "count": 1566
     },
     {
       "cwe": "CWE-269",
@@ -100,27 +100,27 @@
     {
       "cwe": "CWE-798",
       "name": "Hard-coded Credentials",
-      "count": 1182
-    },
-    {
-      "cwe": "CWE-502",
-      "name": "Deserialization of Untrusted Data",
-      "count": 1164
+      "count": 1177
     },
     {
       "cwe": "CWE-732",
       "name": "Incorrect Permission Assignment",
-      "count": 1160
+      "count": 1161
+    },
+    {
+      "cwe": "CWE-502",
+      "name": "Deserialization of Untrusted Data",
+      "count": 1156
     },
     {
       "cwe": "CWE-306",
       "name": "Missing Authentication",
-      "count": 1142
+      "count": 1136
     },
     {
       "cwe": "CWE-918",
       "name": "Server-Side Request Forgery",
-      "count": 1042
+      "count": 1033
     }
   ]
 }
