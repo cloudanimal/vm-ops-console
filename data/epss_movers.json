@@ -1,29 +1,29 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "source": "FIRST EPSS",
-  "current_date": "2026-12-23",
-  "previous_date": "2026-12-16",
+  "current_date": "2026-12-24",
+  "previous_date": "2026-12-17",
   "risers": [
     {
       "id": "CVE-2026-142383",
-      "now": 0.75921,
-      "prev": 0.02469,
-      "delta": 0.73452,
+      "now": 0.71915,
+      "prev": 0.04795,
+      "delta": 0.6712,
       "name": "Fortinet FortiWeb"
-    },
-    {
-      "id": "CVE-2026-132165",
-      "now": 0.77298,
-      "prev": 0.16849,
-      "delta": 0.60449,
-      "name": "Drupal core - Highly critical - Remote code execution - SA-CORE-2026-017"
     },
     {
       "id": "CVE-2026-127507",
       "now": 0.50645,
-      "prev": 0.00923,
-      "delta": 0.49722,
+      "prev": 0.01502,
+      "delta": 0.49143,
       "name": "Oracle Corporation Oracle Database Server"
+    },
+    {
+      "id": "CVE-2026-125615",
+      "now": 0.74634,
+      "prev": 0.26413,
+      "delta": 0.48221,
+      "name": "Six Apart Ltd. Movable Type"
     },
     {
       "id": "CVE-2026-123007",
@@ -45,13 +45,6 @@
       "prev": 0.39686,
       "delta": 0.32128,
       "name": "GeoServer: Unauthenticated WFS GetFeatureById XML injection"
-    },
-    {
-      "id": "CVE-2026-94127",
-      "now": 0.66638,
-      "prev": 0.34909,
-      "delta": 0.31729,
-      "name": "BIG-IP APM OAuth vulnerability"
     },
     {
       "id": "CVE-2019-1003005",
@@ -75,25 +68,11 @@
       "name": "Keycloak-services: keycloak-services: unauthenticated account takeover via reset-credentia"
     },
     {
-      "id": "CVE-2025-54249",
-      "now": 0.25785,
-      "prev": 0.02248,
-      "delta": 0.23537,
-      "name": "Adobe Experience Manager | Server-Side Request Forgery (SSRF) (CWE-918)"
-    },
-    {
       "id": "CVE-2019-1003029",
       "now": 0.96727,
       "prev": 0.7444,
       "delta": 0.22287,
       "name": "Jenkins project Jenkins Script Security Plugin"
-    },
-    {
-      "id": "CVE-2023-45648",
-      "now": 0.27812,
-      "prev": 0.05883,
-      "delta": 0.21929,
-      "name": "Apache Tomcat: Trailer header parsing too lenient"
     },
     {
       "id": "CVE-2003-0544",
@@ -103,32 +82,11 @@
       "name": "OpenSSL 0.9.6 and 0.9.7 does not properly track the number of characters in certain ASN.1 inputs, which allows"
     },
     {
-      "id": "CVE-2017-8541",
-      "now": 0.69589,
-      "prev": 0.50955,
-      "delta": 0.18634,
-      "name": "Microsoft Corporation Malware Protection Engine"
-    },
-    {
-      "id": "CVE-2017-8538",
-      "now": 0.70971,
-      "prev": 0.52836,
-      "delta": 0.18135,
-      "name": "Microsoft Corporation Malware Protection Engine"
-    },
-    {
-      "id": "CVE-2024-37152",
-      "now": 0.20011,
-      "prev": 0.02348,
-      "delta": 0.17663,
-      "name": "Unauthenticated Access to sensitive settings in Argo CD"
-    },
-    {
-      "id": "CVE-2025-4388",
-      "now": 0.17143,
-      "prev": 0.03895,
-      "delta": 0.13248,
-      "name": "Liferay Portal"
+      "id": "CVE-2026-0768",
+      "now": 0.40999,
+      "prev": 0.2805,
+      "delta": 0.12949,
+      "name": "Langflow code Code Injection Remote Code Execution Vulnerability"
     },
     {
       "id": "CVE-2022-0332",
@@ -136,20 +94,6 @@
       "prev": 0.32094,
       "delta": 0.11911,
       "name": "moodle"
-    },
-    {
-      "id": "CVE-2020-8816",
-      "now": 0.89751,
-      "prev": 0.78336,
-      "delta": 0.11415,
-      "name": "Pi-hole Web v4.3.2 (aka AdminLTE) allows Remote Code Execution by privileged dashboard users via a crafted DHC"
-    },
-    {
-      "id": "CVE-2026-0768",
-      "now": 0.39447,
-      "prev": 0.2805,
-      "delta": 0.11397,
-      "name": "Langflow code Code Injection Remote Code Execution Vulnerability"
     },
     {
       "id": "CVE-2024-5274",
@@ -168,16 +112,9 @@
     {
       "id": "CVE-2026-86934",
       "now": 0.10487,
-      "prev": 0.00315,
-      "delta": 0.10172,
+      "prev": 0.0081,
+      "delta": 0.09677,
       "name": "Claris FileMaker Server"
-    },
-    {
-      "id": "CVE-2023-36745",
-      "now": 0.87269,
-      "prev": 0.77962,
-      "delta": 0.09307,
-      "name": "Microsoft Exchange Server Remote Code Execution Vulnerability"
     },
     {
       "id": "CVE-2024-57041",
@@ -187,55 +124,118 @@
       "name": "A persistent cross-site scripting (XSS) vulnerability in NodeBB v3.11.0 allows remote attackers to store arbit"
     },
     {
-      "id": "CVE-2002-0691",
-      "now": 0.21991,
-      "prev": 0.13845,
-      "delta": 0.08146,
-      "name": "Microsoft Internet Explorer 5.01 and 5.5 allows remote attackers to execute scripts in the Local Computer zone"
+      "id": "CVE-2003-0225",
+      "now": 0.4541,
+      "prev": 0.3846,
+      "delta": 0.0695,
+      "name": "The ASP function Response.AddHeader in Microsoft Internet Information Server (IIS) 4.0 and 5.0 does not limit "
     },
     {
-      "id": "CVE-2018-0986",
-      "now": 0.71406,
-      "prev": 0.63268,
-      "delta": 0.08138,
-      "name": "Microsoft Windows Defender"
+      "id": "CVE-2008-4813",
+      "now": 0.24053,
+      "prev": 0.17188,
+      "delta": 0.06865,
+      "name": "Adobe Reader and Acrobat 8.1.2 and earlier, and before 7.1.1, allow remote attackers to execute arbitrary code"
+    },
+    {
+      "id": "CVE-2008-4109",
+      "now": 0.35422,
+      "prev": 0.28601,
+      "delta": 0.06821,
+      "name": "A certain Debian patch for OpenSSH before 4.3p2-9etch3 on etch; before 4.6p1-1 on sid and lenny; and on other "
+    },
+    {
+      "id": "CVE-2022-23513",
+      "now": 0.37981,
+      "prev": 0.31286,
+      "delta": 0.06695,
+      "name": "Pi-Hole/AdminLTE vulnerable due to improper access control in queryads endpoint"
+    },
+    {
+      "id": "CVE-2025-9428",
+      "now": 0.39492,
+      "prev": 0.32855,
+      "delta": 0.06637,
+      "name": "SQL Injection"
+    },
+    {
+      "id": "CVE-2026-147577",
+      "now": 0.10608,
+      "prev": 0.04002,
+      "delta": 0.06606,
+      "name": "Fortinet FortiAnalyzer"
+    },
+    {
+      "id": "CVE-2026-145705",
+      "now": 0.80786,
+      "prev": 0.74583,
+      "delta": 0.06203,
+      "name": "Windows HTTP.sys Information Disclosure Vulnerability"
     },
     {
       "id": "CVE-2026-142119",
       "now": 0.34091,
-      "prev": 0.26456,
-      "delta": 0.07635,
+      "prev": 0.28413,
+      "delta": 0.05678,
       "name": "Unauthenticated Remote Code Execution Through ASP.NET ViewState"
     },
     {
-      "id": "CVE-2026-58115",
-      "now": 0.09673,
-      "prev": 0.02159,
-      "delta": 0.07514,
-      "name": "Siemens SIMATIC IoT2050 Advanced (6ES7647-0BA00-1YA2)"
+      "id": "CVE-2022-47945",
+      "now": 0.36675,
+      "prev": 0.3132,
+      "delta": 0.05355,
+      "name": "ThinkPHP Framework before 6.0.14 allows local file inclusion via the lang parameter when the language pack fea"
+    },
+    {
+      "id": "CVE-2021-22681",
+      "now": 0.68764,
+      "prev": 0.6363,
+      "delta": 0.05134,
+      "name": "Rockwell Automation Studio 5000 Logix Designer, RSLogix 5000, Logix Controllers"
+    },
+    {
+      "id": "CVE-2026-96656",
+      "now": 0.35508,
+      "prev": 0.3047,
+      "delta": 0.05038,
+      "name": "Plex Media Server arbitrary file write"
+    },
+    {
+      "id": "CVE-2026-101767",
+      "now": 0.07464,
+      "prev": 0.02572,
+      "delta": 0.04892,
+      "name": "Oracle Corporation Oracle Application Object Library"
+    },
+    {
+      "id": "CVE-2004-0084",
+      "now": 0.29679,
+      "prev": 0.24863,
+      "delta": 0.04816,
+      "name": "Buffer overflow in the ReadFontAlias function in XFree86 4.1.0 to 4.3.0, when using the CopyISOLatin1Lowered f"
     }
   ],
   "newly_high": [
     {
       "id": "CVE-2026-142383",
-      "now": 0.75921,
-      "prev": 0.02469,
-      "delta": 0.73452,
+      "now": 0.71915,
+      "prev": 0.04795,
+      "delta": 0.6712,
       "name": "Fortinet FortiWeb"
-    },
-    {
-      "id": "CVE-2026-132165",
-      "now": 0.77298,
-      "prev": 0.16849,
-      "delta": 0.60449,
-      "name": "Drupal core - Highly critical - Remote code execution - SA-CORE-2026-017"
     },
     {
       "id": "CVE-2026-127507",
       "now": 0.50645,
-      "prev": 0.00923,
-      "delta": 0.49722,
+      "prev": 0.01502,
+      "delta": 0.49143,
       "name": "Oracle Corporation Oracle Database Server"
+    },
+    {
+      "id": "CVE-2026-125615",
+      "now": 0.74634,
+      "prev": 0.26413,
+      "delta": 0.48221,
+      "name": "Six Apart Ltd. Movable Type"
     },
     {
       "id": "CVE-2026-123007",
@@ -257,13 +257,6 @@
       "prev": 0.39686,
       "delta": 0.32128,
       "name": "GeoServer: Unauthenticated WFS GetFeatureById XML injection"
-    },
-    {
-      "id": "CVE-2026-94127",
-      "now": 0.66638,
-      "prev": 0.34909,
-      "delta": 0.31729,
-      "name": "BIG-IP APM OAuth vulnerability"
     },
     {
       "id": "CVE-2024-39363",
