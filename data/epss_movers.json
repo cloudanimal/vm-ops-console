@@ -1,29 +1,22 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "source": "FIRST EPSS",
-  "current_date": "2026-12-24",
-  "previous_date": "2026-12-17",
+  "current_date": "2026-12-25",
+  "previous_date": "2026-12-18",
   "risers": [
     {
-      "id": "CVE-2026-142383",
-      "now": 0.71915,
-      "prev": 0.04795,
-      "delta": 0.6712,
-      "name": "Fortinet FortiWeb"
+      "id": "CVE-2026-125615",
+      "now": 0.8246,
+      "prev": 0.26413,
+      "delta": 0.56047,
+      "name": "Six Apart Ltd. Movable Type"
     },
     {
       "id": "CVE-2026-127507",
       "now": 0.50645,
-      "prev": 0.01502,
-      "delta": 0.49143,
+      "prev": 0.06483,
+      "delta": 0.44162,
       "name": "Oracle Corporation Oracle Database Server"
-    },
-    {
-      "id": "CVE-2026-125615",
-      "now": 0.74634,
-      "prev": 0.26413,
-      "delta": 0.48221,
-      "name": "Six Apart Ltd. Movable Type"
     },
     {
       "id": "CVE-2026-123007",
@@ -54,13 +47,6 @@
       "name": "Jenkins project Jenkins Script Security Plugin"
     },
     {
-      "id": "CVE-2007-5925",
-      "now": 0.39336,
-      "prev": 0.11351,
-      "delta": 0.27985,
-      "name": "The convert_search_mode_to_innobase function in ha_innodb.cc in the InnoDB engine in MySQL 5.1.23-BK and earli"
-    },
-    {
       "id": "CVE-2026-18963",
       "now": 0.34202,
       "prev": 0.08092,
@@ -82,11 +68,32 @@
       "name": "OpenSSL 0.9.6 and 0.9.7 does not properly track the number of characters in certain ASN.1 inputs, which allows"
     },
     {
+      "id": "CVE-2026-143945",
+      "now": 0.17705,
+      "prev": 0.01224,
+      "delta": 0.16481,
+      "name": "Node.js is vulnerable to remote code execution via memory corruption in JSON.parse() of ma"
+    },
+    {
+      "id": "CVE-2026-142383",
+      "now": 0.71915,
+      "prev": 0.58129,
+      "delta": 0.13786,
+      "name": "Fortinet FortiWeb"
+    },
+    {
       "id": "CVE-2026-0768",
       "now": 0.40999,
       "prev": 0.2805,
       "delta": 0.12949,
       "name": "Langflow code Code Injection Remote Code Execution Vulnerability"
+    },
+    {
+      "id": "CVE-2026-141275",
+      "now": 0.167,
+      "prev": 0.04348,
+      "delta": 0.12352,
+      "name": "Ivanti Virtual Traffic Manager"
     },
     {
       "id": "CVE-2022-0332",
@@ -103,6 +110,13 @@
       "name": "Google Chrome"
     },
     {
+      "id": "CVE-2026-154269",
+      "now": 0.11303,
+      "prev": 0.00604,
+      "delta": 0.10699,
+      "name": "Drupal core - Critical - Information disclosure - SA-CORE-2026-020"
+    },
+    {
       "id": "CVE-2025-7083",
       "now": 0.62043,
       "prev": 0.51571,
@@ -110,11 +124,25 @@
       "name": "Belkin F9K1122 webs mp os command injection"
     },
     {
-      "id": "CVE-2026-86934",
-      "now": 0.10487,
-      "prev": 0.0081,
-      "delta": 0.09677,
-      "name": "Claris FileMaker Server"
+      "id": "CVE-2026-151084",
+      "now": 0.11291,
+      "prev": 0.01194,
+      "delta": 0.10097,
+      "name": "Image::ExifTool versions from 13.20 before 13.68 for Perl evaluate Perl code from a JSON o"
+    },
+    {
+      "id": "CVE-2018-19458",
+      "now": 0.42239,
+      "prev": 0.32885,
+      "delta": 0.09354,
+      "name": "In PHP Proxy 3.0.3, any user can read files from the server without authentication due to an index.php?q=file:"
+    },
+    {
+      "id": "CVE-2026-142393",
+      "now": 0.1222,
+      "prev": 0.03348,
+      "delta": 0.08872,
+      "name": "Ivanti Virtual Traffic Manager"
     },
     {
       "id": "CVE-2024-57041",
@@ -124,11 +152,25 @@
       "name": "A persistent cross-site scripting (XSS) vulnerability in NodeBB v3.11.0 allows remote attackers to store arbit"
     },
     {
+      "id": "CVE-2026-129182",
+      "now": 0.31249,
+      "prev": 0.2398,
+      "delta": 0.07269,
+      "name": "Use-after-free via repopulation of last_fatal_error_backtrace global after shutdown"
+    },
+    {
       "id": "CVE-2003-0225",
       "now": 0.4541,
       "prev": 0.3846,
       "delta": 0.0695,
       "name": "The ASP function Response.AddHeader in Microsoft Internet Information Server (IIS) 4.0 and 5.0 does not limit "
+    },
+    {
+      "id": "CVE-2026-151113",
+      "now": 0.07437,
+      "prev": 0.00533,
+      "delta": 0.06904,
+      "name": "PHP Apache module use-after-free during internal redirects"
     },
     {
       "id": "CVE-2008-4813",
@@ -166,76 +208,27 @@
       "name": "Fortinet FortiAnalyzer"
     },
     {
-      "id": "CVE-2026-145705",
-      "now": 0.80786,
-      "prev": 0.74583,
-      "delta": 0.06203,
-      "name": "Windows HTTP.sys Information Disclosure Vulnerability"
-    },
-    {
       "id": "CVE-2026-142119",
       "now": 0.34091,
       "prev": 0.28413,
       "delta": 0.05678,
       "name": "Unauthenticated Remote Code Execution Through ASP.NET ViewState"
-    },
-    {
-      "id": "CVE-2022-47945",
-      "now": 0.36675,
-      "prev": 0.3132,
-      "delta": 0.05355,
-      "name": "ThinkPHP Framework before 6.0.14 allows local file inclusion via the lang parameter when the language pack fea"
-    },
-    {
-      "id": "CVE-2021-22681",
-      "now": 0.68764,
-      "prev": 0.6363,
-      "delta": 0.05134,
-      "name": "Rockwell Automation Studio 5000 Logix Designer, RSLogix 5000, Logix Controllers"
-    },
-    {
-      "id": "CVE-2026-96656",
-      "now": 0.35508,
-      "prev": 0.3047,
-      "delta": 0.05038,
-      "name": "Plex Media Server arbitrary file write"
-    },
-    {
-      "id": "CVE-2026-101767",
-      "now": 0.07464,
-      "prev": 0.02572,
-      "delta": 0.04892,
-      "name": "Oracle Corporation Oracle Application Object Library"
-    },
-    {
-      "id": "CVE-2004-0084",
-      "now": 0.29679,
-      "prev": 0.24863,
-      "delta": 0.04816,
-      "name": "Buffer overflow in the ReadFontAlias function in XFree86 4.1.0 to 4.3.0, when using the CopyISOLatin1Lowered f"
     }
   ],
   "newly_high": [
     {
-      "id": "CVE-2026-142383",
-      "now": 0.71915,
-      "prev": 0.04795,
-      "delta": 0.6712,
-      "name": "Fortinet FortiWeb"
+      "id": "CVE-2026-125615",
+      "now": 0.8246,
+      "prev": 0.26413,
+      "delta": 0.56047,
+      "name": "Six Apart Ltd. Movable Type"
     },
     {
       "id": "CVE-2026-127507",
       "now": 0.50645,
-      "prev": 0.01502,
-      "delta": 0.49143,
+      "prev": 0.06483,
+      "delta": 0.44162,
       "name": "Oracle Corporation Oracle Database Server"
-    },
-    {
-      "id": "CVE-2026-125615",
-      "now": 0.74634,
-      "prev": 0.26413,
-      "delta": 0.48221,
-      "name": "Six Apart Ltd. Movable Type"
     },
     {
       "id": "CVE-2026-123007",
@@ -257,6 +250,13 @@
       "prev": 0.39686,
       "delta": 0.32128,
       "name": "GeoServer: Unauthenticated WFS GetFeatureById XML injection"
+    },
+    {
+      "id": "CVE-2026-125812",
+      "now": 0.51606,
+      "prev": 0.47223,
+      "delta": 0.04383,
+      "name": "WordPress WP Rocket plugin < 3.24.2 - Remote Code Execution (RCE) vulnerability"
     },
     {
       "id": "CVE-2024-39363",
