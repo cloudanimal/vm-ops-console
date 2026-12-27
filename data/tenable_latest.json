@@ -1,642 +1,623 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "source": "Tenable newest-plugins RSS",
   "source_url": "https://www.tenable.com/plugins",
   "attribution": "Plugin metadata (c) Tenable, Inc. Syndicated from the public RSS feed; see each link for full details.",
   "count": 60,
   "items": [
     {
-      "id": "614477",
-      "title": "AlmaLinux 9.6 [TuxCare] Security Update: kernel / kernel-64k / kernel-64k-core / kernel-64k-debug / etc Multiple Vulnerabilities (ALMALINUX9.6:CLSA-2026:1798278352)",
-      "severity": "Medium",
-      "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/614477",
+      "id": "614745",
+      "title": "SUSE SLES16 Security Update : perl-XML-Parser (SUSE-SU-2026:26127-1)",
+      "severity": "High",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/614745",
       "cves": [
-        "CVE-2026-145921",
-        "CVE-2026-146079",
-        "CVE-2026-146150",
-        "CVE-2026-146325",
-        "CVE-2026-98471"
+        "CVE-2026-149992"
       ]
     },
     {
-      "id": "614476",
-      "title": "Rocky Linux 9.6 [TuxCare] Security Update: kernel / kernel-64k / kernel-64k-core / kernel-64k-debug / etc Multiple Vulnerabilities (ALMALINUX9.6:CLSA-2026:1798278352)",
-      "severity": "Medium",
-      "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/614476",
-      "cves": [
-        "CVE-2026-145921",
-        "CVE-2026-146079",
-        "CVE-2026-146150",
-        "CVE-2026-146325",
-        "CVE-2026-98471"
-      ]
-    },
-    {
-      "id": "614475",
-      "title": "AlmaLinux 9.2 [TuxCare] Security Update: cifs-utils / cifs-utils-devel / cifs-utils-info / pam_cifscreds (ALMALINUX9.2:CLSA-2026:1798280580)",
-      "severity": "Medium",
-      "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/614475",
-      "cves": [
-        "CVE-2025-2312"
-      ]
-    },
-    {
-      "id": "614473",
-      "title": "Fedora 45 : python3.16 (2026-647fdd20d8)",
+      "id": "614744",
+      "title": "SUSE SLES16 Security Update : libssh (SUSE-SU-2026:26124-1)",
       "severity": "Low",
-      "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/614473",
-      "cves": []
-    },
-    {
-      "id": "614472",
-      "title": "Fedora 45 : perl-CPAN (2026-13371091dd)",
-      "severity": "Critical",
-      "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/614472",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/614744",
       "cves": [
-        "CVE-2026-144973",
-        "CVE-2026-144974",
-        "CVE-2026-144975"
+        "CVE-2026-59846"
       ]
     },
     {
-      "id": "614471",
-      "title": "Fedora 45 : fontforge (2026-0a3c66853c)",
+      "id": "614743",
+      "title": "SUSE SLES16: xdg-desktop-portal / xdg-desktop-portal-devel / etc (SUSE-SU-2026:26121-1)",
       "severity": "High",
-      "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/614471",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/614743",
       "cves": [
-        "CVE-2025-15269",
-        "CVE-2025-15270",
-        "CVE-2025-15275",
-        "CVE-2025-15279",
-        "CVE-2026-135295"
+        "CVE-2026-55888",
+        "CVE-2026-55889"
       ]
     },
     {
-      "id": "614470",
-      "title": "Fedora 44 : perl-CPAN (2026-6a00a77c31)",
-      "severity": "Critical",
-      "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/614470",
+      "id": "614742",
+      "title": "SUSE SLES16 Security Update : cockpit-machines (SUSE-SU-2026:26122-1)",
+      "severity": "Medium",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/614742",
       "cves": [
-        "CVE-2026-144973",
-        "CVE-2026-144974",
-        "CVE-2026-144975"
+        "CVE-2026-113495",
+        "CVE-2026-113496",
+        "CVE-2026-92745",
+        "CVE-2026-92747",
+        "CVE-2026-92768"
       ]
     },
     {
-      "id": "614468",
-      "title": "Fedora 44 : hplip (2026-03d787a10c)",
+      "id": "614741",
+      "title": "SUSE SLES16 Security Update : distribution (SUSE-SU-2026:26126-1)",
       "severity": "High",
-      "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/614468",
-      "cves": []
-    },
-    {
-      "id": "614467",
-      "title": "Fedora 44 : prusa-slicer (2026-ab42260abf)",
-      "severity": "High",
-      "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/614467",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/614741",
       "cves": [
-        "CVE-2026-88366"
+        "CVE-2026-116585",
+        "CVE-2026-116586",
+        "CVE-2026-116587",
+        "CVE-2026-116591",
+        "CVE-2026-128085",
+        "CVE-2026-63209",
+        "CVE-2026-78659",
+        "CVE-2026-78660",
+        "CVE-2026-78663",
+        "CVE-2026-78669",
+        "CVE-2026-81871",
+        "CVE-2026-81872",
+        "CVE-2026-97032",
+        "CVE-2026-97044"
       ]
     },
     {
-      "id": "614466",
-      "title": "Fedora 45 : cloud-init (2026-a8d94144b2)",
-      "severity": "High",
-      "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/614466",
-      "cves": [
-        "CVE-2026-122155"
-      ]
-    },
-    {
-      "id": "614462",
-      "title": "Fedora 45 : helm (2026-e29ce737c9)",
-      "severity": "High",
-      "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/614462",
-      "cves": []
-    },
-    {
-      "id": "614461",
-      "title": "Fedora 44 : python3.16 (2026-a98782e107)",
+      "id": "614740",
+      "title": "CentOS Linux 6 [TuxCare] Security Update: openssh / openssh-askpass / openssh-clients / openssh-ldap / etc (CENTOS6:CLSA-2026:1798138768)",
       "severity": "Low",
-      "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/614461",
-      "cves": []
-    },
-    {
-      "id": "614460",
-      "title": "Fedora 44 : cloud-init (2026-cefddfa132)",
-      "severity": "High",
-      "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/614460",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/614740",
       "cves": [
-        "CVE-2026-122155"
+        "CVE-2026-106582"
       ]
     },
     {
-      "id": "614459",
-      "title": "Fedora 44 : helm (2026-e4d1c562f9)",
-      "severity": "High",
-      "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/614459",
-      "cves": []
-    },
-    {
-      "id": "614455",
-      "title": "TencentOS Server 4: nodejs20 (TSSA-2026:1939)",
-      "severity": "High",
-      "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/614455",
-      "cves": [
-        "CVE-2026-153096",
-        "CVE-2026-153147"
-      ]
-    },
-    {
-      "id": "614454",
-      "title": "TencentOS Server 4: ntfs-3g (TSSA-2026:1936)",
-      "severity": "High",
-      "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/614454",
-      "cves": [
-        "CVE-2026-156899",
-        "CVE-2026-156904",
-        "CVE-2026-156906",
-        "CVE-2026-156908"
-      ]
-    },
-    {
-      "id": "614453",
-      "title": "TencentOS Server 4: graphviz (TSSA-2026:1940)",
-      "severity": "High",
-      "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/614453",
-      "cves": [
-        "CVE-2023-54428",
-        "CVE-2025-71484",
-        "CVE-2025-71488",
-        "CVE-2025-71490",
-        "CVE-2025-71493",
-        "CVE-2025-71496",
-        "CVE-2025-71499",
-        "CVE-2025-71500",
-        "CVE-2025-71501"
-      ]
-    },
-    {
-      "id": "614452",
-      "title": "TencentOS Server 4: shadow-utils (TSSA-2026:1942)",
-      "severity": "High",
-      "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/614452",
-      "cves": [
-        "CVE-2026-150246"
-      ]
-    },
-    {
-      "id": "614451",
-      "title": "TencentOS Server 4: webkitgtk (TSSA-2026:1935)",
+      "id": "614739",
+      "title": "CentOS Linux 7 [TuxCare] Security Update: tomcat / tomcat-admin-webapps / tomcat-docs-webapp / etc (CENTOS7:CLSA-2026:1798099306)",
       "severity": "Critical",
-      "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/614451",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/614739",
       "cves": [
-        "CVE-2026-141877"
+        "CVE-2026-136824"
       ]
     },
     {
-      "id": "614450",
-      "title": "TencentOS Server 4: samba (TSSA-2026:1941)",
+      "id": "614738",
+      "title": "CentOS Linux 7 [TuxCare] Security Update: ctdb / ctdb-tests / libsmbclient / libsmbclient-devel / libwbclient / etc (CENTOS7:CLSA-2026:1798053615)",
       "severity": "High",
-      "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/614450",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/614738",
       "cves": [
         "CVE-2026-125632"
       ]
     },
     {
-      "id": "614449",
-      "title": "TencentOS Server 4: sqlite (TSSA-2026:1934)",
+      "id": "614737",
+      "title": "CentOS Linux 7 [TuxCare] Security Update: curl / libcurl / libcurl-devel (CENTOS7:CLSA-2026:1798103063)",
       "severity": "High",
-      "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/614449",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/614737",
       "cves": [
-        "CVE-2026-154739",
-        "CVE-2026-154740",
-        "CVE-2026-154741",
-        "CVE-2026-154742",
-        "CVE-2026-156328",
-        "CVE-2026-156329",
-        "CVE-2026-156333",
-        "CVE-2026-156334"
+        "CVE-2026-92390"
       ]
     },
     {
-      "id": "614448",
-      "title": "TencentOS Server 4: nodejs-nodemon (TSSA-2026:1933)",
+      "id": "614736",
+      "title": "CentOS Linux 7 [TuxCare] Security Update: expat / expat-devel / expat-static (CENTOS7:CLSA-2026:1797949597)",
       "severity": "High",
-      "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/614448",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/614736",
       "cves": [
-        "CVE-2026-112366"
+        "CVE-2026-141595"
       ]
     },
     {
-      "id": "614447",
-      "title": "AlmaLinux 9.2 [TuxCare] Security Update: pki-servlet-4.0-api / pki-servlet-engine (ALMALINUX9.2:CLSA-2026:1798276672)",
+      "id": "614735",
+      "title": "CentOS Linux 6 [TuxCare] Security Update: kernel / kernel-abi-whitelists / kernel-debug / kernel-debug-devel / etc Multiple Vulnerabilities (CENTOS6:CLSA-2026:1797932599)",
+      "severity": "High",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/614735",
+      "cves": [
+        "CVE-2017-7294",
+        "CVE-2026-146101",
+        "CVE-2026-146152",
+        "CVE-2026-146209",
+        "CVE-2026-89542"
+      ]
+    },
+    {
+      "id": "614734",
+      "title": "Fedora 45 : perl-Crypt-JWT (2026-7bbd6f3aa4)",
+      "severity": "High",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/614734",
+      "cves": []
+    },
+    {
+      "id": "614733",
+      "title": "Fedora 44 : python-python-multipart (2026-9b57325ba3)",
+      "severity": "High",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/614733",
+      "cves": []
+    },
+    {
+      "id": "614732",
+      "title": "Fedora 45 : geany (2026-08a68b1479)",
+      "severity": "High",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/614732",
+      "cves": []
+    },
+    {
+      "id": "614731",
+      "title": "Fedora 44 : patch (2026-068c6eec65)",
       "severity": "Medium",
-      "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/614447",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/614731",
       "cves": [
-        "CVE-2023-45648"
+        "CVE-2026-115207"
       ]
     },
     {
-      "id": "614446",
-      "title": "CentOS Linux 8.5 [TuxCare] Security Update: bpftool / kernel / kernel-core / kernel-cross-headers / etc Multiple Vulnerabilities (CENTOS8.5:CLSA-2026:1798274817)",
+      "id": "614730",
+      "title": "Fedora 44 : geany (2026-798515c130)",
+      "severity": "High",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/614730",
+      "cves": []
+    },
+    {
+      "id": "614729",
+      "title": "Fedora 45 : dotnet11.0 (2026-1600c4b386)",
       "severity": "Critical",
-      "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/614446",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/614729",
       "cves": [
-        "CVE-2026-43407",
-        "CVE-2026-52982",
-        "CVE-2026-64333",
-        "CVE-2026-64540",
-        "CVE-2026-72350"
+        "CVE-2026-128145",
+        "CVE-2026-133284",
+        "CVE-2026-133285",
+        "CVE-2026-133286",
+        "CVE-2026-133287",
+        "CVE-2026-133288",
+        "CVE-2026-133289",
+        "CVE-2026-133290",
+        "CVE-2026-133291",
+        "CVE-2026-133292",
+        "CVE-2026-133293",
+        "CVE-2026-133295",
+        "CVE-2026-133296",
+        "CVE-2026-133297",
+        "CVE-2026-133298",
+        "CVE-2026-133299",
+        "CVE-2026-133301",
+        "CVE-2026-133302",
+        "CVE-2026-135352",
+        "CVE-2026-136570",
+        "CVE-2026-136572",
+        "CVE-2026-136580",
+        "CVE-2026-136581",
+        "CVE-2026-139922"
       ]
     },
     {
-      "id": "614445",
-      "title": "Rocky Linux 9.6 [TuxCare] Security Update: pki-servlet-4.0-api / pki-servlet-engine (ALMALINUX9.6:CLSA-2026:1798277460)",
-      "severity": "Medium",
-      "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/614445",
-      "cves": [
-        "CVE-2023-45648"
-      ]
+      "id": "614728",
+      "title": "Fedora 44 : condor (2026-d66345d27f)",
+      "severity": "High",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/614728",
+      "cves": []
     },
     {
-      "id": "614444",
-      "title": "CentOS Linux 8 [TuxCare] Security Update: bpftool / kernel / kernel-core / kernel-cross-headers / etc Multiple Vulnerabilities (CENTOS-STREAM8:CLSA-2026:1798272801)",
+      "id": "614727",
+      "title": "Fedora 45 : perl-Text-JSCalendar (2026-33967cd33c)",
+      "severity": "High",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/614727",
+      "cves": []
+    },
+    {
+      "id": "614726",
+      "title": "Fedora 45 : nodejs26 (2026-77481cc934)",
       "severity": "Critical",
-      "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/614444",
-      "cves": [
-        "CVE-2026-43407",
-        "CVE-2026-52982",
-        "CVE-2026-64333",
-        "CVE-2026-72350",
-        "CVE-2026-98815"
-      ]
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/614726",
+      "cves": []
     },
     {
-      "id": "614443",
-      "title": "CentOS Linux 8.4 [TuxCare] Security Update: bpftool / kernel / kernel-core / kernel-cross-headers / etc Multiple Vulnerabilities (CENTOS8.4:CLSA-2026:1798272820)",
-      "severity": "Critical",
-      "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/614443",
-      "cves": [
-        "CVE-2026-43407",
-        "CVE-2026-52982",
-        "CVE-2026-64333",
-        "CVE-2026-64540",
-        "CVE-2026-72350"
-      ]
-    },
-    {
-      "id": "614442",
-      "title": "AlmaLinux 9.2 [TuxCare] Security Update: podman / podman-docker / podman-gvproxy / podman-plugins / etc Multiple Vulnerabilities (ALMALINUX9.2:CLSA-2026:1798276795)",
+      "id": "614725",
+      "title": "Fedora 45 : suricata (2026-c1bba805cc)",
       "severity": "High",
-      "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/614442",
-      "cves": [
-        "CVE-2026-33814",
-        "CVE-2026-78659"
-      ]
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/614725",
+      "cves": []
     },
     {
-      "id": "614441",
-      "title": "AlmaLinux 9.6 [TuxCare] Security Update: pki-servlet-4.0-api / pki-servlet-engine (ALMALINUX9.6:CLSA-2026:1798277460)",
-      "severity": "Medium",
-      "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/614441",
-      "cves": [
-        "CVE-2023-45648"
-      ]
-    },
-    {
-      "id": "614440",
-      "title": "AlmaLinux 9.2 [TuxCare] Security Update: bpftool / kernel / kernel-64k / kernel-64k-core / kernel-64k-debug / etc Multiple Vulnerabilities (ALMALINUX9.2:CLSA-2026:1798272965)",
-      "severity": "Medium",
-      "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/614440",
-      "cves": [
-        "CVE-2026-145921",
-        "CVE-2026-146150",
-        "CVE-2026-157418",
-        "CVE-2026-157448",
-        "CVE-2026-157465"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Echo: sqlite3: security update to 3.46.1-7+e17",
-      "severity": "Medium",
-      "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/427190",
-      "cves": [
-        "CVE-2026-159503"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Echo: sqlite3: security update to 3.46.1-7+e17",
-      "severity": "Medium",
-      "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/427190",
-      "cves": [
-        "CVE-2026-159503"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Echo: sqlite3: security update to 3.46.1-7+e17",
-      "severity": "Medium",
-      "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/427189",
-      "cves": [
-        "CVE-2026-159504"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Echo: sqlite3: security update to 3.46.1-7+e17",
-      "severity": "Medium",
-      "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/427189",
-      "cves": [
-        "CVE-2026-159504"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Echo: busybox: security update to 1:1.38.0-3+e4",
-      "severity": "Medium",
-      "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/427188",
-      "cves": [
-        "CVE-2026-88839"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Echo: busybox: security update to 1:1.38.0-3+e4",
-      "severity": "Medium",
-      "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/427188",
-      "cves": [
-        "CVE-2026-88839"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Echo: sqlite3: security update to 3.46.1-7+e17",
-      "severity": "Medium",
-      "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/427187",
-      "cves": [
-        "CVE-2026-159502"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Echo: sqlite3: security update to 3.46.1-7+e17",
-      "severity": "Medium",
-      "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/427187",
-      "cves": [
-        "CVE-2026-159502"
-      ]
-    },
-    {
-      "id": null,
-      "title": "Echo: knot: security update to 3.4.6-2+e2",
+      "id": "614724",
+      "title": "Fedora 44 : perl-Crypt-JWT (2026-067c8010d7)",
       "severity": "High",
-      "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/427186",
-      "cves": [
-        "CVE-2026-144473"
-      ]
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/614724",
+      "cves": []
     },
     {
-      "id": null,
-      "title": "Echo: knot: security update to 3.4.6-2+e2",
+      "id": "614723",
+      "title": "Fedora 44 : suricata (2026-a297e59dc1)",
       "severity": "High",
-      "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/427186",
-      "cves": [
-        "CVE-2026-144473"
-      ]
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/614723",
+      "cves": []
     },
     {
-      "id": null,
-      "title": "Echo: json-glib: security update to 1.6.2-1",
+      "id": "614722",
+      "title": "Fedora 45 : perl-Template-Toolkit (2026-fd428b2782)",
       "severity": "High",
-      "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/cloud-security/427185",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/614722",
+      "cves": []
+    },
+    {
+      "id": "614721",
+      "title": "Fedora 45 : python-python-multipart (2026-c8200d7d8f)",
+      "severity": "High",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/614721",
+      "cves": []
+    },
+    {
+      "id": "614720",
+      "title": "Fedora 44 : perl-Template-Toolkit (2026-8da58c5546)",
+      "severity": "High",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/614720",
+      "cves": []
+    },
+    {
+      "id": "614719",
+      "title": "Fedora 45 : condor (2026-97147f0988)",
+      "severity": "High",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/614719",
+      "cves": []
+    },
+    {
+      "id": "614718",
+      "title": "Fedora 45 : perl-Text-JSContact (2026-4dc50a4637)",
+      "severity": "High",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/614718",
       "cves": []
     },
     {
       "id": null,
-      "title": "Echo: json-glib: security update to 1.6.2-1",
-      "severity": "High",
-      "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/container-security/427185",
-      "cves": []
-    },
-    {
-      "id": "614439",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-142189",
+      "title": "Echo: sqlite3: security update to 3.46.1-7+e18",
       "severity": "Medium",
-      "date": "Fri, 25 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/614439",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/427234",
       "cves": [
-        "CVE-2026-142189"
+        "CVE-2026-159453"
       ]
     },
     {
-      "id": "614438",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-142183",
-      "severity": "High",
-      "date": "Fri, 25 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/614438",
-      "cves": [
-        "CVE-2026-142183"
-      ]
-    },
-    {
-      "id": "614437",
-      "title": "Unity Linux 20.1070a Security Update: python3.11 (UTSA-2026-207368)",
+      "id": null,
+      "title": "Echo: sqlite3: security update to 3.46.1-7+e18",
       "severity": "Medium",
-      "date": "Fri, 25 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/614437",
-      "cves": []
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/427234",
+      "cves": [
+        "CVE-2026-159453"
+      ]
     },
     {
-      "id": "614436",
-      "title": "Unity Linux 20.1070a Security Update: python3.11 (UTSA-2026-207367)",
-      "severity": "High",
-      "date": "Fri, 25 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/614436",
-      "cves": []
-    },
-    {
-      "id": "614435",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-159424",
+      "id": null,
+      "title": "Echo: sqlite3: security update to 3.46.1-7+e18",
       "severity": "Medium",
-      "date": "Fri, 25 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/614435",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/427233",
       "cves": [
-        "CVE-2026-159424"
+        "CVE-2026-159456"
       ]
     },
     {
-      "id": "614434",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-159625",
-      "severity": "High",
-      "date": "Fri, 25 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/614434",
-      "cves": [
-        "CVE-2026-159625"
-      ]
-    },
-    {
-      "id": "614433",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-159627",
+      "id": null,
+      "title": "Echo: sqlite3: security update to 3.46.1-7+e18",
       "severity": "Medium",
-      "date": "Fri, 25 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/614433",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/427233",
       "cves": [
-        "CVE-2026-159627"
+        "CVE-2026-159456"
       ]
     },
     {
-      "id": "614432",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-159622",
-      "severity": "High",
-      "date": "Fri, 25 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/614432",
-      "cves": [
-        "CVE-2026-159622"
-      ]
-    },
-    {
-      "id": "614431",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-159123",
-      "severity": "High",
-      "date": "Fri, 25 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/614431",
-      "cves": [
-        "CVE-2026-159123"
-      ]
-    },
-    {
-      "id": "614430",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-142645",
+      "id": null,
+      "title": "Echo: vim: security update to 2:9.2.1479-2+e2",
       "severity": "Medium",
-      "date": "Fri, 25 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/614430",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/427232",
       "cves": [
-        "CVE-2026-142645"
+        "CVE-2026-154491"
       ]
     },
     {
-      "id": "614429",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-142638",
+      "id": null,
+      "title": "Echo: vim: security update to 2:9.2.1479-2+e2",
       "severity": "Medium",
-      "date": "Fri, 25 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/614429",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/427232",
       "cves": [
-        "CVE-2026-142638"
+        "CVE-2026-154491"
       ]
     },
     {
-      "id": "614428",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-159507",
-      "severity": "Low",
-      "date": "Fri, 25 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/614428",
-      "cves": [
-        "CVE-2026-159507"
-      ]
-    },
-    {
-      "id": "614427",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-139945",
-      "severity": "Low",
-      "date": "Fri, 25 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/614427",
-      "cves": [
-        "CVE-2026-139945"
-      ]
-    },
-    {
-      "id": "614426",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-159355",
+      "id": null,
+      "title": "Echo: botan3: security update to 3.12.0+dfsg-2~deb13u1+e1",
       "severity": "Medium",
-      "date": "Fri, 25 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/614426",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/427231",
+      "cves": [
+        "CVE-2026-118767"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Echo: botan3: security update to 3.12.0+dfsg-2~deb13u1+e1",
+      "severity": "Medium",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/427231",
+      "cves": [
+        "CVE-2026-118767"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Echo: hdf5: security update to 1.14.5+repack-3+e20",
+      "severity": "Medium",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/427230",
+      "cves": [
+        "CVE-2026-120759"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Echo: hdf5: security update to 1.14.5+repack-3+e20",
+      "severity": "Medium",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/427230",
+      "cves": [
+        "CVE-2026-120759"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Echo: botan3: security update to 3.12.0+dfsg-2~deb13u1+e1",
+      "severity": "Medium",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/427229",
+      "cves": [
+        "CVE-2026-104267"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Echo: botan3: security update to 3.12.0+dfsg-2~deb13u1+e1",
+      "severity": "Medium",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/427229",
+      "cves": [
+        "CVE-2026-104267"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Echo: sqlite3: security update to 3.46.1-7+e18",
+      "severity": "Medium",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/427228",
+      "cves": [
+        "CVE-2026-159447"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Echo: sqlite3: security update to 3.46.1-7+e18",
+      "severity": "Medium",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/427228",
+      "cves": [
+        "CVE-2026-159447"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Echo: libsndfile: security update to 1.2.2-2+deb13u1+e6",
+      "severity": "Medium",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/427227",
       "cves": [
         "CVE-2026-159355"
       ]
     },
     {
-      "id": "614425",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-154061",
+      "id": null,
+      "title": "Echo: libsndfile: security update to 1.2.2-2+deb13u1+e6",
       "severity": "Medium",
-      "date": "Fri, 25 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/614425",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/427227",
       "cves": [
-        "CVE-2026-154061"
+        "CVE-2026-159355"
       ]
     },
     {
-      "id": "614424",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-159160",
+      "id": null,
+      "title": "Echo: sqlite3: security update to 3.46.1-7+e18",
+      "severity": "Medium",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/427226",
+      "cves": [
+        "CVE-2026-159449"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Echo: sqlite3: security update to 3.46.1-7+e18",
+      "severity": "Medium",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/427226",
+      "cves": [
+        "CVE-2026-159449"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Echo: botan3: security update to 3.12.0+dfsg-2~deb13u1+e1",
       "severity": "Critical",
-      "date": "Fri, 25 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/614424",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/427225",
       "cves": [
-        "CVE-2026-159160"
+        "CVE-2026-118769"
       ]
     },
     {
-      "id": "614423",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-159231",
-      "severity": "High",
-      "date": "Fri, 25 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/614423",
+      "id": null,
+      "title": "Echo: botan3: security update to 3.12.0+dfsg-2~deb13u1+e1",
+      "severity": "Critical",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/427225",
       "cves": [
-        "CVE-2026-159231"
+        "CVE-2026-118769"
       ]
     },
     {
-      "id": "614422",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-147464",
+      "id": null,
+      "title": "Echo: sqlite3: security update to 3.46.1-7+e18",
       "severity": "Medium",
-      "date": "Fri, 25 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/614422",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/427224",
       "cves": [
-        "CVE-2026-147464"
+        "CVE-2026-159450"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Echo: sqlite3: security update to 3.46.1-7+e18",
+      "severity": "Medium",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/427224",
+      "cves": [
+        "CVE-2026-159450"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Echo: sqlite3: security update to 3.46.1-7+e18",
+      "severity": "Medium",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/427223",
+      "cves": [
+        "CVE-2026-159454"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Echo: sqlite3: security update to 3.46.1-7+e18",
+      "severity": "Medium",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/427223",
+      "cves": [
+        "CVE-2026-159454"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Echo: botan3: security update to 3.12.0+dfsg-2~deb13u1+e1",
+      "severity": "High",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/427222",
+      "cves": [
+        "CVE-2026-118765"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Echo: botan3: security update to 3.12.0+dfsg-2~deb13u1+e1",
+      "severity": "High",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/427222",
+      "cves": [
+        "CVE-2026-118765"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Echo: sqlite3: security update to 3.46.1-7+e18",
+      "severity": "Medium",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/427221",
+      "cves": [
+        "CVE-2026-159446"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Echo: sqlite3: security update to 3.46.1-7+e18",
+      "severity": "Medium",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/427221",
+      "cves": [
+        "CVE-2026-159446"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Echo: hdf5: security update to 1.14.5+repack-3+e21",
+      "severity": "High",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/427219",
+      "cves": [
+        "CVE-2026-120760"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Echo: hdf5: security update to 1.14.5+repack-3+e21",
+      "severity": "High",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/427219",
+      "cves": [
+        "CVE-2026-120760"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Echo: hdf5: security update to 1.14.5+repack-3+e21",
+      "severity": "Medium",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/cloud-security/427218",
+      "cves": [
+        "CVE-2026-159030"
+      ]
+    },
+    {
+      "id": null,
+      "title": "Echo: hdf5: security update to 1.14.5+repack-3+e21",
+      "severity": "Medium",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/container-security/427218",
+      "cves": [
+        "CVE-2026-159030"
       ]
     }
   ]
