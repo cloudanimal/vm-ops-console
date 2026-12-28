@@ -1,126 +1,126 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-28",
   "source": "fkie-cad NVD mirror (counted locally, by cweId)",
   "weaknesses": [
     {
       "cwe": "CWE-79",
       "name": "Cross-site Scripting",
-      "count": 24532
+      "count": 24678
     },
     {
       "cwe": "CWE-787",
       "name": "Out-of-bounds Write",
-      "count": 11934
+      "count": 11941
     },
     {
       "cwe": "CWE-89",
       "name": "SQL Injection",
-      "count": 11549
+      "count": 11584
     },
     {
       "cwe": "CWE-119",
       "name": "Improper Restriction of Memory Buffer",
-      "count": 11343
+      "count": 11363
     },
     {
       "cwe": "CWE-20",
       "name": "Improper Input Validation",
-      "count": 8896
+      "count": 8908
     },
     {
       "cwe": "CWE-200",
       "name": "Information Exposure",
-      "count": 6623
+      "count": 6617
     },
     {
       "cwe": "CWE-125",
       "name": "Out-of-bounds Read",
-      "count": 6204
+      "count": 6214
     },
     {
       "cwe": "CWE-22",
       "name": "Path Traversal",
-      "count": 5775
+      "count": 5815
     },
     {
       "cwe": "CWE-416",
       "name": "Use After Free",
-      "count": 5408
+      "count": 5402
     },
     {
       "cwe": "CWE-352",
       "name": "Cross-Site Request Forgery",
-      "count": 4626
+      "count": 4640
     },
     {
       "cwe": "CWE-476",
       "name": "NULL Pointer Dereference",
-      "count": 4373
+      "count": 4383
     },
     {
       "cwe": "CWE-78",
       "name": "OS Command Injection",
-      "count": 3399
+      "count": 3419
     },
     {
       "cwe": "CWE-94",
       "name": "Code Injection",
-      "count": 3215
+      "count": 3230
     },
     {
       "cwe": "CWE-287",
       "name": "Improper Authentication",
-      "count": 3054
-    },
-    {
-      "cwe": "CWE-190",
-      "name": "Integer Overflow",
-      "count": 2432
+      "count": 3082
     },
     {
       "cwe": "CWE-862",
       "name": "Missing Authorization",
-      "count": 2366
+      "count": 2473
+    },
+    {
+      "cwe": "CWE-190",
+      "name": "Integer Overflow",
+      "count": 2439
     },
     {
       "cwe": "CWE-434",
       "name": "Unrestricted File Upload",
-      "count": 2123
+      "count": 2126
     },
     {
       "cwe": "CWE-863",
       "name": "Incorrect Authorization",
-      "count": 1566
+      "count": 1659
     },
     {
       "cwe": "CWE-269",
       "name": "Improper Privilege Management",
-      "count": 1352
+      "count": 1350
     },
     {
       "cwe": "CWE-798",
       "name": "Hard-coded Credentials",
-      "count": 1177
-    },
-    {
-      "cwe": "CWE-732",
-      "name": "Incorrect Permission Assignment",
-      "count": 1161
-    },
-    {
-      "cwe": "CWE-502",
-      "name": "Deserialization of Untrusted Data",
-      "count": 1156
+      "count": 1180
     },
     {
       "cwe": "CWE-306",
       "name": "Missing Authentication",
-      "count": 1136
+      "count": 1170
+    },
+    {
+      "cwe": "CWE-732",
+      "name": "Incorrect Permission Assignment",
+      "count": 1168
+    },
+    {
+      "cwe": "CWE-502",
+      "name": "Deserialization of Untrusted Data",
+      "count": 1164
     },
     {
       "cwe": "CWE-918",
       "name": "Server-Side Request Forgery",
-      "count": 1033
+      "count": 1060
     }
   ]
 }
