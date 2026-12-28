@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "source": "FIRST EPSS",
-  "current_date": "2026-12-27",
-  "previous_date": "2026-12-20",
+  "current_date": "2026-12-28",
+  "previous_date": "2026-12-21",
   "risers": [
     {
       "id": "CVE-2026-123890",
@@ -26,6 +26,13 @@
       "name": "Six Apart Ltd. Movable Type"
     },
     {
+      "id": "CVE-2004-1366",
+      "now": 0.65606,
+      "prev": 0.15495,
+      "delta": 0.50111,
+      "name": "Oracle 10g Database Server stores the password for the SYSMAN account in cleartext in the world-readable emoms"
+    },
+    {
       "id": "CVE-2026-127507",
       "now": 0.50645,
       "prev": 0.07308,
@@ -33,18 +40,25 @@
       "name": "Oracle Corporation Oracle Database Server"
     },
     {
-      "id": "CVE-2026-123007",
-      "now": 0.9065,
-      "prev": 0.4884,
-      "delta": 0.4181,
-      "name": "NGINX ngx_http_v2_module vulnerability"
-    },
-    {
       "id": "CVE-2026-107328",
       "now": 0.42475,
       "prev": 0.03161,
       "delta": 0.39314,
       "name": "Langflow OSS is affected by multiple vulnerabilities"
+    },
+    {
+      "id": "CVE-2004-1365",
+      "now": 0.40565,
+      "prev": 0.07362,
+      "delta": 0.33203,
+      "name": "Extproc in Oracle 9i and 10g does not require authentication to load a library or execute a function, which al"
+    },
+    {
+      "id": "CVE-2004-1367",
+      "now": 0.40182,
+      "prev": 0.07275,
+      "delta": 0.32907,
+      "name": "Oracle 10g Database Server, when installed with a password that contains an exclamation point (\"!\") for the (1"
     },
     {
       "id": "CVE-2026-120705",
@@ -194,25 +208,11 @@
       "name": "Cisco Expressway Series Remote Code Execution Vulnerability"
     },
     {
-      "id": "CVE-2018-17283",
-      "now": 0.81939,
-      "prev": 0.66347,
-      "delta": 0.15592,
-      "name": "Zoho ManageEngine OpManager before 12.3 Build 123196 does not require authentication for /oputilsServlet reque"
-    },
-    {
-      "id": "CVE-2026-90817",
-      "now": 0.52501,
-      "prev": 0.37584,
-      "delta": 0.14917,
-      "name": "Vanderbilt University REDCap"
-    },
-    {
-      "id": "CVE-2025-20333",
-      "now": 0.86631,
-      "prev": 0.72116,
-      "delta": 0.14515,
-      "name": "Cisco Cisco Secure Firewall Adaptive Security Appliance (ASA) Software"
+      "id": "CVE-2025-34299",
+      "now": 0.89938,
+      "prev": 0.74133,
+      "delta": 0.15805,
+      "name": "Monsta FTP <= 2.11 Unauthenticated Arbitrary File Upload"
     }
   ],
   "newly_high": [
@@ -238,18 +238,18 @@
       "name": "Six Apart Ltd. Movable Type"
     },
     {
+      "id": "CVE-2004-1366",
+      "now": 0.65606,
+      "prev": 0.15495,
+      "delta": 0.50111,
+      "name": "Oracle 10g Database Server stores the password for the SYSMAN account in cleartext in the world-readable emoms"
+    },
+    {
       "id": "CVE-2026-127507",
       "now": 0.50645,
       "prev": 0.07308,
       "delta": 0.43337,
       "name": "Oracle Corporation Oracle Database Server"
-    },
-    {
-      "id": "CVE-2026-123007",
-      "now": 0.9065,
-      "prev": 0.4884,
-      "delta": 0.4181,
-      "name": "NGINX ngx_http_v2_module vulnerability"
     },
     {
       "id": "CVE-2026-120705",
@@ -343,13 +343,6 @@
       "name": "Wavlink Wavlink AC3000"
     },
     {
-      "id": "CVE-2023-51595",
-      "now": 0.50194,
-      "prev": 0.48168,
-      "delta": 0.02026,
-      "name": "Voltronic Power ViewPower Pro selectDeviceListBy SQL Injection Remote Code Execution Vulne"
-    },
-    {
       "id": "CVE-2025-61622",
       "now": 0.50358,
       "prev": 0.49652,
@@ -357,11 +350,11 @@
       "name": "Apache Fory, Apache Fory: Python RCE via unguarded pickle fallback serializer in pyfory"
     },
     {
-      "id": "CVE-2026-49869",
-      "now": 0.50346,
-      "prev": 0.49687,
-      "delta": 0.00659,
-      "name": "Kestra: Unauthenticated Remote Code Execution via Authentication Bypass in `Authentication"
+      "id": "CVE-2023-51595",
+      "now": 0.50194,
+      "prev": 0.49901,
+      "delta": 0.00293,
+      "name": "Voltronic Power ViewPower Pro selectDeviceListBy SQL Injection Remote Code Execution Vulne"
     }
   ]
 }
