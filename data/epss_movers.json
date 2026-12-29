@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "source": "FIRST EPSS",
-  "current_date": "2026-12-28",
-  "previous_date": "2026-12-21",
+  "current_date": "2026-12-29",
+  "previous_date": "2026-12-22",
   "risers": [
     {
       "id": "CVE-2026-123890",
@@ -33,18 +33,11 @@
       "name": "Oracle 10g Database Server stores the password for the SYSMAN account in cleartext in the world-readable emoms"
     },
     {
-      "id": "CVE-2026-127507",
-      "now": 0.50645,
-      "prev": 0.07308,
-      "delta": 0.43337,
-      "name": "Oracle Corporation Oracle Database Server"
-    },
-    {
       "id": "CVE-2026-107328",
       "now": 0.42475,
       "prev": 0.03161,
       "delta": 0.39314,
-      "name": "Langflow OSS is affected by multiple vulnerabilities"
+      "name": ""
     },
     {
       "id": "CVE-2004-1365",
@@ -61,18 +54,18 @@
       "name": "Oracle 10g Database Server, when installed with a password that contains an exclamation point (\"!\") for the (1"
     },
     {
-      "id": "CVE-2026-120705",
-      "now": 0.71814,
-      "prev": 0.39686,
-      "delta": 0.32128,
-      "name": "GeoServer: Unauthenticated WFS GetFeatureById XML injection"
-    },
-    {
       "id": "CVE-2026-3854",
       "now": 0.80247,
       "prev": 0.51563,
       "delta": 0.28684,
       "name": "Remote code execution via git push option injection in GitHub Enterprise Server"
+    },
+    {
+      "id": "CVE-2026-90436",
+      "now": 0.99476,
+      "prev": 0.71864,
+      "delta": 0.27612,
+      "name": "Apache Axis 1.x (EOL): unauthenticated remote class instantiation via SOAP fault exception"
     },
     {
       "id": "CVE-2019-1579",
@@ -110,13 +103,6 @@
       "name": "Integer overflow in Adobe Flash Player before 18.0.0.333 and 19.x through 21.x before 21.0.0.182 on Windows an"
     },
     {
-      "id": "CVE-2019-1003029",
-      "now": 0.96727,
-      "prev": 0.7444,
-      "delta": 0.22287,
-      "name": "Jenkins project Jenkins Script Security Plugin"
-    },
-    {
       "id": "CVE-2026-154269",
       "now": 0.23955,
       "prev": 0.01687,
@@ -136,13 +122,6 @@
       "prev": 0.32901,
       "delta": 0.20489,
       "name": "Action Pack: Possible arbitrary file read and remote code execution in Active Storage vari"
-    },
-    {
-      "id": "CVE-2003-0544",
-      "now": 0.27365,
-      "prev": 0.06922,
-      "delta": 0.20443,
-      "name": "OpenSSL 0.9.6 and 0.9.7 does not properly track the number of characters in certain ASN.1 inputs, which allows"
     },
     {
       "id": "CVE-2022-21971",
@@ -213,6 +192,27 @@
       "prev": 0.74133,
       "delta": 0.15805,
       "name": "Monsta FTP <= 2.11 Unauthenticated Arbitrary File Upload"
+    },
+    {
+      "id": "CVE-2018-17283",
+      "now": 0.81939,
+      "prev": 0.66347,
+      "delta": 0.15592,
+      "name": "Zoho ManageEngine OpManager before 12.3 Build 123196 does not require authentication for /oputilsServlet reque"
+    },
+    {
+      "id": "CVE-2026-90817",
+      "now": 0.52501,
+      "prev": 0.37584,
+      "delta": 0.14917,
+      "name": "Vanderbilt University REDCap"
+    },
+    {
+      "id": "CVE-2025-20333",
+      "now": 0.86631,
+      "prev": 0.72116,
+      "delta": 0.14515,
+      "name": "Cisco Cisco Secure Firewall Adaptive Security Appliance (ASA) Software"
     }
   ],
   "newly_high": [
@@ -243,20 +243,6 @@
       "prev": 0.15495,
       "delta": 0.50111,
       "name": "Oracle 10g Database Server stores the password for the SYSMAN account in cleartext in the world-readable emoms"
-    },
-    {
-      "id": "CVE-2026-127507",
-      "now": 0.50645,
-      "prev": 0.07308,
-      "delta": 0.43337,
-      "name": "Oracle Corporation Oracle Database Server"
-    },
-    {
-      "id": "CVE-2026-120705",
-      "now": 0.71814,
-      "prev": 0.39686,
-      "delta": 0.32128,
-      "name": "GeoServer: Unauthenticated WFS GetFeatureById XML injection"
     },
     {
       "id": "CVE-2019-1579",
@@ -341,20 +327,6 @@
       "prev": 0.48817,
       "delta": 0.02331,
       "name": "Wavlink Wavlink AC3000"
-    },
-    {
-      "id": "CVE-2025-61622",
-      "now": 0.50358,
-      "prev": 0.49652,
-      "delta": 0.00706,
-      "name": "Apache Fory, Apache Fory: Python RCE via unguarded pickle fallback serializer in pyfory"
-    },
-    {
-      "id": "CVE-2023-51595",
-      "now": 0.50194,
-      "prev": 0.49901,
-      "delta": 0.00293,
-      "name": "Voltronic Power ViewPower Pro selectDeviceListBy SQL Injection Remote Code Execution Vulne"
     }
   ]
 }
