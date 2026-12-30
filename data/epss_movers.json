@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "source": "FIRST EPSS",
-  "current_date": "2026-12-29",
-  "previous_date": "2026-12-22",
+  "current_date": "2026-12-30",
+  "previous_date": "2026-12-23",
   "risers": [
     {
       "id": "CVE-2026-123890",
@@ -37,7 +37,7 @@
       "now": 0.42475,
       "prev": 0.03161,
       "delta": 0.39314,
-      "name": ""
+      "name": "Langflow OSS is affected by multiple vulnerabilities"
     },
     {
       "id": "CVE-2004-1365",
@@ -62,9 +62,9 @@
     },
     {
       "id": "CVE-2026-90436",
-      "now": 0.99476,
+      "now": 0.99685,
       "prev": 0.71864,
-      "delta": 0.27612,
+      "delta": 0.27821,
       "name": "Apache Axis 1.x (EOL): unauthenticated remote class instantiation via SOAP fault exception"
     },
     {
@@ -73,13 +73,6 @@
       "prev": 0.44159,
       "delta": 0.2611,
       "name": "Palo Alto Networks GlobalProtect Portal/Gateway Interface"
-    },
-    {
-      "id": "CVE-2026-18963",
-      "now": 0.34202,
-      "prev": 0.08092,
-      "delta": 0.2611,
-      "name": "Keycloak-services: keycloak-services: unauthenticated account takeover via reset-credentia"
     },
     {
       "id": "CVE-2024-40766",
@@ -152,6 +145,13 @@
       "name": "Grav before 2.0.25 Sensitive File Disclosure via Case-Variation Bypass"
     },
     {
+      "id": "CVE-2026-132165",
+      "now": 0.94233,
+      "prev": 0.77298,
+      "delta": 0.16935,
+      "name": "Drupal core - Highly critical - Remote code execution - SA-CORE-2026-017"
+    },
+    {
       "id": "CVE-2023-36017",
       "now": 0.42151,
       "prev": 0.25241,
@@ -164,13 +164,6 @@
       "prev": 0.31548,
       "delta": 0.16674,
       "name": "Advantive VeraCore"
-    },
-    {
-      "id": "CVE-2026-132165",
-      "now": 0.93866,
-      "prev": 0.77298,
-      "delta": 0.16568,
-      "name": "Drupal core - Highly critical - Remote code execution - SA-CORE-2026-017"
     },
     {
       "id": "CVE-2023-26359",
@@ -213,6 +206,13 @@
       "prev": 0.72116,
       "delta": 0.14515,
       "name": "Cisco Cisco Secure Firewall Adaptive Security Appliance (ASA) Software"
+    },
+    {
+      "id": "CVE-2026-133493",
+      "now": 0.17933,
+      "prev": 0.03669,
+      "delta": 0.14264,
+      "name": "D-Link DIR-600L GENA gena.cgi genacgi_main os command injection"
     }
   ],
   "newly_high": [
@@ -288,9 +288,9 @@
     },
     {
       "id": "CVE-2026-23918",
-      "now": 0.5138,
+      "now": 0.52775,
       "prev": 0.45291,
-      "delta": 0.06089,
+      "delta": 0.07484,
       "name": "Apache HTTP Server: http2: double free and possible RCE on early reset"
     },
     {
@@ -320,13 +320,6 @@
       "prev": 0.47223,
       "delta": 0.04383,
       "name": "WordPress WP Rocket plugin < 3.24.2 - Remote Code Execution (RCE) vulnerability"
-    },
-    {
-      "id": "CVE-2024-39363",
-      "now": 0.51148,
-      "prev": 0.48817,
-      "delta": 0.02331,
-      "name": "Wavlink Wavlink AC3000"
     }
   ]
 }
