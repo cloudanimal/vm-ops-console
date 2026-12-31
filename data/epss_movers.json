@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "source": "FIRST EPSS",
-  "current_date": "2026-12-30",
-  "previous_date": "2026-12-23",
+  "current_date": "2026-12-31",
+  "previous_date": "2026-12-24",
   "risers": [
     {
       "id": "CVE-2026-123890",
@@ -17,13 +17,6 @@
       "prev": 0.20011,
       "delta": 0.60096,
       "name": "Unauthenticated Access to sensitive settings in Argo CD"
-    },
-    {
-      "id": "CVE-2026-125615",
-      "now": 0.8246,
-      "prev": 0.26413,
-      "delta": 0.56047,
-      "name": "Six Apart Ltd. Movable Type"
     },
     {
       "id": "CVE-2004-1366",
@@ -94,13 +87,6 @@
       "prev": 0.19333,
       "delta": 0.22344,
       "name": "Integer overflow in Adobe Flash Player before 18.0.0.333 and 19.x through 21.x before 21.0.0.182 on Windows an"
-    },
-    {
-      "id": "CVE-2026-154269",
-      "now": 0.23955,
-      "prev": 0.01687,
-      "delta": 0.22268,
-      "name": "Drupal core - Critical - Information disclosure - SA-CORE-2026-020"
     },
     {
       "id": "CVE-2026-131914",
@@ -201,6 +187,13 @@
       "name": "Vanderbilt University REDCap"
     },
     {
+      "id": "CVE-2026-75604",
+      "now": 0.45354,
+      "prev": 0.30478,
+      "delta": 0.14876,
+      "name": "Next.js: Unauthenticated Remote Code Execution on windows-hosted servers"
+    },
+    {
       "id": "CVE-2025-20333",
       "now": 0.86631,
       "prev": 0.72116,
@@ -213,6 +206,13 @@
       "prev": 0.03669,
       "delta": 0.14264,
       "name": "D-Link DIR-600L GENA gena.cgi genacgi_main os command injection"
+    },
+    {
+      "id": "CVE-2026-149407",
+      "now": 0.14625,
+      "prev": 0.00961,
+      "delta": 0.13664,
+      "name": "Apache Syncope: Improper isolation in ConnId CMD bundle enables Remote Code Execution"
     }
   ],
   "newly_high": [
@@ -229,13 +229,6 @@
       "prev": 0.20011,
       "delta": 0.60096,
       "name": "Unauthenticated Access to sensitive settings in Argo CD"
-    },
-    {
-      "id": "CVE-2026-125615",
-      "now": 0.8246,
-      "prev": 0.26413,
-      "delta": 0.56047,
-      "name": "Six Apart Ltd. Movable Type"
     },
     {
       "id": "CVE-2004-1366",
@@ -320,6 +313,13 @@
       "prev": 0.47223,
       "delta": 0.04383,
       "name": "WordPress WP Rocket plugin < 3.24.2 - Remote Code Execution (RCE) vulnerability"
+    },
+    {
+      "id": "CVE-2018-18820",
+      "now": 0.5004,
+      "prev": 0.48944,
+      "delta": 0.01096,
+      "name": "A buffer overflow was discovered in the URL-authentication backend of the Icecast before 2.4.4. If the backend"
     }
   ]
 }
