@@ -1,617 +1,731 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "source": "Tenable newest-plugins RSS",
   "source_url": "https://www.tenable.com/plugins",
   "attribution": "Plugin metadata (c) Tenable, Inc. Syndicated from the public RSS feed; see each link for full details.",
   "count": 60,
   "items": [
     {
-      "id": "617076",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2024-25584",
+      "id": "617375",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-162930",
+      "severity": "High",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617375",
+      "cves": [
+        "CVE-2026-162930"
+      ]
+    },
+    {
+      "id": "617374",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161858",
       "severity": "Medium",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617076",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617374",
       "cves": [
-        "CVE-2024-25584"
+        "CVE-2026-161858"
       ]
     },
     {
-      "id": "617074",
-      "title": "TeamViewer < 13.2.154021 / 14.x < 14.7.48879 / 15.x < 15.84 Multiple Vulnerabilities (Linux) (TV-2026-1015)",
+      "id": "617373",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-163622",
       "severity": "High",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617074",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617373",
       "cves": [
-        "CVE-2026-111586",
-        "CVE-2026-125688"
+        "CVE-2026-163622"
       ]
     },
     {
-      "id": "617073",
-      "title": "TeamViewer < 13.2.36231 / 14.x < 14.7.48868 / 15.x < 15.64.10 / 15.65.x < 15.82 Multiple Vulnerabilities (TV-2026-1012)",
-      "severity": "High",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617073",
-      "cves": [
-        "CVE-2026-111583",
-        "CVE-2026-92377"
-      ]
-    },
-    {
-      "id": "617072",
-      "title": "TeamViewer 15.80.x < 15.85 Heap Overflow (TV-2026-1019)",
-      "severity": "High",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617072",
-      "cves": [
-        "CVE-2026-146958"
-      ]
-    },
-    {
-      "id": "617071",
-      "title": "TeamViewer < 15.83 Remote Management Monitoring IPC Privilege Escalation (TV-2026-1012)",
-      "severity": "High",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617071",
-      "cves": [
-        "CVE-2026-92375"
-      ]
-    },
-    {
-      "id": "617070",
-      "title": "TeamViewer 15.x < 15.64.9 / 15.65.x < 15.84 Remote Management Backup Add-on Privilege Escalation (TV-2026-1016)",
-      "severity": "High",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617070",
-      "cves": [
-        "CVE-2026-92373"
-      ]
-    },
-    {
-      "id": "617069",
-      "title": "TeamViewer < 13.2.154041 / 14.x < 14.7.48901 / 15.x < 15.85.6 Privilege Escalation (Linux) (TV-2026-1020)",
-      "severity": "High",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617069",
-      "cves": [
-        "CVE-2026-154959"
-      ]
-    },
-    {
-      "id": "617068",
-      "title": "TeamViewer < 13.2.36232 / 14.x < 14.7.48879 / 15.x < 15.64.11 / 15.65.x < 15.84 Privilege Escalation (TV-2026-1015)",
-      "severity": "High",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617068",
-      "cves": [
-        "CVE-2026-125687"
-      ]
-    },
-    {
-      "id": "617067",
-      "title": "TeamViewer 15.80.x < 15.84 Audio Driver Privilege Escalation (TV-2026-1015)",
-      "severity": "High",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617067",
-      "cves": [
-        "CVE-2026-125686"
-      ]
-    },
-    {
-      "id": "617066",
-      "title": "TeamViewer < 13.2.154033 / 14.x < 14.7.48894 / 15.x < 15.85 Path Traversal (macOS) (TV-2026-1019)",
-      "severity": "High",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617066",
-      "cves": [
-        "CVE-2026-146956"
-      ]
-    },
-    {
-      "id": "617065",
-      "title": "TeamViewer < 15.84 Out-of-Bounds Write (TV-2026-1015)",
-      "severity": "High",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617065",
-      "cves": [
-        "CVE-2026-125689"
-      ]
-    },
-    {
-      "id": "617064",
-      "title": "TeamViewer 15.x < 15.64.14 / 15.65.x < 15.85.6 Privilege Escalation (TV-2026-1020)",
-      "severity": "High",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617064",
-      "cves": [
-        "CVE-2026-154958"
-      ]
-    },
-    {
-      "id": "617063",
-      "title": "Debian dla-5020 : eapoltest - security update",
-      "severity": "High",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617063",
-      "cves": [
-        "CVE-2026-149800",
-        "CVE-2026-156772",
-        "CVE-2026-156775",
-        "CVE-2026-156776",
-        "CVE-2026-78807"
-      ]
-    },
-    {
-      "id": "617050",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161697",
+      "id": "617372",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-163598",
       "severity": "Medium",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617050",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617372",
       "cves": [
-        "CVE-2026-161697"
+        "CVE-2026-163598"
       ]
     },
     {
-      "id": "617049",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-160787",
-      "severity": "Medium",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617049",
-      "cves": [
-        "CVE-2026-160787"
-      ]
-    },
-    {
-      "id": "617048",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161703",
-      "severity": "Medium",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617048",
-      "cves": [
-        "CVE-2026-161703"
-      ]
-    },
-    {
-      "id": "617047",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161633",
-      "severity": "Medium",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617047",
-      "cves": [
-        "CVE-2026-161633"
-      ]
-    },
-    {
-      "id": "617046",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161689",
-      "severity": "High",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617046",
-      "cves": [
-        "CVE-2026-161689"
-      ]
-    },
-    {
-      "id": "617045",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161674",
-      "severity": "High",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617045",
-      "cves": [
-        "CVE-2026-161674"
-      ]
-    },
-    {
-      "id": "617044",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161335",
-      "severity": "Medium",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617044",
-      "cves": [
-        "CVE-2026-161335"
-      ]
-    },
-    {
-      "id": "617043",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161962",
-      "severity": "High",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617043",
-      "cves": [
-        "CVE-2026-161962"
-      ]
-    },
-    {
-      "id": "617042",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161937",
-      "severity": "High",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617042",
-      "cves": [
-        "CVE-2026-161937"
-      ]
-    },
-    {
-      "id": "617041",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161691",
-      "severity": "High",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617041",
-      "cves": [
-        "CVE-2026-161691"
-      ]
-    },
-    {
-      "id": "617040",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161870",
-      "severity": "Medium",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617040",
-      "cves": [
-        "CVE-2026-161870"
-      ]
-    },
-    {
-      "id": "617039",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-162117",
-      "severity": "Medium",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617039",
-      "cves": [
-        "CVE-2026-162117"
-      ]
-    },
-    {
-      "id": "617038",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161704",
-      "severity": "High",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617038",
-      "cves": [
-        "CVE-2026-161704"
-      ]
-    },
-    {
-      "id": "617037",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161709",
-      "severity": "Medium",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617037",
-      "cves": [
-        "CVE-2026-161709"
-      ]
-    },
-    {
-      "id": "617036",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161675",
-      "severity": "High",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617036",
-      "cves": [
-        "CVE-2026-161675"
-      ]
-    },
-    {
-      "id": "617035",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161708",
-      "severity": "Medium",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617035",
-      "cves": [
-        "CVE-2026-161708"
-      ]
-    },
-    {
-      "id": "617034",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161695",
-      "severity": "Medium",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617034",
-      "cves": [
-        "CVE-2026-161695"
-      ]
-    },
-    {
-      "id": "617033",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161677",
-      "severity": "High",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617033",
-      "cves": [
-        "CVE-2026-161677"
-      ]
-    },
-    {
-      "id": "617032",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-162110",
-      "severity": "High",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617032",
-      "cves": [
-        "CVE-2026-162110"
-      ]
-    },
-    {
-      "id": "617031",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161946",
-      "severity": "Medium",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617031",
-      "cves": [
-        "CVE-2026-161946"
-      ]
-    },
-    {
-      "id": "617030",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161725",
-      "severity": "Medium",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617030",
-      "cves": [
-        "CVE-2026-161725"
-      ]
-    },
-    {
-      "id": "617029",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161672",
-      "severity": "High",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617029",
-      "cves": [
-        "CVE-2026-161672"
-      ]
-    },
-    {
-      "id": "617028",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161566",
-      "severity": "High",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617028",
-      "cves": [
-        "CVE-2026-161566"
-      ]
-    },
-    {
-      "id": "617027",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-162111",
-      "severity": "Medium",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617027",
-      "cves": [
-        "CVE-2026-162111"
-      ]
-    },
-    {
-      "id": "617026",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161647",
-      "severity": "Medium",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617026",
-      "cves": [
-        "CVE-2026-161647"
-      ]
-    },
-    {
-      "id": "617025",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161948",
-      "severity": "Medium",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617025",
-      "cves": [
-        "CVE-2026-161948"
-      ]
-    },
-    {
-      "id": "617024",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-162103",
-      "severity": "High",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617024",
-      "cves": [
-        "CVE-2026-162103"
-      ]
-    },
-    {
-      "id": "617023",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161692",
-      "severity": "High",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617023",
-      "cves": [
-        "CVE-2026-161692"
-      ]
-    },
-    {
-      "id": "617022",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-162188",
-      "severity": "Medium",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617022",
-      "cves": [
-        "CVE-2026-162188"
-      ]
-    },
-    {
-      "id": "617021",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-162186",
-      "severity": "Medium",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617021",
-      "cves": [
-        "CVE-2026-162186"
-      ]
-    },
-    {
-      "id": "617020",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161630",
-      "severity": "Medium",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617020",
-      "cves": [
-        "CVE-2026-161630"
-      ]
-    },
-    {
-      "id": "617019",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161746",
-      "severity": "Medium",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617019",
-      "cves": [
-        "CVE-2026-161746"
-      ]
-    },
-    {
-      "id": "617018",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161719",
-      "severity": "Medium",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617018",
-      "cves": [
-        "CVE-2026-161719"
-      ]
-    },
-    {
-      "id": "617017",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-162109",
-      "severity": "Medium",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617017",
-      "cves": [
-        "CVE-2026-162109"
-      ]
-    },
-    {
-      "id": "617016",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161653",
-      "severity": "High",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617016",
-      "cves": [
-        "CVE-2026-161653"
-      ]
-    },
-    {
-      "id": "617015",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-127210",
-      "severity": "High",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617015",
-      "cves": [
-        "CVE-2026-127210"
-      ]
-    },
-    {
-      "id": "617014",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161628",
-      "severity": "High",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617014",
-      "cves": [
-        "CVE-2026-161628"
-      ]
-    },
-    {
-      "id": "617013",
-      "title": "Movable Type Premium < 2.21 / Movable Type 5.1 < 8.8.9 / 9.0.x < 9.0.13 / 9.3.x < 9.3.3 Multiple Vulnerabilities",
+      "id": "617371",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-163044",
       "severity": "Critical",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617013",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617371",
       "cves": [
-        "CVE-2026-139968",
-        "CVE-2026-144980",
-        "CVE-2026-150519",
-        "CVE-2026-154040"
+        "CVE-2026-163044"
       ]
     },
     {
-      "id": "617012",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161679",
+      "id": "617370",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-163623",
       "severity": "Medium",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617012",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617370",
       "cves": [
-        "CVE-2026-161679"
+        "CVE-2026-163623"
       ]
     },
     {
-      "id": "617011",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161711",
-      "severity": "Medium",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617011",
-      "cves": [
-        "CVE-2026-161711"
-      ]
-    },
-    {
-      "id": "617010",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161506",
-      "severity": "Medium",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617010",
-      "cves": [
-        "CVE-2026-161506"
-      ]
-    },
-    {
-      "id": "617009",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161706",
-      "severity": "Medium",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617009",
-      "cves": [
-        "CVE-2026-161706"
-      ]
-    },
-    {
-      "id": "617008",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161631",
+      "id": "617369",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-163658",
       "severity": "High",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617008",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617369",
       "cves": [
-        "CVE-2026-161631"
+        "CVE-2026-163658"
       ]
     },
     {
-      "id": "617007",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161686",
+      "id": "617368",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-162449",
       "severity": "Medium",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617007",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617368",
       "cves": [
-        "CVE-2026-161686"
+        "CVE-2026-162449"
       ]
     },
     {
-      "id": "617006",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161321",
+      "id": "617367",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-162785",
+      "severity": "Medium",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617367",
+      "cves": [
+        "CVE-2026-162785"
+      ]
+    },
+    {
+      "id": "617366",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-162901",
       "severity": "Critical",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617006",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617366",
       "cves": [
-        "CVE-2026-161321"
+        "CVE-2026-162901"
       ]
     },
     {
-      "id": "617005",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161635",
-      "severity": "Medium",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617005",
-      "cves": [
-        "CVE-2026-161635"
-      ]
-    },
-    {
-      "id": "617004",
-      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161673",
+      "id": "617365",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-163597",
       "severity": "High",
-      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "link": "https://www.tenable.com/plugins/nessus/617004",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617365",
       "cves": [
-        "CVE-2026-161673"
+        "CVE-2026-163597"
+      ]
+    },
+    {
+      "id": "617364",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-163602",
+      "severity": "High",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617364",
+      "cves": [
+        "CVE-2026-163602"
+      ]
+    },
+    {
+      "id": "617363",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-163488",
+      "severity": "Medium",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617363",
+      "cves": [
+        "CVE-2026-163488"
+      ]
+    },
+    {
+      "id": "617362",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-131933",
+      "severity": "Medium",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617362",
+      "cves": [
+        "CVE-2026-131933"
+      ]
+    },
+    {
+      "id": "617361",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-162565",
+      "severity": "Medium",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617361",
+      "cves": [
+        "CVE-2026-162565"
+      ]
+    },
+    {
+      "id": "617360",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-162438",
+      "severity": "High",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617360",
+      "cves": [
+        "CVE-2026-162438"
+      ]
+    },
+    {
+      "id": "617359",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-163599",
+      "severity": "Critical",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617359",
+      "cves": [
+        "CVE-2026-163599"
+      ]
+    },
+    {
+      "id": "617358",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-163601",
+      "severity": "High",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617358",
+      "cves": [
+        "CVE-2026-163601"
+      ]
+    },
+    {
+      "id": "617357",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-134944",
+      "severity": "Medium",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617357",
+      "cves": [
+        "CVE-2026-134944"
+      ]
+    },
+    {
+      "id": "617356",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-163600",
+      "severity": "High",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617356",
+      "cves": [
+        "CVE-2026-163600"
+      ]
+    },
+    {
+      "id": "617355",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-160970",
+      "severity": "Medium",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617355",
+      "cves": [
+        "CVE-2026-160970"
+      ]
+    },
+    {
+      "id": "617354",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-131936",
+      "severity": "High",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617354",
+      "cves": [
+        "CVE-2026-131936"
+      ]
+    },
+    {
+      "id": "617353",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-162448",
+      "severity": "High",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617353",
+      "cves": [
+        "CVE-2026-162448"
+      ]
+    },
+    {
+      "id": "617352",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-162437",
+      "severity": "High",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617352",
+      "cves": [
+        "CVE-2026-162437"
+      ]
+    },
+    {
+      "id": "617351",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-162935",
+      "severity": "Medium",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617351",
+      "cves": [
+        "CVE-2026-162935"
+      ]
+    },
+    {
+      "id": "617350",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-162533",
+      "severity": "Medium",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617350",
+      "cves": [
+        "CVE-2026-162533"
+      ]
+    },
+    {
+      "id": "617349",
+      "title": "Linux Distros Unpatched Vulnerability : CVE-2026-162112",
+      "severity": "Medium",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617349",
+      "cves": [
+        "CVE-2026-162112"
+      ]
+    },
+    {
+      "id": "617348",
+      "title": "SUSE SLES12: krb5 / krb5-32bit / krb5-client / krb5-devel / krb5-doc / etc (SUSE-SU-2026:6314-1)",
+      "severity": "Critical",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617348",
+      "cves": [
+        "CVE-2026-131917",
+        "CVE-2026-131918",
+        "CVE-2026-137717",
+        "CVE-2026-138338",
+        "CVE-2026-144713",
+        "CVE-2026-144714",
+        "CVE-2026-144715",
+        "CVE-2026-144716",
+        "CVE-2026-155441"
+      ]
+    },
+    {
+      "id": "617347",
+      "title": "SUSE SLED15: gimp / gimp-devel / gimp-lang / gimp-plugin-aa / libgimp-2_0-0 / etc (SUSE-SU-2026:6316-1)",
+      "severity": "High",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617347",
+      "cves": [
+        "CVE-2026-132150",
+        "CVE-2026-133007",
+        "CVE-2026-136328",
+        "CVE-2026-137941",
+        "CVE-2026-138781"
+      ]
+    },
+    {
+      "id": "617346",
+      "title": "SUSE SLED15 / SLES15 Security Update : psqlODBC (SUSE-SU-2026:6328-1)",
+      "severity": "High",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617346",
+      "cves": [
+        "CVE-2026-138404",
+        "CVE-2026-138405",
+        "CVE-2026-138406",
+        "CVE-2026-149018",
+        "CVE-2026-149019",
+        "CVE-2026-149020"
+      ]
+    },
+    {
+      "id": "617345",
+      "title": "SUSE SLES15 Security Update : kubernetes1.26 (SUSE-SU-2026:6326-1)",
+      "severity": "High",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617345",
+      "cves": [
+        "CVE-2026-78660",
+        "CVE-2026-78669"
+      ]
+    },
+    {
+      "id": "617344",
+      "title": "SUSE SLED15: libsqlite3-0 / libsqlite3-0-32bit / sqlite3 / sqlite3-devel / etc (SUSE-SU-2026:6309-1)",
+      "severity": "High",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617344",
+      "cves": [
+        "CVE-2026-152923",
+        "CVE-2026-154739",
+        "CVE-2026-154740",
+        "CVE-2026-154741",
+        "CVE-2026-154742",
+        "CVE-2026-156327",
+        "CVE-2026-156328",
+        "CVE-2026-156329",
+        "CVE-2026-156330",
+        "CVE-2026-156331",
+        "CVE-2026-156332",
+        "CVE-2026-156333",
+        "CVE-2026-156334",
+        "CVE-2026-156335"
+      ]
+    },
+    {
+      "id": "617343",
+      "title": "SUSE SLED15 / SLES15 Security Update : wpa_supplicant (SUSE-SU-2026:6321-1)",
+      "severity": "Medium",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617343",
+      "cves": []
+    },
+    {
+      "id": "617342",
+      "title": "SUSE SLED15 / SLES15 Security Update : perl-Net-SSLeay (SUSE-SU-2026:6310-1)",
+      "severity": "Critical",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617342",
+      "cves": [
+        "CVE-2026-92292"
+      ]
+    },
+    {
+      "id": "617341",
+      "title": "SUSE SLED15 / SLES15 Security Update : python-soupsieve (SUSE-SU-2026:6307-1)",
+      "severity": "High",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617341",
+      "cves": [
+        "CVE-2026-126190",
+        "CVE-2026-126191"
+      ]
+    },
+    {
+      "id": "617340",
+      "title": "SUSE SLES15 Security Update : haproxy (SUSE-SU-2026:6311-1)",
+      "severity": "High",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617340",
+      "cves": [
+        "CVE-2026-155440",
+        "CVE-2026-158572",
+        "CVE-2026-158573",
+        "CVE-2026-158614",
+        "CVE-2026-158615"
+      ]
+    },
+    {
+      "id": "617339",
+      "title": "SUSE SLES15 Security Update : gtk-vnc (SUSE-SU-2026:6315-1)",
+      "severity": "Medium",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617339",
+      "cves": [
+        "CVE-2026-142107"
+      ]
+    },
+    {
+      "id": "617338",
+      "title": "SUSE SLES15: grub2 / grub2-arm64-efi / grub2-i386-pc / grub2-powerpc-ieee1275 / etc (SUSE-SU-2026:6323-1)",
+      "severity": "High",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617338",
+      "cves": [
+        "CVE-2026-103945",
+        "CVE-2026-112713",
+        "CVE-2026-112817",
+        "CVE-2026-113747",
+        "CVE-2026-115872",
+        "CVE-2026-128418",
+        "CVE-2026-128419",
+        "CVE-2026-128421",
+        "CVE-2026-128422",
+        "CVE-2026-13017",
+        "CVE-2026-136524",
+        "CVE-2026-136678",
+        "CVE-2026-138620",
+        "CVE-2026-138623",
+        "CVE-2026-138643",
+        "CVE-2026-92728"
+      ]
+    },
+    {
+      "id": "617337",
+      "title": "SUSE SLES15 Security Update : valkey (SUSE-SU-2026:6308-1)",
+      "severity": "High",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617337",
+      "cves": [
+        "CVE-2026-125939",
+        "CVE-2026-125944",
+        "CVE-2026-125945",
+        "CVE-2026-130822"
+      ]
+    },
+    {
+      "id": "617336",
+      "title": "SUSE SLES12: gtk-vnc-devel / gtk-vnc2-devel / libgtk-vnc-1_0-0 / etc (SUSE-SU-2026:6319-1)",
+      "severity": "Medium",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617336",
+      "cves": [
+        "CVE-2026-142107"
+      ]
+    },
+    {
+      "id": "617335",
+      "title": "SUSE SLES12: grub2 / grub2-arm64-efi / grub2-i386-pc / grub2-s390x-emu / etc (SUSE-SU-2026:6322-1)",
+      "severity": "High",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617335",
+      "cves": [
+        "CVE-2026-103945",
+        "CVE-2026-112713",
+        "CVE-2026-112817",
+        "CVE-2026-113747",
+        "CVE-2026-115872",
+        "CVE-2026-128418",
+        "CVE-2026-128419",
+        "CVE-2026-128421",
+        "CVE-2026-128422",
+        "CVE-2026-136524",
+        "CVE-2026-136678",
+        "CVE-2026-138620",
+        "CVE-2026-138623",
+        "CVE-2026-138643",
+        "CVE-2026-92728"
+      ]
+    },
+    {
+      "id": "617334",
+      "title": "SUSE SLES15: ctdb / ldb-tools / libipa_hbac-devel / libipa_hbac0 / libldb-devel / etc (SUSE-SU-2026:6305-1)",
+      "severity": "High",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617334",
+      "cves": [
+        "CVE-2026-120375",
+        "CVE-2026-125632",
+        "CVE-2026-125636",
+        "CVE-2026-135112",
+        "CVE-2026-135113",
+        "CVE-2026-135115",
+        "CVE-2026-142144",
+        "CVE-2026-142145",
+        "CVE-2026-142146",
+        "CVE-2026-142149",
+        "CVE-2026-151236"
+      ]
+    },
+    {
+      "id": "617333",
+      "title": "SUSE SLES15: grub2 / grub2-arm64-efi / grub2-i386-pc / grub2-powerpc-ieee1275 / etc (SUSE-SU-2026:6306-1)",
+      "severity": "High",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617333",
+      "cves": [
+        "CVE-2026-103945",
+        "CVE-2026-112713",
+        "CVE-2026-112817",
+        "CVE-2026-113747",
+        "CVE-2026-115872",
+        "CVE-2026-128418",
+        "CVE-2026-128419",
+        "CVE-2026-128421",
+        "CVE-2026-128422",
+        "CVE-2026-13017",
+        "CVE-2026-136524",
+        "CVE-2026-136678",
+        "CVE-2026-138620",
+        "CVE-2026-138623",
+        "CVE-2026-138643",
+        "CVE-2026-92728"
+      ]
+    },
+    {
+      "id": "617332",
+      "title": "SUSE SLED15: gtk-vnc-devel / libgtk-vnc-2_0-0 / libgvnc-1_0-0 / etc (SUSE-SU-2026:6317-1)",
+      "severity": "Medium",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617332",
+      "cves": [
+        "CVE-2026-142107"
+      ]
+    },
+    {
+      "id": "617331",
+      "title": "SUSE SLES15 Security Update : kubernetes1.23 (SUSE-SU-2026:6325-1)",
+      "severity": "High",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617331",
+      "cves": [
+        "CVE-2026-78660",
+        "CVE-2026-78669"
+      ]
+    },
+    {
+      "id": "617330",
+      "title": "SUSE SLES15 Security Update : kubernetes1.25 (SUSE-SU-2026:6327-1)",
+      "severity": "High",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617330",
+      "cves": [
+        "CVE-2026-78660",
+        "CVE-2026-78669"
+      ]
+    },
+    {
+      "id": "617329",
+      "title": "Debian dsa-6743 : ata-modules-6.12.122+deb13-armmp-di - security update",
+      "severity": "High",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617329",
+      "cves": [
+        "CVE-2025-68304",
+        "CVE-2026-146253",
+        "CVE-2026-146366",
+        "CVE-2026-157798",
+        "CVE-2026-157800",
+        "CVE-2026-157801",
+        "CVE-2026-157802",
+        "CVE-2026-157814",
+        "CVE-2026-157825",
+        "CVE-2026-157826",
+        "CVE-2026-157827",
+        "CVE-2026-157833",
+        "CVE-2026-157834",
+        "CVE-2026-157835",
+        "CVE-2026-157836",
+        "CVE-2026-157837",
+        "CVE-2026-157838",
+        "CVE-2026-157841",
+        "CVE-2026-161603",
+        "CVE-2026-161604"
+      ]
+    },
+    {
+      "id": "617328",
+      "title": "TencentOS Server 2: nss (TSSA-2026:2069)",
+      "severity": "High",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617328",
+      "cves": [
+        "CVE-2026-149235"
+      ]
+    },
+    {
+      "id": "617327",
+      "title": "TencentOS Server 4: gstreamer1 (TSSA-2026:2008)",
+      "severity": "High",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617327",
+      "cves": [
+        "CVE-2026-145199"
+      ]
+    },
+    {
+      "id": "617326",
+      "title": "TencentOS Server 2: gstreamer1 (TSSA-2026:2066)",
+      "severity": "High",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617326",
+      "cves": [
+        "CVE-2026-125704"
+      ]
+    },
+    {
+      "id": "617325",
+      "title": "TencentOS Server 2: perl-HTTP-Daemon (TSSA-2026:2063)",
+      "severity": "High",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617325",
+      "cves": [
+        "CVE-2026-8450"
+      ]
+    },
+    {
+      "id": "617324",
+      "title": "TencentOS Server 4: rsyslog (TSSA-2026:2000)",
+      "severity": "High",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617324",
+      "cves": [
+        "CVE-2026-151656"
+      ]
+    },
+    {
+      "id": "617323",
+      "title": "TencentOS Server 4: gstreamer1-plugins-bad-free (TSSA-2026:2011)",
+      "severity": "High",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617323",
+      "cves": [
+        "CVE-2026-145196",
+        "CVE-2026-150138"
+      ]
+    },
+    {
+      "id": "617322",
+      "title": "TencentOS Server 2: gdm (TSSA-2026:2064)",
+      "severity": "High",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617322",
+      "cves": [
+        "CVE-2026-133445"
+      ]
+    },
+    {
+      "id": "617321",
+      "title": "TencentOS Server 4: poppler (TSSA-2026:2007)",
+      "severity": "Medium",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617321",
+      "cves": [
+        "CVE-2026-131845",
+        "CVE-2026-131847"
+      ]
+    },
+    {
+      "id": "617320",
+      "title": "TencentOS Server 2: freerdp (TSSA-2026:2071)",
+      "severity": "Critical",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617320",
+      "cves": [
+        "CVE-2026-110830",
+        "CVE-2026-121953",
+        "CVE-2026-121957",
+        "CVE-2026-121964"
+      ]
+    },
+    {
+      "id": "617319",
+      "title": "TencentOS Server 4: gstreamer1-plugins-good (TSSA-2026:2012)",
+      "severity": "High",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617319",
+      "cves": [
+        "CVE-2026-127014",
+        "CVE-2026-145195",
+        "CVE-2026-145199",
+        "CVE-2026-150139"
+      ]
+    },
+    {
+      "id": "617318",
+      "title": "TencentOS Server 4: dcmtk (TSSA-2026:1979)",
+      "severity": "High",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617318",
+      "cves": [
+        "CVE-2026-125130",
+        "CVE-2026-125131",
+        "CVE-2026-126500",
+        "CVE-2026-133167"
+      ]
+    },
+    {
+      "id": "617317",
+      "title": "TencentOS Server 4: glibc (TSSA-2026:2017)",
+      "severity": "High",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617317",
+      "cves": [
+        "CVE-2026-146837"
+      ]
+    },
+    {
+      "id": "617316",
+      "title": "TencentOS Server 2: dbus (TSSA-2026:2070)",
+      "severity": "High",
+      "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "link": "https://www.tenable.com/plugins/nessus/617316",
+      "cves": [
+        "CVE-2026-143951"
       ]
     }
   ]

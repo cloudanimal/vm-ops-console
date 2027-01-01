@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "source": "FIRST EPSS",
-  "current_date": "2026-12-31",
-  "previous_date": "2026-12-24",
+  "current_date": "2027-01-01",
+  "previous_date": "2026-12-25",
   "risers": [
     {
       "id": "CVE-2026-123890",
@@ -117,11 +117,11 @@
       "name": "Xen Orchestra: Empty-object login token"
     },
     {
-      "id": "CVE-2026-141275",
-      "now": 0.21934,
-      "prev": 0.04348,
-      "delta": 0.17586,
-      "name": "Ivanti Virtual Traffic Manager"
+      "id": "CVE-2023-26359",
+      "now": 0.34549,
+      "prev": 0.16988,
+      "delta": 0.17561,
+      "name": "Adobe ColdFusion Deserialization of Untrusted Data Arbitrary code execution"
     },
     {
       "id": "CVE-2026-100669",
@@ -150,13 +150,6 @@
       "prev": 0.31548,
       "delta": 0.16674,
       "name": "Advantive VeraCore"
-    },
-    {
-      "id": "CVE-2023-26359",
-      "now": 0.33392,
-      "prev": 0.16988,
-      "delta": 0.16404,
-      "name": "Adobe ColdFusion Deserialization of Untrusted Data Arbitrary code execution"
     },
     {
       "id": "CVE-2026-76466",
@@ -213,6 +206,13 @@
       "prev": 0.00961,
       "delta": 0.13664,
       "name": "Apache Syncope: Improper isolation in ConnId CMD bundle enables Remote Code Execution"
+    },
+    {
+      "id": "CVE-2026-138165",
+      "now": 0.1593,
+      "prev": 0.02517,
+      "delta": 0.13413,
+      "name": "D-Link R15 Upload nodered os command injection"
     }
   ],
   "newly_high": [
@@ -306,13 +306,6 @@
       "prev": 0.45547,
       "delta": 0.04843,
       "name": "Duplicator < 1.5.7.1; Duplicator Pro < 4.5.14.2 - Unauthenticated Sensitive Data Exposure"
-    },
-    {
-      "id": "CVE-2026-125812",
-      "now": 0.51606,
-      "prev": 0.47223,
-      "delta": 0.04383,
-      "name": "WordPress WP Rocket plugin < 3.24.2 - Remote Code Execution (RCE) vulnerability"
     },
     {
       "id": "CVE-2018-18820",
