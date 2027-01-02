@@ -1,23 +1,9 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "source": "FIRST EPSS",
-  "current_date": "2027-01-01",
-  "previous_date": "2026-12-25",
+  "current_date": "2027-01-02",
+  "previous_date": "2026-12-26",
   "risers": [
-    {
-      "id": "CVE-2026-123890",
-      "now": 0.74637,
-      "prev": 0.13788,
-      "delta": 0.60849,
-      "name": "vCenter authentication-bypass vulnerability"
-    },
-    {
-      "id": "CVE-2024-37152",
-      "now": 0.80107,
-      "prev": 0.20011,
-      "delta": 0.60096,
-      "name": "Unauthenticated Access to sensitive settings in Argo CD"
-    },
     {
       "id": "CVE-2004-1366",
       "now": 0.65606,
@@ -26,11 +12,11 @@
       "name": "Oracle 10g Database Server stores the password for the SYSMAN account in cleartext in the world-readable emoms"
     },
     {
-      "id": "CVE-2026-107328",
-      "now": 0.42475,
-      "prev": 0.03161,
-      "delta": 0.39314,
-      "name": "Langflow OSS is affected by multiple vulnerabilities"
+      "id": "CVE-2025-11700",
+      "now": 0.66734,
+      "prev": 0.33388,
+      "delta": 0.33346,
+      "name": "N-central Multiple XXE Injection Vulnerabilities"
     },
     {
       "id": "CVE-2004-1365",
@@ -47,11 +33,11 @@
       "name": "Oracle 10g Database Server, when installed with a password that contains an exclamation point (\"!\") for the (1"
     },
     {
-      "id": "CVE-2026-3854",
-      "now": 0.80247,
-      "prev": 0.51563,
-      "delta": 0.28684,
-      "name": "Remote code execution via git push option injection in GitHub Enterprise Server"
+      "id": "CVE-2025-9316",
+      "now": 0.68708,
+      "prev": 0.36543,
+      "delta": 0.32165,
+      "name": "N-central unauthenticated sessionID generation"
     },
     {
       "id": "CVE-2026-90436",
@@ -59,104 +45,6 @@
       "prev": 0.71864,
       "delta": 0.27821,
       "name": "Apache Axis 1.x (EOL): unauthenticated remote class instantiation via SOAP fault exception"
-    },
-    {
-      "id": "CVE-2019-1579",
-      "now": 0.70269,
-      "prev": 0.44159,
-      "delta": 0.2611,
-      "name": "Palo Alto Networks GlobalProtect Portal/Gateway Interface"
-    },
-    {
-      "id": "CVE-2024-40766",
-      "now": 0.45335,
-      "prev": 0.2201,
-      "delta": 0.23325,
-      "name": "SonicWall SonicOS"
-    },
-    {
-      "id": "CVE-2020-1464",
-      "now": 0.62617,
-      "prev": 0.39655,
-      "delta": 0.22962,
-      "name": "Windows Spoofing Vulnerability"
-    },
-    {
-      "id": "CVE-2016-1010",
-      "now": 0.41677,
-      "prev": 0.19333,
-      "delta": 0.22344,
-      "name": "Integer overflow in Adobe Flash Player before 18.0.0.333 and 19.x through 21.x before 21.0.0.182 on Windows an"
-    },
-    {
-      "id": "CVE-2026-131914",
-      "now": 0.25743,
-      "prev": 0.04238,
-      "delta": 0.21505,
-      "name": "Deserialization of untrusted data in CodePlex AntiCSRF"
-    },
-    {
-      "id": "CVE-2026-66066",
-      "now": 0.5339,
-      "prev": 0.32901,
-      "delta": 0.20489,
-      "name": "Action Pack: Possible arbitrary file read and remote code execution in Active Storage vari"
-    },
-    {
-      "id": "CVE-2022-21971",
-      "now": 0.74277,
-      "prev": 0.53934,
-      "delta": 0.20343,
-      "name": "Windows Runtime Remote Code Execution Vulnerability"
-    },
-    {
-      "id": "CVE-2026-133469",
-      "now": 0.52269,
-      "prev": 0.33324,
-      "delta": 0.18945,
-      "name": "Xen Orchestra: Empty-object login token"
-    },
-    {
-      "id": "CVE-2023-26359",
-      "now": 0.34549,
-      "prev": 0.16988,
-      "delta": 0.17561,
-      "name": "Adobe ColdFusion Deserialization of Untrusted Data Arbitrary code execution"
-    },
-    {
-      "id": "CVE-2026-100669",
-      "now": 0.17526,
-      "prev": 0.00443,
-      "delta": 0.17083,
-      "name": "Grav before 2.0.25 Sensitive File Disclosure via Case-Variation Bypass"
-    },
-    {
-      "id": "CVE-2026-132165",
-      "now": 0.94233,
-      "prev": 0.77298,
-      "delta": 0.16935,
-      "name": "Drupal core - Highly critical - Remote code execution - SA-CORE-2026-017"
-    },
-    {
-      "id": "CVE-2023-36017",
-      "now": 0.42151,
-      "prev": 0.25241,
-      "delta": 0.1691,
-      "name": "Windows Scripting Engine Memory Corruption Vulnerability"
-    },
-    {
-      "id": "CVE-2024-57968",
-      "now": 0.48222,
-      "prev": 0.31548,
-      "delta": 0.16674,
-      "name": "Advantive VeraCore"
-    },
-    {
-      "id": "CVE-2026-76466",
-      "now": 0.18933,
-      "prev": 0.02697,
-      "delta": 0.16236,
-      "name": "Cisco Expressway Series Remote Code Execution Vulnerability"
     },
     {
       "id": "CVE-2025-34299",
@@ -173,63 +61,161 @@
       "name": "Zoho ManageEngine OpManager before 12.3 Build 123196 does not require authentication for /oputilsServlet reque"
     },
     {
-      "id": "CVE-2026-90817",
-      "now": 0.52501,
-      "prev": 0.37584,
-      "delta": 0.14917,
-      "name": "Vanderbilt University REDCap"
-    },
-    {
-      "id": "CVE-2026-75604",
-      "now": 0.45354,
-      "prev": 0.30478,
-      "delta": 0.14876,
-      "name": "Next.js: Unauthenticated Remote Code Execution on windows-hosted servers"
-    },
-    {
       "id": "CVE-2025-20333",
       "now": 0.86631,
-      "prev": 0.72116,
-      "delta": 0.14515,
+      "prev": 0.72278,
+      "delta": 0.14353,
       "name": "Cisco Cisco Secure Firewall Adaptive Security Appliance (ASA) Software"
-    },
-    {
-      "id": "CVE-2026-133493",
-      "now": 0.17933,
-      "prev": 0.03669,
-      "delta": 0.14264,
-      "name": "D-Link DIR-600L GENA gena.cgi genacgi_main os command injection"
     },
     {
       "id": "CVE-2026-149407",
       "now": 0.14625,
-      "prev": 0.00961,
-      "delta": 0.13664,
+      "prev": 0.01011,
+      "delta": 0.13614,
       "name": "Apache Syncope: Improper isolation in ConnId CMD bundle enables Remote Code Execution"
     },
     {
-      "id": "CVE-2026-138165",
-      "now": 0.1593,
-      "prev": 0.02517,
-      "delta": 0.13413,
-      "name": "D-Link R15 Upload nodered os command injection"
+      "id": "CVE-2026-75604",
+      "now": 0.45354,
+      "prev": 0.34826,
+      "delta": 0.10528,
+      "name": "Next.js: Unauthenticated Remote Code Execution on windows-hosted servers"
+    },
+    {
+      "id": "CVE-2019-6470",
+      "now": 0.17657,
+      "prev": 0.08813,
+      "delta": 0.08844,
+      "name": "dhcpd: use-after-free error leads crash in IPv6 mode when using mismatched BIND libraries"
+    },
+    {
+      "id": "CVE-2026-139968",
+      "now": 0.10898,
+      "prev": 0.02231,
+      "delta": 0.08667,
+      "name": "Six Apart Ltd. Movable Type"
+    },
+    {
+      "id": "CVE-2025-64328",
+      "now": 0.95941,
+      "prev": 0.87764,
+      "delta": 0.08177,
+      "name": "FreePBX Administration GUI is Vulnerable to Authenticated Command Injection"
+    },
+    {
+      "id": "CVE-2025-20362",
+      "now": 0.94698,
+      "prev": 0.86863,
+      "delta": 0.07835,
+      "name": "Cisco Cisco Secure Firewall Adaptive Security Appliance (ASA) Software"
+    },
+    {
+      "id": "CVE-2025-34073",
+      "now": 0.12609,
+      "prev": 0.05539,
+      "delta": 0.0707,
+      "name": "stamparm/maltrail <=0.54 Remote Command Execution"
+    },
+    {
+      "id": "CVE-2026-121278",
+      "now": 0.0825,
+      "prev": 0.01504,
+      "delta": 0.06746,
+      "name": "Adobe Experience Manager | Improper Limitation of a Pathname to a Restricted Directory ('P"
+    },
+    {
+      "id": "CVE-2007-0561",
+      "now": 0.16711,
+      "prev": 0.10355,
+      "delta": 0.06356,
+      "name": "Multiple PHP remote file inclusion vulnerabilities in Xero Portal 1.2 allow remote attackers to execute arbitr"
+    },
+    {
+      "id": "CVE-2023-7137",
+      "now": 0.20771,
+      "prev": 0.14632,
+      "delta": 0.06139,
+      "name": "code-projects Client Details System HTTP POST Request sql injection"
+    },
+    {
+      "id": "CVE-2021-38666",
+      "now": 0.20707,
+      "prev": 0.15184,
+      "delta": 0.05523,
+      "name": "Remote Desktop Client Remote Code Execution Vulnerability"
+    },
+    {
+      "id": "CVE-2026-152654",
+      "now": 0.0739,
+      "prev": 0.01991,
+      "delta": 0.05399,
+      "name": "SonicWall SMA1000"
+    },
+    {
+      "id": "CVE-2020-0883",
+      "now": 0.27044,
+      "prev": 0.21983,
+      "delta": 0.05061,
+      "name": "Microsoft Windows"
+    },
+    {
+      "id": "CVE-2026-138442",
+      "now": 0.08344,
+      "prev": 0.03327,
+      "delta": 0.05017,
+      "name": "Unauthenticated Sandbox Escape in ServiceNow AI Platform"
+    },
+    {
+      "id": "CVE-2023-6114",
+      "now": 0.5039,
+      "prev": 0.45547,
+      "delta": 0.04843,
+      "name": "Duplicator < 1.5.7.1; Duplicator Pro < 4.5.14.2 - Unauthenticated Sensitive Data Exposure"
+    },
+    {
+      "id": "CVE-2009-1774",
+      "now": 0.28082,
+      "prev": 0.23403,
+      "delta": 0.04679,
+      "name": "Directory traversal vulnerability in plugins/ddb/foot.php in Strawberry 1.1.1 allows remote attackers to inclu"
+    },
+    {
+      "id": "CVE-2019-19825",
+      "now": 0.33931,
+      "prev": 0.29557,
+      "delta": 0.04374,
+      "name": "On certain TOTOLINK Realtek SDK based routers, the CAPTCHA text can be retrieved via an {\"topicurl\":\"setting/g"
+    },
+    {
+      "id": "CVE-2025-50538",
+      "now": 0.34154,
+      "prev": 0.29998,
+      "delta": 0.04156,
+      "name": "FlowiseAI Flowise"
+    },
+    {
+      "id": "CVE-2026-156125",
+      "now": 0.05842,
+      "prev": 0.01712,
+      "delta": 0.0413,
+      "name": "Snipe-IT before 8.8.1 Authentication Bypass via Remote User Header Spoofing"
+    },
+    {
+      "id": "CVE-2007-0649",
+      "now": 0.10502,
+      "prev": 0.06448,
+      "delta": 0.04054,
+      "name": "Variable overwrite vulnerability in interface/globals.php in OpenEMR 2.8.2 and earlier allows remote attackers"
+    },
+    {
+      "id": "CVE-2009-1765",
+      "now": 0.23785,
+      "prev": 0.19735,
+      "delta": 0.0405,
+      "name": "Multiple directory traversal vulnerabilities in pluck 4.6.2, when register_globals is enabled, allow remote at"
     }
   ],
   "newly_high": [
-    {
-      "id": "CVE-2026-123890",
-      "now": 0.74637,
-      "prev": 0.13788,
-      "delta": 0.60849,
-      "name": "vCenter authentication-bypass vulnerability"
-    },
-    {
-      "id": "CVE-2024-37152",
-      "now": 0.80107,
-      "prev": 0.20011,
-      "delta": 0.60096,
-      "name": "Unauthenticated Access to sensitive settings in Argo CD"
-    },
     {
       "id": "CVE-2004-1366",
       "now": 0.65606,
@@ -238,67 +224,18 @@
       "name": "Oracle 10g Database Server stores the password for the SYSMAN account in cleartext in the world-readable emoms"
     },
     {
-      "id": "CVE-2019-1579",
-      "now": 0.70269,
-      "prev": 0.44159,
-      "delta": 0.2611,
-      "name": "Palo Alto Networks GlobalProtect Portal/Gateway Interface"
+      "id": "CVE-2025-11700",
+      "now": 0.66734,
+      "prev": 0.33388,
+      "delta": 0.33346,
+      "name": "N-central Multiple XXE Injection Vulnerabilities"
     },
     {
-      "id": "CVE-2020-1464",
-      "now": 0.62617,
-      "prev": 0.39655,
-      "delta": 0.22962,
-      "name": "Windows Spoofing Vulnerability"
-    },
-    {
-      "id": "CVE-2026-66066",
-      "now": 0.5339,
-      "prev": 0.32901,
-      "delta": 0.20489,
-      "name": "Action Pack: Possible arbitrary file read and remote code execution in Active Storage vari"
-    },
-    {
-      "id": "CVE-2026-133469",
-      "now": 0.52269,
-      "prev": 0.33324,
-      "delta": 0.18945,
-      "name": "Xen Orchestra: Empty-object login token"
-    },
-    {
-      "id": "CVE-2026-90817",
-      "now": 0.52501,
-      "prev": 0.37584,
-      "delta": 0.14917,
-      "name": "Vanderbilt University REDCap"
-    },
-    {
-      "id": "CVE-2024-43573",
-      "now": 0.54431,
-      "prev": 0.46387,
-      "delta": 0.08044,
-      "name": "Windows MSHTML Platform Spoofing Vulnerability"
-    },
-    {
-      "id": "CVE-2026-23918",
-      "now": 0.52775,
-      "prev": 0.45291,
-      "delta": 0.07484,
-      "name": "Apache HTTP Server: http2: double free and possible RCE on early reset"
-    },
-    {
-      "id": "CVE-2026-102489",
-      "now": 0.55697,
-      "prev": 0.49915,
-      "delta": 0.05782,
-      "name": "Undisclosed RCE in Zammad v6.3 and higher"
-    },
-    {
-      "id": "CVE-2026-18577",
-      "now": 0.54068,
-      "prev": 0.48385,
-      "delta": 0.05683,
-      "name": "Incomplete patch leads to administrative account takeover"
+      "id": "CVE-2025-9316",
+      "now": 0.68708,
+      "prev": 0.36543,
+      "delta": 0.32165,
+      "name": "N-central unauthenticated sessionID generation"
     },
     {
       "id": "CVE-2023-6114",
@@ -313,6 +250,13 @@
       "prev": 0.48944,
       "delta": 0.01096,
       "name": "A buffer overflow was discovered in the URL-authentication backend of the Icecast before 2.4.4. If the backend"
+    },
+    {
+      "id": "CVE-2007-2864",
+      "now": 0.50052,
+      "prev": 0.49928,
+      "delta": 0.00124,
+      "name": "Stack-based buffer overflow in the Anti-Virus engine before content update 30.6 in multiple CA (formerly Compu"
     }
   ]
 }
