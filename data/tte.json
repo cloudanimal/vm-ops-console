@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03",
+ "updated": "2027-01-02",
  "window_start": 2018,
  "sources": {
-  "cisa_kev": 1810,
+  "cisa_kev": 1883,
   "vulncheck_kev": 0,
   "vulncheck_xdb": 0,
-  "cves_with_tte": 1777
+  "cves_with_tte": 1850
  },
  "by_year": {
   "2018": {
@@ -21,9 +21,9 @@
    "zero_day_pct": 0.0
   },
   "2020": {
-   "n": 146,
+   "n": 147,
    "median": 567,
-   "trimmed_mean": 614.6,
+   "trimmed_mean": 623,
    "zero_day_pct": 0.0
   },
   "2021": {
@@ -33,68 +33,68 @@
    "zero_day_pct": 0.033
   },
   "2022": {
-   "n": 130,
-   "median": 21,
-   "trimmed_mean": 123.3,
-   "zero_day_pct": 0.277
+   "n": 133,
+   "median": 22,
+   "trimmed_mean": 147.1,
+   "zero_day_pct": 0.271
   },
   "2023": {
-   "n": 168,
-   "median": 7,
-   "trimmed_mean": 99.5,
-   "zero_day_pct": 0.28
+   "n": 169,
+   "median": 8,
+   "trimmed_mean": 104.6,
+   "zero_day_pct": 0.278
   },
   "2024": {
-   "n": 166,
-   "median": 17,
-   "trimmed_mean": 70.5,
-   "zero_day_pct": 0.223
+   "n": 170,
+   "median": 19,
+   "trimmed_mean": 84.1,
+   "zero_day_pct": 0.218
   },
   "2025": {
-   "n": 191,
-   "median": 7,
-   "trimmed_mean": 43.1,
-   "zero_day_pct": 0.251
+   "n": 197,
+   "median": 9,
+   "trimmed_mean": 52.9,
+   "zero_day_pct": 0.244
   },
   "2026": {
-   "n": 232,
+   "n": 290,
    "median": 4,
-   "trimmed_mean": 12.5,
-   "zero_day_pct": 0.254
+   "trimmed_mean": 11.8,
+   "zero_day_pct": 0.269
   }
  },
  "survival": [
   {
    "t": 0,
-   "pct": 0.868
+   "pct": 0.863
   },
   {
    "t": 1,
-   "pct": 0.832
+   "pct": 0.823
   },
   {
    "t": 7,
-   "pct": 0.74
+   "pct": 0.73
   },
   {
    "t": 30,
-   "pct": 0.658
+   "pct": 0.644
   },
   {
    "t": 90,
-   "pct": 0.58
+   "pct": 0.568
   },
   {
    "t": 180,
-   "pct": 0.514
+   "pct": 0.502
   },
   {
    "t": 365,
-   "pct": 0.431
+   "pct": 0.422
   },
   {
    "t": 730,
-   "pct": 0.339
+   "pct": 0.33
   }
  ],
  "milestones": [
@@ -110,7 +110,7 @@
   },
   {
    "label": "1 week",
-   "year": 2023,
+   "year": 2026,
    "reached": true
   },
   {
